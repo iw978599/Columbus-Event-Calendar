@@ -183,6 +183,9 @@
   "columbusunderground.com/events (403)",
   "columbuslibrary.org events (403; events.columbuslibrary.org loads empty)",
   "worthingtonlibraries.org (403)",
-  "columbus.macaronikid.com (403)"
+  "columbus.macaronikid.com (403)",
+  "calendar.google.com (Oracle iCal) — not on session network allowlist 2026-12-03",
+  "beersandboardgames.com — not on session network allowlist",
+  "columbusonthecheap.com — not on session network allowlist"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19T12:30:00-05:00",
+ "updated": "2026-12-03T11:42:04-05:00",
  "events": [
   {
    "id": "2026-10-23-buzz-brew-coffee-beer-fest",
@@ -6863,6 +6863,74 @@
     "candlelight"
    ],
    "source": "Cringe Columbus listings"
+  },
+  {
+   "id": "2026-12-05-crew-at-eastern-conference-semifinal-watch-party",
+   "area": "home",
+   "title": "Crew Eastern Conference Semifinal (away) – free watch party",
+   "category": "sports",
+   "start": "2026-12-05T19:30",
+   "venue": "Chase Plaza",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbuscrew.com/news/columbus-crew-s-audi-2026-mls-cup-playoffs-eastern-conference-semifinals-matchup-set-for-saturday-dec-5-at-7-30-p-m-et",
+   "base": 88,
+   "description": "The Crew play their MLS Cup Playoffs Eastern Conference Semifinal on the road; the club hosts a free watch party at Chase Plaza and Condado Tacos in Columbus.",
+   "summary": "Kickoff 7:30 pm ET (Apple TV); doors 6:30 pm. Opponent is the winner of New England vs. Philadelphia. Times subject to change.",
+   "tags": [
+    "soccer",
+    "crew",
+    "playoffs",
+    "watch-party"
+   ],
+   "source": "Columbus Crew",
+   "team": "crew"
+  },
+  {
+   "id": "2026-12-20-ohio-state-women-s-basketball-at-stanford",
+   "area": "home",
+   "title": "Ohio State women's basketball at Stanford (Bay Area Women's Classic)",
+   "category": "sports",
+   "start": "2026-12-20",
+   "allDay": true,
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/news/2026/7/16/womens-basketball-ohio-state-returns-to-invisalign-bay-area-womens-classic-december-20",
+   "base": 60,
+   "description": "Ohio State plays Stanford in the second game of a doubleheader at Chase Center in San Francisco (Nebraska vs. Cal is the first game). Away game: TV/streaming only.",
+   "summary": "Tip time not confirmed; check Ohio State athletics.",
+   "tags": [
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "family"
+   ],
+   "source": "Ohio State Athletics",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2026-12-03-dublin-tree-lighting-ceremony",
+   "area": "home",
+   "title": "Dublin Tree Lighting Ceremony",
+   "category": "community",
+   "start": "2026-12-03",
+   "allDay": true,
+   "venue": "Coffman Park",
+   "address": "5200 Emerald Pkwy, Dublin, OH",
+   "cost": "Free",
+   "free": true,
+   "url": "https://dublinohiousa.gov/event",
+   "base": 65,
+   "description": "The City of Dublin's annual kickoff to the holiday season, held at Coffman Park.",
+   "summary": "Start time not confirmed in listing; check the city's event page.",
+   "tags": [
+    "family",
+    "holiday",
+    "dublin",
+    "tree-lighting"
+   ],
+   "source": "City of Dublin"
   }
  ]
 }
