@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:39:10-05:00",
+ "updated": "2026-12-07T12:00:00-05:00",
  "events": [
   {
    "id": "2026-10-23-buzz-brew-coffee-beer-fest",
@@ -7520,6 +7520,199 @@
     "hiking",
     "nature"
    ]
+  },
+  {
+   "id": "2027-01-30-the-oracle-freakbeat-true-skillz",
+   "area": "home",
+   "title": "Freakbeat: True Skillz at The Oracle",
+   "category": "nightlife",
+   "start": "2027-01-30T21:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://theoraclebar.com",
+   "base": 70,
+   "description": "Freakbeat night at The Oracle with DJ True Skillz.",
+   "tags": [
+    "dj",
+    "dance-night"
+   ],
+   "source": "The Oracle Google Calendar"
+  },
+  {
+   "id": "2026-12-14-santa-photos-easton",
+   "area": "home",
+   "title": "Photos with Santa at Easton",
+   "category": "community",
+   "start": "2026-12-14T10:00",
+   "venue": "Easton Town Center",
+   "cost": "$0–10",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/photos-santa-easton/",
+   "base": 66,
+   "description": "Photos with Santa at Easton Town Center, with free and paid photo options.",
+   "tags": [
+    "family",
+    "kids",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-15-cosi-season-of-celebrations",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-15T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 66,
+   "description": "Holiday-themed family programming at COSI with hands-on science activities.",
+   "tags": [
+    "family",
+    "kids",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-16-cosi-season-of-celebrations",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-16T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 66,
+   "description": "Holiday-themed family programming at COSI with hands-on science activities.",
+   "tags": [
+    "family",
+    "kids",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-17-cosi-season-of-celebrations",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-17T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 66,
+   "description": "Holiday-themed family programming at COSI with hands-on science activities.",
+   "tags": [
+    "family",
+    "kids",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-15-kids-create-snowman-photo-frames",
+   "area": "home",
+   "title": "Kids Create: Snowman Photo Frames",
+   "category": "community",
+   "start": "2026-12-15T16:00",
+   "venue": "Columbus Metropolitan Library (Main)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/huntington-holiday-train-columbus-library/",
+   "base": 58,
+   "description": "Kids make snowman photo frames at the Main Library, which also hosts the Huntington Holiday Train display.",
+   "tags": [
+    "family",
+    "kids",
+    "crafts",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-16-holiday-film-series-elf-drexel",
+   "area": "home",
+   "title": "Holiday Film Series: Elf",
+   "category": "film",
+   "start": "2026-12-16T17:30",
+   "venue": "Drexel Theatre",
+   "cost": "$9.50",
+   "free": false,
+   "url": "https://www.columbusonthecheap.com/holiday-classics-drexel-elf/",
+   "base": 72,
+   "description": "Holiday classic Elf (2003, Will Ferrell) on the big screen at the Drexel.",
+   "tags": [
+    "family",
+    "holiday",
+    "film"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-17-winter-wonder-walks-sensory-friendly",
+   "area": "home",
+   "title": "Winter Wonder Walks: Sensory-friendly night",
+   "category": "community",
+   "start": "2026-12-17T18:00",
+   "venue": "The Dawes Arboretum",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/winter-wonder-walks-dawes-arboretum/",
+   "base": 60,
+   "description": "Sensory-friendly evening of the Winter Wonder Walks light display at Dawes Arboretum (Newark).",
+   "tags": [
+    "family",
+    "kids",
+    "holiday",
+    "lights"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-17T21:00"
+  },
+  {
+   "id": "2026-12-17-kidx-cookies-and-claus-polaris",
+   "area": "home",
+   "title": "KidX Cookies & Claus",
+   "category": "community",
+   "start": "2026-12-17T17:00",
+   "venue": "Polaris Fashion Place",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/kidx-club-polaris-fashion-place/",
+   "base": 55,
+   "description": "Free cookies and a Santa visit for kids at Polaris Fashion Place.",
+   "tags": [
+    "family",
+    "kids",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-17T18:30"
+  },
+  {
+   "id": "2027-01-03-browns-vs-indianapolis-colts",
+   "area": "home",
+   "title": "Browns vs Indianapolis Colts",
+   "category": "sports",
+   "start": "2027-01-03T13:00",
+   "venue": "Huntington Bank Field",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.clevelandbrowns.com/schedule/",
+   "base": 85,
+   "description": "Week 17 home game in Cleveland on FOX (about a 2-hour drive from Columbus).",
+   "tags": [
+    "football",
+    "browns"
+   ],
+   "source": "Browns schedule",
+   "team": "browns"
   }
  ]
 }
