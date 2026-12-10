@@ -1,432 +1,6 @@
 {
- "updated": "2026-12-07T12:00:00-05:00",
+ "updated": "2026-12-10T12:00:00-05:00",
  "events": [
-  {
-   "id": "2026-10-23-buzz-brew-coffee-beer-fest",
-   "area": "home",
-   "title": "Buzz & Brew: Coffee Beer Fest",
-   "category": "food",
-   "start": "2026-10-23T11:00",
-   "venue": "Combustion Brewery & Tap",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 60,
-   "description": "Coffee beer fest at Combustion Brewery & Tap, Fri–Sun.",
-   "tags": [
-    "brewery",
-    "festival"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-23-the-bobby-lees-snarls-rat-motel",
-   "area": "home",
-   "title": "The Bobby Lees, snarls, Rat Motel",
-   "category": "music",
-   "start": "2026-10-23T19:00",
-   "venue": "Skully's Music Diner",
-   "cost": "$20/$25",
-   "free": false,
-   "url": "https://www.songkick.com/concerts/43212165-bobby-lees-at-skullys-music-diner",
-   "base": 72,
-   "description": "Garage-punk band The Bobby Lees with snarls and Rat Motel at Skully's; all ages.",
-   "tags": [
-    "indie-rock",
-    "punk",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-23-columbus-symphony-mysteries-anthems-and-",
-   "area": "home",
-   "title": "Columbus Symphony: Mysteries, Anthems and Victories",
-   "category": "music",
-   "start": "2026-10-23T19:30",
-   "venue": "Ohio Theatre",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/central-ohio-october-festivities/",
-   "base": 60,
-   "description": "Columbus Symphony concert in its 75th anniversary season.",
-   "summary": "Repeats Saturday Oct 24 at 7:30 p.m.",
-   "tags": [],
-   "source": "NBC4 weekend guide"
-  },
-  {
-   "id": "2026-10-23-columbus-zoo-lantern-festival",
-   "area": "home",
-   "title": "Columbus Zoo Lantern Festival",
-   "category": "festival",
-   "start": "2026-10-23T19:30",
-   "end": "2026-10-23T22:30",
-   "until": "2026-10-25",
-   "venue": "Columbus Zoo and Aquarium",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.columbuszoo.org/fall",
-   "base": 66,
-   "description": "Evening lantern festival at the zoo, open Thursdays through Sundays until Oct. 25.",
-   "summary": "Thu–Sun, 7:30–10:30 p.m.; last weekend.",
-   "tags": [
-    "family",
-    "lanterns",
-    "zoo",
-    "outdoors"
-   ],
-   "source": "Columbus Zoo"
-  },
-  {
-   "id": "2026-10-23-church-goth-dj-night",
-   "area": "home",
-   "title": "Church Goth DJ Night",
-   "category": "nightlife",
-   "start": "2026-10-23T22:00",
-   "venue": "Spacebar",
-   "cost": "$5",
-   "free": false,
-   "url": "https://spacebarcolumbus.com",
-   "base": 84,
-   "description": "Goth and darkwave DJ night at Spacebar.",
-   "tags": [
-    "goth",
-    "darkwave",
-    "dance-night"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-24-circleville-pumpkin-show",
-   "area": "home",
-   "title": "Circleville Pumpkin Show",
-   "category": "festival",
-   "start": "2026-10-24",
-   "allDay": true,
-   "venue": "Circleville",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/central-ohio-october-festivities/",
-   "base": 45,
-   "description": "Long-running pumpkin festival about 25 miles south of Columbus, running through Saturday Oct. 24.",
-   "summary": "Last day is Oct 24.",
-   "tags": [
-    "festival",
-    "pumpkin",
-    "family"
-   ],
-   "source": "NBC4 weekend guide",
-   "map": false
-  },
-  {
-   "id": "2026-10-24-columbus-folk-music-society-worthington-",
-   "area": "home",
-   "title": "Columbus Folk Music Society: Worthington Farmers Market Jam",
-   "category": "community",
-   "start": "2026-10-24T09:00",
-   "venue": "Worthington Farmers Market",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 58,
-   "description": "Columbus Folk Music Society jam at the Worthington Farmers Market.",
-   "tags": [
-    "farmers-market",
-    "folk"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-24-boo-at-the-zoo",
-   "area": "home",
-   "title": "Boo at the Zoo",
-   "category": "community",
-   "start": "2026-10-24T10:00",
-   "end": "2026-10-24T18:00",
-   "until": "2026-10-25",
-   "venue": "Columbus Zoo and Aquarium",
-   "cost": "Included with zoo admission",
-   "free": false,
-   "url": "https://www.columbuszoo.org/events/boo-zoo",
-   "base": 70,
-   "description": "Daytime Halloween event in Adventure Cove with a 13-station Trick or Treat Trail, a Character Ambassador Fun House, a hay maze and a giant pumpkin carving. Costumes encouraged for guests under 13 and their guardians.",
-   "summary": "Final weekend (Oct 24–25), 10 a.m.–6 p.m.",
-   "tags": [
-    "family",
-    "halloween",
-    "zoo",
-    "outdoors"
-   ],
-   "source": "Columbus Zoo"
-  },
-  {
-   "id": "2026-10-24-clintonville-fall-flea-dj-tanner",
-   "area": "home",
-   "title": "Clintonville Fall Flea: DJ Tanner",
-   "category": "community",
-   "start": "2026-10-24T11:00",
-   "venue": "Combustion Brewery & Tap",
-   "cost": "Free",
-   "free": true,
-   "url": "https://cringe.com/shows.php",
-   "base": 74,
-   "description": "Fall flea market with DJ Tanner at Combustion Brewery & Tap.",
-   "tags": [
-    "market",
-    "flea",
-    "makers",
-    "brewery"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-24-mini-halloween-village",
-   "area": "home",
-   "title": "Mini Halloween Village",
-   "category": "community",
-   "start": "2026-10-24T12:00",
-   "venue": "Streetlight Guild",
-   "cost": "Free",
-   "free": true,
-   "url": "https://cringe.com/shows.php",
-   "base": 60,
-   "description": "Free installation and workshop of a miniature Halloween village; sensory-friendly hours Sunday 11 a.m.–noon.",
-   "tags": [
-    "family",
-    "halloween",
-    "art"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-24-dial-m-for-murder-3d-4k-restoration",
-   "area": "home",
-   "title": "Dial M for Murder (3D 4K restoration)",
-   "category": "film",
-   "start": "2026-10-24T14:00",
-   "venue": "Gateway Film Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://gatewayfilmcenter.org",
-   "base": 76,
-   "description": "Hitchcock's thriller in a 3D 4K restoration, part of Gateway's Hitchcocktober series.",
-   "tags": [
-    "film",
-    "hitchcock",
-    "repertory",
-    "thriller"
-   ],
-   "source": "NBC4 weekend guide"
-  },
-  {
-   "id": "2026-10-24-the-rocky-horror-show",
-   "area": "home",
-   "title": "The Rocky Horror Show",
-   "category": "theater",
-   "start": "2026-10-24T17:00",
-   "venue": "Garden Theater",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 60,
-   "description": "The Rocky Horror Show on stage at the Garden Theater; also Oct 23 and 25.",
-   "tags": [
-    "cult-film",
-    "theater",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-24-the-native-tongue-rio-blande-houdini-s-c",
-   "area": "home",
-   "title": "The Native Tongue, Rio Blande, Houdini's Code",
-   "category": "music",
-   "start": "2026-10-24T19:00",
-   "venue": "Spacebar",
-   "cost": "$10",
-   "free": false,
-   "url": "https://spacebarcolumbus.com",
-   "base": 68,
-   "description": "Local and touring bands at Spacebar.",
-   "tags": [
-    "indie-rock",
-    "live-music"
-   ],
-   "source": "Cringe.com",
-   "summary": "Time shown is doors; showtime not listed."
-  },
-  {
-   "id": "2026-10-24-halloween-cover-shows-for-wcbe-lou-mercy",
-   "area": "home",
-   "title": "Halloween Cover Shows for WCBE: Lou Mercy, BeachKitty, King Serpent, Shame Ch...",
-   "category": "music",
-   "start": "2026-10-24T19:00",
-   "venue": "Rumba Cafe",
-   "cost": "$10",
-   "free": false,
-   "url": "https://columbusrumbacafe.com",
-   "base": 70,
-   "description": "Halloween cover-band night benefiting WCBE with local bands playing other artists' songs.",
-   "tags": [
-    "live-music",
-    "cover-show",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-24-columbus-symphony-mysteries-anthems-and-",
-   "area": "home",
-   "title": "Columbus Symphony: Mysteries, Anthems and Victories",
-   "category": "music",
-   "start": "2026-10-24T19:30",
-   "venue": "Ohio Theatre",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/central-ohio-october-festivities/",
-   "base": 58,
-   "description": "Second performance of the Columbus Symphony's 75th anniversary season program.",
-   "tags": [
-    "classical",
-    "symphony"
-   ],
-   "source": "NBC4 weekend guide"
-  },
-  {
-   "id": "2026-10-24-flicker-fade-20-years-of-the-black-parad",
-   "area": "home",
-   "title": "Flicker//Fade: 20 Years of The Black Parade (Live Band Emo Night)",
-   "category": "nightlife",
-   "start": "2026-10-24T20:00",
-   "venue": "Skully's",
-   "cost": "$15/$20",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 72,
-   "description": "Live-band emo night celebrating 20 years of The Black Parade.",
-   "tags": [
-    "emo",
-    "dance-night",
-    "live-music"
-   ],
-   "source": "Cringe.com",
-   "summary": "Time shown is doors; showtime not listed."
-  },
-  {
-   "id": "2026-10-24-schism-a-spooky-alt-dance-party",
-   "area": "home",
-   "title": "Schism: A Spooky Alt Dance Party",
-   "category": "nightlife",
-   "start": "2026-10-24T22:00",
-   "venue": "Ace of Cups",
-   "cost": "$5",
-   "free": false,
-   "url": "https://aceofcupsbar.com/",
-   "base": 82,
-   "description": "Spooky alternative dance party at Ace of Cups.",
-   "tags": [
-    "goth",
-    "alt-dance",
-    "dance-night"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-25-halloween-family-funday-colin-john",
-   "area": "home",
-   "title": "Halloween Family Funday: Colin John",
-   "category": "community",
-   "start": "2026-10-25T11:00",
-   "venue": "North Market Downtown",
-   "cost": "See site",
-   "free": null,
-   "url": "http://northmarket.com/events/",
-   "base": 62,
-   "description": "Halloween family fun day with Colin John at North Market Downtown.",
-   "tags": [
-    "family",
-    "halloween",
-    "market"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-25-columbus-symphony-halloween-spooktacular",
-   "area": "home",
-   "title": "Columbus Symphony Halloween Spooktacular",
-   "category": "music",
-   "start": "2026-10-25T14:00",
-   "venue": "Ohio Theatre",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/central-ohio-october-festivities/",
-   "base": 64,
-   "description": "Family concert with pre-concert crafts, trick-or-treating and a costume contest.",
-   "tags": [
-    "family",
-    "halloween",
-    "symphony"
-   ],
-   "source": "NBC4 weekend guide"
-  },
-  {
-   "id": "2026-10-25-halloween-cover-shows-for-wcbe-rem-nants",
-   "area": "home",
-   "title": "Halloween Cover Shows for WCBE: REM-nants, FreeTVs, Izöra Patriksootír, The S...",
-   "category": "music",
-   "start": "2026-10-25T16:00",
-   "venue": "Rumba Cafe",
-   "cost": "$10",
-   "free": false,
-   "url": "https://columbusrumbacafe.com",
-   "base": 68,
-   "description": "Second night of the WCBE Halloween cover shows, local bands covering R.E.M., Radiohead, Björk and more.",
-   "tags": [
-    "live-music",
-    "cover-show",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-25-machine-girl-deli-girls-yesterdayneverha",
-   "area": "home",
-   "title": "Machine Girl, Deli Girls, yesterdayneverhappened",
-   "category": "music",
-   "start": "2026-10-25T19:00",
-   "venue": "Newport Music Hall",
-   "cost": "See site",
-   "free": null,
-   "url": "https://promowestlive.com",
-   "base": 66,
-   "description": "Machine Girl with Deli Girls and yesterdayneverhappened at Newport Music Hall.",
-   "tags": [
-    "electronic",
-    "punk",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-25-cinema-cabaret-cloverfield-drag-show",
-   "area": "home",
-   "title": "Cinema Cabaret: Cloverfield + Drag Show",
-   "category": "film",
-   "start": "2026-10-25T20:30",
-   "venue": "Spacebar",
-   "cost": "$10",
-   "free": false,
-   "url": "https://spacebarcolumbus.com",
-   "base": 70,
-   "description": "Screening of Cloverfield paired with a drag show at Spacebar.",
-   "tags": [
-    "film",
-    "drag",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
   {
    "id": "2026-10-28-beers-and-board-games",
    "area": "home",
@@ -3647,67 +3221,6 @@
    "map": false
   },
   {
-   "id": "2026-12-12-cavs-vs-golden-state-warriors",
-   "area": "home",
-   "title": "Cavs vs. Golden State Warriors",
-   "category": "sports",
-   "start": "2026-12-12T20:00",
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
-   "base": 58,
-   "description": "Cleveland Cavaliers host the Golden State Warriors.",
-   "tags": [
-    "cavs",
-    "nba"
-   ],
-   "source": "ESPN",
-   "summary": "In Cleveland, about 2 hrs 15 min drive.",
-   "team": "cavs"
-  },
-  {
-   "id": "2026-12-15-cavs-vs-san-antonio-spurs",
-   "area": "home",
-   "title": "Cavs vs. San Antonio Spurs",
-   "category": "sports",
-   "start": "2026-12-15T20:00",
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
-   "base": 56,
-   "description": "Cleveland Cavaliers host the San Antonio Spurs.",
-   "tags": [
-    "cavs",
-    "nba"
-   ],
-   "source": "ESPN",
-   "summary": "In Cleveland, about 2 hrs 15 min drive. On NBC.",
-   "team": "cavs"
-  },
-  {
-   "id": "2026-12-16-cavs-at-magic",
-   "area": "home",
-   "title": "Cavs at Magic",
-   "category": "sports",
-   "start": "2026-12-16T19:00",
-   "venue": "On TV",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
-   "base": 40,
-   "description": "Cleveland Cavaliers away at the Orlando Magic. Watch on TV.",
-   "tags": [
-    "cavs",
-    "nba",
-    "watch"
-   ],
-   "source": "ESPN",
-   "team": "cavs",
-   "map": false
-  },
-  {
    "id": "2026-11-07-crew-at-chicago-fire-decision-day",
    "area": "home",
    "title": "Crew at Chicago Fire: Decision Day",
@@ -5471,91 +4984,6 @@
    ],
    "source": "Columbus Crew / MLS",
    "team": "crew"
-  },
-  {
-   "id": "2026-12-14-cavs-vs-charlotte-hornets",
-   "area": "home",
-   "title": "Cavs vs Charlotte Hornets",
-   "category": "sports",
-   "start": "2026-12-14",
-   "allDay": true,
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nba.com/cavaliers/schedule",
-   "base": 80,
-   "description": "Cleveland Cavaliers home game against the Charlotte Hornets at Rocket Arena, about a two-hour drive from Columbus. ",
-   "summary": "Tip-off time not confirmed yet; check the Cavs site. Dec 14 was added to the schedule after the NBA Cup.",
-   "tags": [
-    "basketball",
-    "cavs"
-   ],
-   "source": "Cavaliers promotional schedule / NBA",
-   "team": "cavs"
-  },
-  {
-   "id": "2026-12-20-cavs-vs-utah-jazz",
-   "area": "home",
-   "title": "Cavs vs Utah Jazz",
-   "category": "sports",
-   "start": "2026-12-20",
-   "allDay": true,
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nba.com/cavaliers/schedule",
-   "base": 80,
-   "description": "Cleveland Cavaliers home game against the Utah Jazz at Rocket Arena, about a two-hour drive from Columbus. Sam Merrill bobblehead night.",
-   "summary": "Tip-off time not confirmed yet; check the Cavs site. Dec 14 was added to the schedule after the NBA Cup.",
-   "tags": [
-    "basketball",
-    "cavs"
-   ],
-   "source": "Cavaliers promotional schedule / NBA",
-   "team": "cavs"
-  },
-  {
-   "id": "2026-12-21-cavs-vs-new-york-knicks",
-   "area": "home",
-   "title": "Cavs vs New York Knicks",
-   "category": "sports",
-   "start": "2026-12-21",
-   "allDay": true,
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nba.com/cavaliers/schedule",
-   "base": 80,
-   "description": "Cleveland Cavaliers home game against the New York Knicks at Rocket Arena, about a two-hour drive from Columbus. Foam finger giveaway night.",
-   "summary": "Tip-off time not confirmed yet; check the Cavs site. Dec 14 was added to the schedule after the NBA Cup.",
-   "tags": [
-    "basketball",
-    "cavs"
-   ],
-   "source": "Cavaliers promotional schedule / NBA",
-   "team": "cavs"
-  },
-  {
-   "id": "2026-12-27-cavs-vs-washington-wizards",
-   "area": "home",
-   "title": "Cavs vs Washington Wizards",
-   "category": "sports",
-   "start": "2026-12-27",
-   "allDay": true,
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.nba.com/cavaliers/schedule",
-   "base": 85,
-   "description": "Cleveland Cavaliers home game against the Washington Wizards at Rocket Arena, about a two-hour drive from Columbus. Kids Day game.",
-   "summary": "Tip-off time not confirmed yet; check the Cavs site. Dec 14 was added to the schedule after the NBA Cup.",
-   "tags": [
-    "basketball",
-    "cavs",
-    "family"
-   ],
-   "source": "Cavaliers promotional schedule / NBA",
-   "team": "cavs"
   },
   {
    "id": "2026-12-20-browns-at-new-york-giants",
@@ -7713,6 +7141,2105 @@
    ],
    "source": "Browns schedule",
    "team": "browns"
+  },
+  {
+   "id": "2026-12-17-metro-parks-twinkling-lights-hikes",
+   "area": "home",
+   "title": "Metro Parks Twinkling Lights Hikes",
+   "category": "community",
+   "start": "2026-12-17T17:00",
+   "venue": "Metro Parks (multiple locations)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/metro-parks-annual-winter-hike-series/",
+   "base": 72,
+   "description": "Evening family hikes along trails lit with twinkling lights.",
+   "tags": [
+    "family",
+    "hiking",
+    "holiday",
+    "metro-parks"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-17T19:00"
+  },
+  {
+   "id": "2026-12-17-kidx-cookies-claus",
+   "area": "home",
+   "title": "KidX Cookies & Claus",
+   "category": "community",
+   "start": "2026-12-17T17:00",
+   "venue": "Polaris Fashion Place",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/kidx-club-polaris-fashion-place/",
+   "base": 55,
+   "description": "Free cookies and a visit with Santa for kids at Polaris Fashion Place.",
+   "tags": [
+    "family",
+    "holiday",
+    "santa"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-17T18:30"
+  },
+  {
+   "id": "2026-12-18-skate-with-santa",
+   "area": "home",
+   "title": "Skate with Santa!",
+   "category": "community",
+   "start": "2026-12-18T18:30",
+   "venue": "Skate Zone 71",
+   "cost": "$13–19",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/skate-zone-71-holiday-and-winter-break-parties/",
+   "base": 55,
+   "description": "Family skate session with a visit from Santa.",
+   "tags": [
+    "family",
+    "skating",
+    "holiday",
+    "santa"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-18T21:00"
+  },
+  {
+   "id": "2026-12-19-santa-at-the-park",
+   "area": "home",
+   "title": "Santa at the Park",
+   "category": "community",
+   "start": "2026-12-19T12:00",
+   "venue": "Bridge Park",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/bridge-park-dublin/",
+   "base": 60,
+   "description": "Visit Santa at Bridge Park in Dublin.",
+   "tags": [
+    "family",
+    "dublin",
+    "holiday",
+    "santa"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-19T15:00"
+  },
+  {
+   "id": "2026-12-19-new-albany-symphony-sensory-friendly-santa-the-symphony",
+   "area": "home",
+   "title": "New Albany Symphony Sensory-Friendly: Santa & the Symphony",
+   "category": "community",
+   "start": "2026-12-19T11:30",
+   "venue": "Jeanne B. McCoy Community Center for the Arts",
+   "cost": "$0–10",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/new-albany-symphony-orchestra/",
+   "base": 55,
+   "description": "Sensory-friendly holiday concert for families with a visit from Santa.",
+   "tags": [
+    "family",
+    "music",
+    "holiday",
+    "sensory-friendly"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2026-12-20-free-sundays-at-the-columbus-museum-of-art",
+   "area": "home",
+   "title": "Free Sundays at the Columbus Museum of Art",
+   "category": "community",
+   "start": "2026-12-20T10:00",
+   "venue": "Columbus Museum of Art",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/free-sundays-at-columbus-museum-of-art/",
+   "base": 60,
+   "description": "Free admission Sundays at the Columbus Museum of Art, with family-friendly galleries.",
+   "tags": [
+    "family",
+    "art",
+    "museum"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-20T17:00"
+  },
+  {
+   "id": "2026-12-22-my-first-nutcracker-with-balletmet",
+   "area": "home",
+   "title": "My First Nutcracker with BalletMet",
+   "category": "theater",
+   "start": "2026-12-22T11:00",
+   "venue": "Ohio Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/balletmet-the-nutcracker/",
+   "base": 70,
+   "description": "A shortened, kid-friendly version of The Nutcracker from BalletMet, made for young audiences.",
+   "tags": [
+    "family",
+    "ballet",
+    "holiday",
+    "theater"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-22T12:30"
+  },
+  {
+   "id": "2026-12-23-my-first-nutcracker-with-balletmet",
+   "area": "home",
+   "title": "My First Nutcracker with BalletMet",
+   "category": "theater",
+   "start": "2026-12-23T11:00",
+   "venue": "Ohio Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/balletmet-the-nutcracker/",
+   "base": 70,
+   "description": "A shortened, kid-friendly version of The Nutcracker from BalletMet, made for young audiences.",
+   "tags": [
+    "family",
+    "ballet",
+    "holiday",
+    "theater"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-23T12:30"
+  },
+  {
+   "id": "2026-12-22-crafts-cocoa-at-homestead",
+   "area": "home",
+   "title": "Crafts & Cocoa at Homestead",
+   "category": "community",
+   "start": "2026-12-22T17:30",
+   "venue": "Homestead Metro Park",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.metroparks.net/event/crafts-cocoa-2/2026-12-22/",
+   "base": 55,
+   "description": "Craft-making with hot cocoa at Homestead Metro Park in Hilliard.",
+   "tags": [
+    "family",
+    "crafts",
+    "metro-parks"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-22T19:30"
+  },
+  {
+   "id": "2026-12-29-crafts-cocoa-at-homestead",
+   "area": "home",
+   "title": "Crafts & Cocoa at Homestead",
+   "category": "community",
+   "start": "2026-12-29T17:30",
+   "venue": "Homestead Metro Park",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.metroparks.net/event/crafts-cocoa-2/2026-12-29/",
+   "base": 55,
+   "description": "Craft-making with hot cocoa at Homestead Metro Park in Hilliard.",
+   "tags": [
+    "family",
+    "crafts",
+    "metro-parks"
+   ],
+   "source": "Metro Parks",
+   "end": "2026-12-29T19:30"
+  },
+  {
+   "id": "2026-12-22-winter-break-carnival",
+   "area": "home",
+   "title": "Winter Break Carnival",
+   "category": "community",
+   "start": "2026-12-22T12:00",
+   "venue": "Skate Zone 71",
+   "cost": "$13",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/skate-zone-71-holiday-and-winter-break-parties/",
+   "base": 45,
+   "description": "Winter-break carnival games and skating for kids.",
+   "tags": [
+    "family",
+    "skating"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-22T15:00"
+  },
+  {
+   "id": "2026-12-23-amc-sensory-friendly-films",
+   "area": "home",
+   "title": "AMC Sensory Friendly Films",
+   "category": "film",
+   "start": "2026-12-23T18:00",
+   "venue": "AMC Theatres",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/amc-sensory-friendly-films/",
+   "base": 45,
+   "description": "Sensory-friendly showings with lights up and sound down at AMC theatres.",
+   "tags": [
+    "family",
+    "film",
+    "sensory-friendly"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-23T21:00"
+  },
+  {
+   "id": "2026-12-24-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2026-12-24T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-24T11:00"
+  },
+  {
+   "id": "2026-12-24-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-24T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-24T17:00"
+  },
+  {
+   "id": "2026-12-25-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-25T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-25T17:00"
+  },
+  {
+   "id": "2026-12-25-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2026-12-25T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-25T17:00"
+  },
+  {
+   "id": "2026-12-26-sensory-series-at-the-strand-theatre",
+   "area": "home",
+   "title": "Sensory Series at The Strand Theatre",
+   "category": "community",
+   "start": "2026-12-26T09:30",
+   "venue": "Strand Theatre",
+   "cost": "$6–8.50",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/strand-theatre-delaware/",
+   "base": 45,
+   "description": "Sensory-friendly family programming at the Strand Theatre in Delaware.",
+   "tags": [
+    "family",
+    "sensory-friendly"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-26T11:30"
+  },
+  {
+   "id": "2026-12-26-indoor-snowball-fight-with-snoopy-skate",
+   "area": "home",
+   "title": "Indoor Snowball Fight With Snoopy Skate",
+   "category": "community",
+   "start": "2026-12-26T13:00",
+   "venue": "Skate Zone 71",
+   "cost": "$13",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/skate-zone-71-holiday-and-winter-break-parties/",
+   "base": 45,
+   "description": "Skate session with an indoor snowball fight.",
+   "tags": [
+    "family",
+    "skating"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-26T15:30"
+  },
+  {
+   "id": "2026-12-26-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2026-12-26T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-26T22:00"
+  },
+  {
+   "id": "2026-12-26-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-26T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-26T17:00"
+  },
+  {
+   "id": "2026-12-26-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2026-12-26T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-26T17:00"
+  },
+  {
+   "id": "2026-12-27-family-open-paint-at-brush-crazy",
+   "area": "home",
+   "title": "Family Open Paint at Brush Crazy",
+   "category": "community",
+   "start": "2026-12-27T13:00",
+   "venue": "Brush Crazy",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/get-creative-at-brush-crazy-art-studio/",
+   "base": 50,
+   "description": "Drop-in family paint session at a paint-your-own studio.",
+   "tags": [
+    "family",
+    "crafts",
+    "art"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-27T15:00"
+  },
+  {
+   "id": "2026-12-27-metro-parks-twinkling-lights-hikes",
+   "area": "home",
+   "title": "Metro Parks Twinkling Lights Hikes",
+   "category": "community",
+   "start": "2026-12-27T17:00",
+   "venue": "Metro Parks (multiple locations)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/metro-parks-annual-winter-hike-series/",
+   "base": 72,
+   "description": "Evening family hikes along trails lit with twinkling lights.",
+   "tags": [
+    "family",
+    "hiking",
+    "holiday",
+    "metro-parks"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-27T19:00"
+  },
+  {
+   "id": "2026-12-27-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2026-12-27T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-27T21:00"
+  },
+  {
+   "id": "2026-12-28-merry-minion-skate",
+   "area": "home",
+   "title": "Merry Minion Skate",
+   "category": "community",
+   "start": "2026-12-28T12:00",
+   "venue": "Skate Zone 71",
+   "cost": "$13",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/skate-zone-71-holiday-and-winter-break-parties/",
+   "base": 45,
+   "description": "Winter-break themed family skate session.",
+   "tags": [
+    "family",
+    "skating"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-28T20:30"
+  },
+  {
+   "id": "2026-12-28-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2026-12-28T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-28T21:00"
+  },
+  {
+   "id": "2026-12-28-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2026-12-28T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-28T17:00"
+  },
+  {
+   "id": "2026-12-29-for-families-bison-winter-hike",
+   "area": "home",
+   "title": "For Families: Bison Winter Hike",
+   "category": "community",
+   "start": "2026-12-29T14:00",
+   "venue": "Battelle Darby Creek Metro Park",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.metroparks.net/event/for-families-bison-winter-hike/",
+   "base": 75,
+   "description": "About 1-mile family hike to see the bison herd; meet at the Nature Center.",
+   "tags": [
+    "family",
+    "hiking",
+    "metro-parks",
+    "wildlife"
+   ],
+   "source": "Metro Parks",
+   "end": "2026-12-29T15:00"
+  },
+  {
+   "id": "2026-12-29-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2026-12-29T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-29T11:00"
+  },
+  {
+   "id": "2026-12-29-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-29T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-29T17:00"
+  },
+  {
+   "id": "2026-12-29-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2026-12-29T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-29T21:00"
+  },
+  {
+   "id": "2026-12-30-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2026-12-30T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-30T11:00"
+  },
+  {
+   "id": "2026-12-30-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2026-12-30T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-30T21:00"
+  },
+  {
+   "id": "2026-12-30-snowball-fight-with-pikachu",
+   "area": "home",
+   "title": "Snowball Fight With Pikachu",
+   "category": "community",
+   "start": "2026-12-30T18:00",
+   "venue": "Skate Zone 71",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/skate-zone-71-holiday-and-winter-break-parties/",
+   "base": 45,
+   "description": "Skating and indoor snowball fight with Pikachu.",
+   "tags": [
+    "family",
+    "skating"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-30T20:30"
+  },
+  {
+   "id": "2026-12-31-columbus-zoo-noon-year-s-eve-celebration",
+   "area": "home",
+   "title": "Columbus Zoo Noon Year's Eve Celebration",
+   "category": "community",
+   "start": "2026-12-31T11:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/columbus-zoo-tickets-discounts/",
+   "base": 72,
+   "description": "Kid-friendly early New Year's countdown at the zoo.",
+   "tags": [
+    "family",
+    "zoo",
+    "new-years"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-31T12:30"
+  },
+  {
+   "id": "2026-12-31-family-nye-party",
+   "area": "home",
+   "title": "Family NYE Party",
+   "category": "community",
+   "start": "2026-12-31T13:30",
+   "venue": "Skate Zone 71",
+   "cost": "$19",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/skate-zone-71-holiday-and-winter-break-parties/",
+   "base": 50,
+   "description": "Family New Year's party on skates (also 4:30–7 pm session).",
+   "tags": [
+    "family",
+    "skating",
+    "new-years"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-31T16:00"
+  },
+  {
+   "id": "2026-12-31-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2026-12-31T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2026-12-31T17:00"
+  },
+  {
+   "id": "2027-01-01-indoor-playground-showroom-open-play",
+   "area": "home",
+   "title": "Indoor Playground Showroom open play",
+   "category": "community",
+   "start": "2027-01-01T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4–12",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Open play in the Recreations Outlet indoor playground showroom, open daily.",
+   "tags": [
+    "family",
+    "indoor-play"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-01T17:00"
+  },
+  {
+   "id": "2027-01-01-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2027-01-01T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-01T17:00"
+  },
+  {
+   "id": "2027-01-01-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2027-01-01T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-01T22:00"
+  },
+  {
+   "id": "2027-01-02-get-air-columbus-sensory-jump-time",
+   "area": "home",
+   "title": "Get Air Columbus sensory jump time",
+   "category": "community",
+   "start": "2027-01-02T09:00",
+   "venue": "Get Air Columbus",
+   "cost": "$9–14",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/disability-friendly-and-sensory-friendly-in-columbus/",
+   "base": 40,
+   "description": "Dedicated jumping hours for people with special needs.",
+   "tags": [
+    "family",
+    "sensory-friendly",
+    "trampoline"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-02T11:00"
+  },
+  {
+   "id": "2027-01-02-irish-fairy-door-trail",
+   "area": "home",
+   "title": "Irish Fairy Door Trail",
+   "category": "community",
+   "start": "2027-01-02",
+   "venue": "Dublin",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/irish-fairy-door-trail-dublin/",
+   "base": 55,
+   "description": "Self-guided hunt for tiny fairy doors around Dublin.",
+   "tags": [
+    "family",
+    "dublin",
+    "scavenger-hunt"
+   ],
+   "source": "Columbus on the Cheap",
+   "allDay": true,
+   "map": false
+  },
+  {
+   "id": "2027-01-02-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2027-01-02T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-02T17:00"
+  },
+  {
+   "id": "2027-01-03-family-open-paint-at-brush-crazy",
+   "area": "home",
+   "title": "Family Open Paint at Brush Crazy",
+   "category": "community",
+   "start": "2027-01-03T13:00",
+   "venue": "Brush Crazy",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/get-creative-at-brush-crazy-art-studio/",
+   "base": 50,
+   "description": "Drop-in family paint session at a paint-your-own studio.",
+   "tags": [
+    "family",
+    "crafts",
+    "art"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-03T15:00"
+  },
+  {
+   "id": "2027-01-03-season-of-celebrations-at-cosi",
+   "area": "home",
+   "title": "Season of Celebrations at COSI",
+   "category": "community",
+   "start": "2027-01-03T10:00",
+   "venue": "COSI",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/season-of-celebrations-cosi/",
+   "base": 68,
+   "description": "COSI's holiday exhibit exploring how cultures celebrate the season, with hands-on science around the museum.",
+   "tags": [
+    "family",
+    "science",
+    "museum",
+    "holiday"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-03T17:00"
+  },
+  {
+   "id": "2027-01-03-wildlights-at-the-columbus-zoo",
+   "area": "home",
+   "title": "Wildlights at the Columbus Zoo",
+   "category": "community",
+   "start": "2027-01-03T17:00",
+   "venue": "Columbus Zoo and Aquarium",
+   "cost": "Adults $34.99, kids 3–9 $27.99",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wildlights-columbus-zoo/",
+   "base": 72,
+   "description": "Millions of lights and animal-themed displays across the zoo grounds. Closed Dec 24–25.",
+   "tags": [
+    "family",
+    "lights",
+    "holiday",
+    "zoo"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-03T21:00"
+  },
+  {
+   "id": "2027-01-04-indoor-playground-showroom-open-play",
+   "area": "home",
+   "title": "Indoor Playground Showroom open play",
+   "category": "community",
+   "start": "2027-01-04T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4–12",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Open play in the Recreations Outlet indoor playground showroom, open daily.",
+   "tags": [
+    "family",
+    "indoor-play"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-04T17:00"
+  },
+  {
+   "id": "2027-01-04-library-story-times-around-columbus",
+   "area": "home",
+   "title": "Library story times around Columbus",
+   "category": "community",
+   "start": "2027-01-04",
+   "venue": "Columbus-area libraries",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/reading-fun-story-times-in-columbus/",
+   "base": 40,
+   "description": "Check local library branches for daily storytimes for babies, toddlers and preschoolers.",
+   "tags": [
+    "family",
+    "storytime",
+    "library"
+   ],
+   "source": "Columbus on the Cheap",
+   "allDay": true,
+   "summary": "Times vary by branch."
+  },
+  {
+   "id": "2027-01-05-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-05T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-05T11:00"
+  },
+  {
+   "id": "2027-01-05-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2027-01-05T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-05T17:00"
+  },
+  {
+   "id": "2027-01-06-wild-story-time-at-ohio-wildlife-center",
+   "area": "home",
+   "title": "Wild Story Time at Ohio Wildlife Center",
+   "category": "community",
+   "start": "2027-01-06T10:00",
+   "venue": "Ohio Wildlife Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/wild-story-time-at-ohio-wildlife-center/",
+   "base": 55,
+   "description": "Storytime with a wildlife theme at the Ohio Wildlife Center.",
+   "tags": [
+    "family",
+    "storytime",
+    "wildlife"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-06T11:00"
+  },
+  {
+   "id": "2027-01-06-promusica-storytime",
+   "area": "home",
+   "title": "ProMusica Storytime",
+   "category": "community",
+   "start": "2027-01-06T11:00",
+   "venue": "Columbus-area library",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/promusica-family-friendly-library-concerts/",
+   "base": 50,
+   "description": "Family storytime with live music from ProMusica Chamber Orchestra musicians.",
+   "tags": [
+    "family",
+    "storytime",
+    "music",
+    "library"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-06T12:00"
+  },
+  {
+   "id": "2027-01-07-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-07T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-07T11:00"
+  },
+  {
+   "id": "2027-01-07-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2027-01-07T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-07T17:00"
+  },
+  {
+   "id": "2027-01-08-dublin-ice-rink-at-riverside-crossing",
+   "area": "home",
+   "title": "Dublin Ice Rink at Riverside Crossing",
+   "category": "community",
+   "start": "2027-01-08T17:00",
+   "venue": "Bridge Park",
+   "cost": "$15",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/dublin-ice-rinks/",
+   "base": 60,
+   "description": "Outdoor ice skating at Bridge Park (weather dependent).",
+   "tags": [
+    "family",
+    "dublin",
+    "skating"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-08T22:00"
+  },
+  {
+   "id": "2027-01-09-second-saturday-kids-days-with-wosu",
+   "area": "home",
+   "title": "Second Saturday Kids Days with WOSU",
+   "category": "community",
+   "start": "2027-01-09T09:00",
+   "venue": "WOSU Ross Community Studio",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/wosu-public-media/",
+   "base": 60,
+   "description": "Free kids morning with WOSU Public Media characters and activities.",
+   "tags": [
+    "family",
+    "kids",
+    "pbs"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-09T11:00"
+  },
+  {
+   "id": "2027-01-09-great-train-show",
+   "area": "home",
+   "title": "Great Train Show",
+   "category": "community",
+   "start": "2027-01-09T10:00",
+   "venue": "Ohio Expo Center",
+   "cost": "$0–12",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/great-train-show/",
+   "base": 68,
+   "description": "Huge model train and railroadiana show; kids get in free.",
+   "tags": [
+    "family",
+    "trains"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-09T16:00"
+  },
+  {
+   "id": "2027-01-10-great-train-show",
+   "area": "home",
+   "title": "Great Train Show",
+   "category": "community",
+   "start": "2027-01-10T10:00",
+   "venue": "Ohio Expo Center",
+   "cost": "$0–11",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/great-train-show/",
+   "base": 68,
+   "description": "Huge model train and railroadiana show; kids get in free.",
+   "tags": [
+    "family",
+    "trains"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-10T16:00"
+  },
+  {
+   "id": "2027-01-10-metro-parks-winter-hike-series-at-walnut-woods",
+   "area": "home",
+   "title": "Metro Parks Winter Hike Series at Walnut Woods",
+   "category": "community",
+   "start": "2027-01-10T10:00",
+   "venue": "Walnut Woods Metro Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/metro-parks-annual-winter-hike-series/",
+   "base": 75,
+   "description": "Guided winter hike with refreshments.",
+   "tags": [
+    "family",
+    "hiking",
+    "metro-parks"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-10T13:00"
+  },
+  {
+   "id": "2027-01-10-second-sundays-at-ohio-wildlife-center",
+   "area": "home",
+   "title": "Second Sundays at Ohio Wildlife Center",
+   "category": "community",
+   "start": "2027-01-10T13:00",
+   "venue": "Ohio Wildlife Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/2nd-sundays-at-ohio-wildlife-center/",
+   "base": 62,
+   "description": "Monthly open afternoon at the wildlife hospital with animal education.",
+   "tags": [
+    "family",
+    "wildlife"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-10T15:00"
+  },
+  {
+   "id": "2027-01-11-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2027-01-11T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-11T17:00"
+  },
+  {
+   "id": "2027-01-11-library-story-times-around-columbus",
+   "area": "home",
+   "title": "Library story times around Columbus",
+   "category": "community",
+   "start": "2027-01-11",
+   "venue": "Columbus-area libraries",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/reading-fun-story-times-in-columbus/",
+   "base": 40,
+   "description": "Check local library branches for daily storytimes for babies, toddlers and preschoolers.",
+   "tags": [
+    "family",
+    "storytime",
+    "library"
+   ],
+   "source": "Columbus on the Cheap",
+   "allDay": true,
+   "summary": "Times vary by branch."
+  },
+  {
+   "id": "2027-01-12-promusica-storytime",
+   "area": "home",
+   "title": "ProMusica Storytime",
+   "category": "community",
+   "start": "2027-01-12T10:00",
+   "venue": "Columbus-area library",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/promusica-family-friendly-library-concerts/",
+   "base": 50,
+   "description": "Family storytime with live music.",
+   "tags": [
+    "family",
+    "storytime",
+    "music",
+    "library"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-12T11:00"
+  },
+  {
+   "id": "2027-01-12-family-night-at-hofbr-uhaus",
+   "area": "home",
+   "title": "Family Night at Hofbräuhaus",
+   "category": "community",
+   "start": "2027-01-12T18:00",
+   "venue": "Hofbräuhaus Columbus",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/hofbrauhaus-columbus-brewery/",
+   "base": 50,
+   "description": "Tuesday family night at the Hofbräuhaus beer hall.",
+   "tags": [
+    "family",
+    "family-night",
+    "dining"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-12T20:00"
+  },
+  {
+   "id": "2027-01-13-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-13T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-13T11:00"
+  },
+  {
+   "id": "2027-01-13-amc-sensory-friendly-films",
+   "area": "home",
+   "title": "AMC Sensory Friendly Films",
+   "category": "film",
+   "start": "2027-01-13T18:00",
+   "venue": "AMC Theatres",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/amc-sensory-friendly-films/",
+   "base": 45,
+   "description": "Sensory-friendly showings with lights up and sound down.",
+   "tags": [
+    "family",
+    "film",
+    "sensory-friendly"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2027-01-14-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-14T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-14T11:00"
+  },
+  {
+   "id": "2027-01-14-paul-busse-garden-railway",
+   "area": "home",
+   "title": "Paul Busse Garden Railway",
+   "category": "community",
+   "start": "2027-01-14T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/franklin-park-conservatory/",
+   "base": 65,
+   "description": "Model trains wind through miniature landmarks and gardens at Franklin Park Conservatory.",
+   "tags": [
+    "family",
+    "trains",
+    "gardens"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-14T17:00"
+  },
+  {
+   "id": "2027-01-15-indoor-playground-showroom-open-play",
+   "area": "home",
+   "title": "Indoor Playground Showroom open play",
+   "category": "community",
+   "start": "2027-01-15T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4–12",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Open play in the Recreations Outlet indoor playground showroom, open daily.",
+   "tags": [
+    "family",
+    "indoor-play"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-15T17:00"
+  },
+  {
+   "id": "2027-01-15-dublin-ice-rink-at-riverside-crossing",
+   "area": "home",
+   "title": "Dublin Ice Rink at Riverside Crossing",
+   "category": "community",
+   "start": "2027-01-15T17:00",
+   "venue": "Bridge Park",
+   "cost": "$15",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/dublin-ice-rinks/",
+   "base": 60,
+   "description": "Outdoor ice skating at Bridge Park (weather dependent).",
+   "tags": [
+    "family",
+    "dublin",
+    "skating"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-15T22:00"
+  },
+  {
+   "id": "2027-01-16-lowe-s-kids-workshop-winter-play-lodge",
+   "area": "home",
+   "title": "Lowe's Kids Workshop: Winter Play Lodge",
+   "category": "community",
+   "start": "2027-01-16T10:00",
+   "venue": "Lowe's (Columbus area)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/lowes-build-grow-clinics/",
+   "base": 50,
+   "description": "Free hands-on build workshop for kids.",
+   "tags": [
+    "family",
+    "crafts",
+    "workshop"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-16T13:00"
+  },
+  {
+   "id": "2027-01-16-irish-fairy-door-trail",
+   "area": "home",
+   "title": "Irish Fairy Door Trail",
+   "category": "community",
+   "start": "2027-01-16",
+   "venue": "Dublin",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/irish-fairy-door-trail-dublin/",
+   "base": 55,
+   "description": "Self-guided hunt for tiny fairy doors around Dublin.",
+   "tags": [
+    "family",
+    "dublin",
+    "scavenger-hunt"
+   ],
+   "source": "Columbus on the Cheap",
+   "allDay": true,
+   "map": false
+  },
+  {
+   "id": "2027-01-17-promusica-library-concert",
+   "area": "home",
+   "title": "ProMusica Library Concert",
+   "category": "community",
+   "start": "2027-01-17T14:30",
+   "venue": "Upper Arlington Public Library – Main",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/promusica-family-friendly-library-concerts/",
+   "base": 60,
+   "description": "Free family concert by ProMusica at the Upper Arlington library.",
+   "tags": [
+    "family",
+    "music",
+    "upper-arlington",
+    "library"
+   ],
+   "source": "Columbus on the Cheap"
+  },
+  {
+   "id": "2027-01-17-family-open-paint-at-brush-crazy",
+   "area": "home",
+   "title": "Family Open Paint at Brush Crazy",
+   "category": "community",
+   "start": "2027-01-17T13:00",
+   "venue": "Brush Crazy",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/get-creative-at-brush-crazy-art-studio/",
+   "base": 50,
+   "description": "Drop-in family paint session at a paint-your-own studio.",
+   "tags": [
+    "family",
+    "crafts",
+    "art"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-17T15:00"
+  },
+  {
+   "id": "2027-01-18-library-story-times-around-columbus",
+   "area": "home",
+   "title": "Library story times around Columbus",
+   "category": "community",
+   "start": "2027-01-18",
+   "venue": "Columbus-area libraries",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusonthecheap.com/reading-fun-story-times-in-columbus/",
+   "base": 40,
+   "description": "Check local library branches for daily storytimes for babies, toddlers and preschoolers.",
+   "tags": [
+    "family",
+    "storytime",
+    "library"
+   ],
+   "source": "Columbus on the Cheap",
+   "allDay": true,
+   "summary": "Times vary by branch."
+  },
+  {
+   "id": "2027-01-19-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-19T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-19T11:00"
+  },
+  {
+   "id": "2027-01-20-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-20T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-20T11:00"
+  },
+  {
+   "id": "2027-01-21-charitable-play-hours-at-recreations-outlet",
+   "area": "home",
+   "title": "Charitable Play Hours at Recreations Outlet",
+   "category": "community",
+   "start": "2027-01-21T09:00",
+   "venue": "Recreations Outlet",
+   "cost": "$4",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/indoor-play-recreations-outlet/",
+   "base": 45,
+   "description": "Morning open-play hours in an indoor playground showroom for little ones; proceeds support charity.",
+   "tags": [
+    "family",
+    "indoor-play",
+    "toddler"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-21T11:00"
+  },
+  {
+   "id": "2027-01-20-star-lanes-kids-eat-free",
+   "area": "home",
+   "title": "Star Lanes Kids Eat Free",
+   "category": "community",
+   "start": "2027-01-20T17:00",
+   "venue": "Star Lanes Polaris",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusonthecheap.com/star-lanes-specials/",
+   "base": 40,
+   "description": "Kids eat free at the Polaris bowling center on Wednesday evenings.",
+   "tags": [
+    "family",
+    "bowling",
+    "dining"
+   ],
+   "source": "Columbus on the Cheap",
+   "end": "2027-01-20T22:00"
+  },
+  {
+   "id": "2026-12-12-cavs-vs-golden-state-warriors",
+   "area": "home",
+   "title": "Cavs vs. Golden State Warriors",
+   "category": "sports",
+   "start": "2026-12-12T20:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the Golden State Warriors.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus."
+  },
+  {
+   "id": "2026-12-15-cavs-vs-san-antonio-spurs",
+   "area": "home",
+   "title": "Cavs vs. San Antonio Spurs",
+   "category": "sports",
+   "start": "2026-12-15T20:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the San Antonio Spurs.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus. TV: NBC."
+  },
+  {
+   "id": "2026-12-16-cavs-at-magic",
+   "area": "home",
+   "title": "Cavs at Magic",
+   "category": "sports",
+   "start": "2026-12-16T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Orlando Magic. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2026-12-18-cavs-at-pistons",
+   "area": "home",
+   "title": "Cavs at Pistons",
+   "category": "sports",
+   "start": "2026-12-18T19:30",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Detroit Pistons. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2026-12-20-cavs-vs-utah-jazz",
+   "area": "home",
+   "title": "Cavs vs. Utah Jazz",
+   "category": "sports",
+   "start": "2026-12-20T18:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the Utah Jazz.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus."
+  },
+  {
+   "id": "2026-12-21-cavs-vs-new-york-knicks",
+   "area": "home",
+   "title": "Cavs vs. New York Knicks",
+   "category": "sports",
+   "start": "2026-12-21T19:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the New York Knicks.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus. TV: Peacock."
+  },
+  {
+   "id": "2026-12-23-cavs-at-wizards",
+   "area": "home",
+   "title": "Cavs at Wizards",
+   "category": "sports",
+   "start": "2026-12-23T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Washington Wizards. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2026-12-27-cavs-vs-washington-wizards",
+   "area": "home",
+   "title": "Cavs vs. Washington Wizards",
+   "category": "sports",
+   "start": "2026-12-27T18:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the Washington Wizards.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus."
+  },
+  {
+   "id": "2026-12-28-cavs-at-celtics",
+   "area": "home",
+   "title": "Cavs at Celtics",
+   "category": "sports",
+   "start": "2026-12-28T20:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Boston Celtics. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false,
+   "summary": "TV: NBC."
+  },
+  {
+   "id": "2026-12-31-cavs-vs-la-clippers",
+   "area": "home",
+   "title": "Cavs vs. LA Clippers",
+   "category": "sports",
+   "start": "2026-12-31T15:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the LA Clippers.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus."
+  },
+  {
+   "id": "2027-01-02-cavs-at-hornets",
+   "area": "home",
+   "title": "Cavs at Hornets",
+   "category": "sports",
+   "start": "2027-01-02T13:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Charlotte Hornets. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-03-cavs-at-rockets",
+   "area": "home",
+   "title": "Cavs at Rockets",
+   "category": "sports",
+   "start": "2027-01-03T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Houston Rockets. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-05-cavs-vs-toronto-raptors",
+   "area": "home",
+   "title": "Cavs vs. Toronto Raptors",
+   "category": "sports",
+   "start": "2027-01-05T19:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the Toronto Raptors.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus."
+  },
+  {
+   "id": "2027-01-07-cavs-at-magic",
+   "area": "home",
+   "title": "Cavs at Magic",
+   "category": "sports",
+   "start": "2027-01-07T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Orlando Magic. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-09-cavs-vs-denver-nuggets",
+   "area": "home",
+   "title": "Cavs vs. Denver Nuggets",
+   "category": "sports",
+   "start": "2027-01-09T17:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the Denver Nuggets.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus."
+  },
+  {
+   "id": "2027-01-11-cavs-at-timberwolves",
+   "area": "home",
+   "title": "Cavs at Timberwolves",
+   "category": "sports",
+   "start": "2027-01-11T20:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Minnesota Timberwolves. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-13-cavs-at-hawks",
+   "area": "home",
+   "title": "Cavs at Hawks",
+   "category": "sports",
+   "start": "2027-01-13T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Atlanta Hawks. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-15-cavs-at-bucks",
+   "area": "home",
+   "title": "Cavs at Bucks",
+   "category": "sports",
+   "start": "2027-01-15T20:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Milwaukee Bucks. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-16-cavs-at-grizzlies",
+   "area": "home",
+   "title": "Cavs at Grizzlies",
+   "category": "sports",
+   "start": "2027-01-16T20:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Memphis Grizzlies. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-18-cavs-vs-detroit-pistons",
+   "area": "home",
+   "title": "Cavs vs. Detroit Pistons",
+   "category": "sports",
+   "start": "2027-01-18T12:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 58,
+   "description": "Cleveland Cavaliers host the Detroit Pistons.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus. TV: NBC."
+  },
+  {
+   "id": "2027-01-21-cavs-at-nets",
+   "area": "home",
+   "title": "Cavs at Nets",
+   "category": "sports",
+   "start": "2027-01-21T19:30",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Brooklyn Nets. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / SportsBrackets",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2026-12-29-ohio-state-women-s-basketball-vs-oregon",
+   "area": "home",
+   "title": "Ohio State women's basketball vs. Oregon",
+   "category": "sports",
+   "start": "2026-12-29",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 62,
+   "description": "The Buckeyes women's basketball team hosts Oregon in a Big Ten game at the Schottenstein Center. A good women's sports outing for the kids.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes"
+   ],
+   "source": "ABC6 / Ohio State Athletics",
+   "allDay": true,
+   "summary": "Tip time not announced yet; check the schedule.",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-02-ohio-state-women-s-basketball-vs-maryland",
+   "area": "home",
+   "title": "Ohio State women's basketball vs. Maryland",
+   "category": "sports",
+   "start": "2027-01-02",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 62,
+   "description": "The Buckeyes women's basketball team hosts Maryland in a Big Ten game at the Schottenstein Center. A good women's sports outing for the kids.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes"
+   ],
+   "source": "ABC6 / Ohio State Athletics",
+   "allDay": true,
+   "summary": "Tip time not announced yet; check the schedule.",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-13-ohio-state-women-s-basketball-vs-illinois",
+   "area": "home",
+   "title": "Ohio State women's basketball vs. Illinois",
+   "category": "sports",
+   "start": "2027-01-13",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 62,
+   "description": "The Buckeyes women's basketball team hosts Illinois in a Big Ten game at the Schottenstein Center. A good women's sports outing for the kids.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes"
+   ],
+   "source": "ABC6 / Ohio State Athletics",
+   "allDay": true,
+   "summary": "Tip time not announced yet; check the schedule.",
+   "team": "buckeyes"
   }
  ]
 }
