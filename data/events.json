@@ -1,178 +1,6 @@
 {
- "updated": "2026-12-10T12:00:00-05:00",
+ "updated": "2026-12-14T13:30:00-05:00",
  "events": [
-  {
-   "id": "2026-10-28-beers-and-board-games",
-   "area": "home",
-   "title": "Beers and Board Games",
-   "category": "community",
-   "start": "2026-10-28T17:30",
-   "venue": "Honest Friend Brewing",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 88,
-   "description": "Weekly board game night at Honest Friend Brewing.",
-   "tags": [
-    "board-games",
-    "brewery"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-28-biohazard-malady-s-monster-smash",
-   "area": "home",
-   "title": "Biohazard: Malady's Monster Smash",
-   "category": "nightlife",
-   "start": "2026-10-28T19:00",
-   "venue": "Spacebar",
-   "cost": "$12",
-   "free": false,
-   "url": "https://spacebarcolumbus.com",
-   "base": 70,
-   "description": "Halloween-week night at Spacebar.",
-   "tags": [
-    "goth",
-    "dance-night",
-    "halloween"
-   ],
-   "source": "Cringe.com",
-   "summary": "Time shown is doors; showtime not listed."
-  },
-  {
-   "id": "2026-10-29-willi-carlisle",
-   "area": "home",
-   "title": "Willi Carlisle",
-   "category": "music",
-   "start": "2026-10-29",
-   "allDay": true,
-   "venue": "Skully's Music Diner",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.songkick.com/concerts/43322935-willi-carlisle-at-skullys-music-diner",
-   "base": 74,
-   "description": "Live show at Skully's.",
-   "tags": [
-    "folk",
-    "live-music"
-   ],
-   "source": "Songkick"
-  },
-  {
-   "id": "2026-10-29-the-wrecks-and-worry-club",
-   "area": "home",
-   "title": "The Wrecks and Worry Club",
-   "category": "music",
-   "start": "2026-10-29",
-   "allDay": true,
-   "venue": "Newport Music Hall",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.songkick.com/concerts/43323434-laszewo-at-newport-music-hall",
-   "base": 70,
-   "description": "Indie/alt rock double bill at Newport Music Hall.",
-   "tags": [
-    "indie-rock",
-    "live-music"
-   ],
-   "source": "Songkick"
-  },
-  {
-   "id": "2026-10-29-morticia-s-night-market-live-music",
-   "area": "home",
-   "title": "Morticia's Night Market: live music",
-   "category": "community",
-   "start": "2026-10-29T18:00",
-   "venue": "North Market Bridge Park",
-   "cost": "Free",
-   "free": true,
-   "url": "http://northmarket.com/events/",
-   "base": 70,
-   "description": "Free night market with live music at North Market Bridge Park.",
-   "tags": [
-    "market",
-    "halloween",
-    "night-market"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-29-wake-the-dead-zanias-automelodi-sleek-te",
-   "area": "home",
-   "title": "Wake the Dead: Zanias, Automelodi, Sleek Teeth, MOTHER",
-   "category": "music",
-   "start": "2026-10-29T19:00",
-   "venue": "Black Swan Bar & Grill",
-   "cost": "$20/$25",
-   "free": false,
-   "url": "https://cringe.com/shows.php",
-   "base": 78,
-   "description": "Zanias, Automelodi, Sleek Teeth and MOTHER play a dark-leaning bill, followed by a Witching Hour Halloween party.",
-   "tags": [
-    "goth",
-    "darkwave",
-    "synth",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-29-sunset-movie-the-sixth-sense",
-   "area": "home",
-   "title": "Sunset Movie: The Sixth Sense",
-   "category": "film",
-   "start": "2026-10-29T19:00",
-   "venue": "Columbus Commons",
-   "cost": "Free",
-   "free": true,
-   "url": "https://cringe.com/shows.php",
-   "base": 68,
-   "description": "Free outdoor screening of The Sixth Sense at Columbus Commons.",
-   "tags": [
-    "film",
-    "outdoor",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-29-halloween-cover-show-the-mighty-kites-th",
-   "area": "home",
-   "title": "Halloween Cover Show: The Mighty Kites, The Wham Shakes, Cameo, Seph",
-   "category": "music",
-   "start": "2026-10-29T19:00",
-   "venue": "Spacebar",
-   "cost": "$5",
-   "free": false,
-   "url": "https://spacebarcolumbus.com",
-   "base": 62,
-   "description": "Halloween cover show at Spacebar.",
-   "tags": [
-    "live-music",
-    "cover-show",
-    "halloween"
-   ],
-   "source": "Cringe.com",
-   "summary": "Time shown is doors; showtime not listed."
-  },
-  {
-   "id": "2026-10-29-flooding-w-wujeria",
-   "area": "home",
-   "title": "Flooding w/ Wujeria",
-   "category": "music",
-   "start": "2026-10-29T20:00",
-   "venue": "Rumba Cafe",
-   "cost": "$15",
-   "free": false,
-   "url": "https://columbusrumbacafe.com",
-   "base": 66,
-   "description": "Flooding with Wujeria at Rumba Cafe.",
-   "tags": [
-    "indie-rock",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
   {
    "id": "2026-10-30-american-aquarium",
    "area": "home",
@@ -1154,25 +982,6 @@
     "live-music"
    ],
    "source": "Songkick"
-  },
-  {
-   "id": "2026-10-28-silents-synced-nosferatu-1922-with-music",
-   "area": "home",
-   "title": "Silents Synced: Nosferatu (1922) with music by Radiohead",
-   "category": "film",
-   "start": "2026-10-28T19:45",
-   "venue": "Gateway Film Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
-   "base": 80,
-   "description": "F. W. Murnau's 1922 silent vampire classic, screened with a soundtrack synced to Radiohead's music. Part of the From the Collection repertory series.",
-   "tags": [
-    "repertory",
-    "horror",
-    "one-night"
-   ],
-   "source": "Gateway Film Center"
   },
   {
    "id": "2026-10-29-fjord",
@@ -9240,6 +9049,104 @@
    "allDay": true,
    "summary": "Tip time not announced yet; check the schedule.",
    "team": "buckeyes"
+  },
+  {
+   "id": "2026-12-17-lament-at-cure",
+   "area": "home",
+   "title": "LaMent at Cure",
+   "category": "nightlife",
+   "start": "2026-12-17T21:00",
+   "venue": "Cure Coffee & Cocktails",
+   "cost": "Free",
+   "free": true,
+   "url": "https://deadsoulsofcolumbus.substack.com/p/december-14-20-events",
+   "base": 72,
+   "description": "Winter dance night with DJs VI0LET and Idolon, drinks and patio fires.",
+   "tags": [
+    "goth",
+    "dance-night",
+    "dj"
+   ],
+   "source": "Dead Souls of Columbus"
+  },
+  {
+   "id": "2026-12-19-orbit-far-outer-space-disco",
+   "area": "home",
+   "title": "ORBIT Far Outer Space Disco",
+   "category": "nightlife",
+   "start": "2026-12-19T21:00",
+   "venue": "Spacebar",
+   "cost": "$5, 21+",
+   "free": false,
+   "url": "https://deadsoulsofcolumbus.substack.com/p/december-14-20-events",
+   "base": 68,
+   "description": "Cosmic disco night of classic, funky and nu-disco plus Motown, with DJs INNER-G and MUST BE NIK.",
+   "tags": [
+    "dj",
+    "dance-night",
+    "disco"
+   ],
+   "source": "Dead Souls of Columbus"
+  },
+  {
+   "id": "2026-12-18-the-casualties-at-ace-of-cups",
+   "area": "home",
+   "title": "The Casualties: People over Power tour",
+   "category": "music",
+   "start": "2026-12-18T18:00",
+   "venue": "Ace of Cups",
+   "cost": "See site",
+   "free": null,
+   "url": "https://deadsoulsofcolumbus.substack.com/p/december-14-20-events",
+   "base": 60,
+   "description": "Punk show on the People over Power tour with Bullshit Detector and Howling Commandos.",
+   "tags": [
+    "punk",
+    "concert"
+   ],
+   "source": "Dead Souls of Columbus"
+  },
+  {
+   "id": "2026-12-19-punk-rock-pawn-shop",
+   "area": "home",
+   "title": "Punk Rock Pawn Shop",
+   "category": "community",
+   "start": "2026-12-19T12:00",
+   "venue": "Ace of Cups",
+   "cost": "Free, all ages",
+   "free": true,
+   "url": "https://deadsoulsofcolumbus.substack.com/p/december-14-20-events",
+   "base": 62,
+   "description": "Holiday market with vendors selling VHS tapes, art, guitar pedals, vintage clothing, records, comics and oddities.",
+   "tags": [
+    "market",
+    "shopping",
+    "punk"
+   ],
+   "source": "Dead Souls of Columbus",
+   "end": "2026-12-19T17:00"
+  },
+  {
+   "id": "2027-01-23-cct-winter-academy-story-explorers",
+   "area": "home",
+   "title": "Winter Academy: Story Explorers (ages 3–6)",
+   "category": "community",
+   "start": "2027-01-23T09:15",
+   "venue": "CCT Naghten",
+   "cost": "See site (registration, waitlist)",
+   "free": null,
+   "url": "https://www.tickettailor.com/events/columbuschildrenstheatre/2491830",
+   "base": 40,
+   "description": "45-minute Saturday class for ages 3–6 at Columbus Children's Theatre: pirates, mermaids and sea animals through storytelling, music and movement. Runs Saturdays Jan 23–Mar 6.",
+   "tags": [
+    "family",
+    "kids",
+    "theater",
+    "class"
+   ],
+   "source": "Columbus Children's Theatre",
+   "end": "2027-01-23T10:00",
+   "address": "177 E Naghten St, Columbus, OH 43215"
   }
  ]
 }
