@@ -1,284 +1,6 @@
 {
- "updated": "2026-12-14T13:30:00-05:00",
+ "updated": "2026-12-17T10:30:00-05:00",
  "events": [
-  {
-   "id": "2026-10-30-american-aquarium",
-   "area": "home",
-   "title": "American Aquarium",
-   "category": "music",
-   "start": "2026-10-30",
-   "allDay": true,
-   "venue": "Rumba Cafe",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
-   "base": 66,
-   "description": "Americana/alt-country band at Rumba Cafe, a ~200-capacity room.",
-   "tags": [
-    "americana",
-    "live-music"
-   ],
-   "source": "Songkick"
-  },
-  {
-   "id": "2026-10-30-d-a-de-los-muertos-at-the-wexner-center",
-   "area": "home",
-   "title": "Día de los muertos at the Wexner Center",
-   "category": "community",
-   "start": "2026-10-30T17:00",
-   "venue": "Wexner Center for the Arts",
-   "cost": "Free",
-   "free": true,
-   "url": "http://wexarts.org",
-   "base": 58,
-   "description": "Día de los muertos poetry readings and dance performances; free with ticket.",
-   "tags": [
-    "dia-de-los-muertos",
-    "performance"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-30-the-damned",
-   "area": "home",
-   "title": "The Damned",
-   "category": "music",
-   "start": "2026-10-30T19:00",
-   "venue": "Newport Music Hall",
-   "cost": "From about $63 (resale)",
-   "free": false,
-   "url": "https://www.tickpick.com/buy-the-damned-tickets-newport-music-hall-10-30-26-7pm/7896693/",
-   "base": 82,
-   "description": "The British punk and goth-rock pioneers behind 'New Rose' play Newport Music Hall.",
-   "tags": [
-    "punk",
-    "goth",
-    "post-punk",
-    "live-music"
-   ],
-   "source": "TickPick"
-  },
-  {
-   "id": "2026-10-30-haunted-fest-2026-it-s-murph-mph-twin-di",
-   "area": "home",
-   "title": "Haunted Fest 2026: It's Murph, MPH, Twin Diplomacy, SKILAH",
-   "category": "music",
-   "start": "2026-10-30T19:00",
-   "venue": "KEMBA Live!",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 60,
-   "description": "Haunted Fest 2026 at KEMBA Live! with It's Murph, MPH, Twin Diplomacy and SKILAH.",
-   "tags": [
-    "live-music",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-30-the-curse-of-mummula-album-release-creep",
-   "area": "home",
-   "title": "The Curse of Mummula - Album Release, Creeping Nun, Emmy Lazarus and the Rece...",
-   "category": "music",
-   "start": "2026-10-30T19:00",
-   "venue": "Spacebar",
-   "cost": "$8/$10",
-   "free": false,
-   "url": "https://spacebarcolumbus.com",
-   "base": 74,
-   "description": "Album release show with Creeping Nun and Emmy Lazarus and the Recently Deceased.",
-   "tags": [
-    "indie-rock",
-    "live-music",
-    "halloween"
-   ],
-   "source": "Cringe.com",
-   "summary": "Time shown is doors; showtime not listed."
-  },
-  {
-   "id": "2026-10-30-nosferatu-with-live-organ-accompaniment",
-   "area": "home",
-   "title": "Nosferatu with live organ accompaniment",
-   "category": "film",
-   "start": "2026-10-30T19:30",
-   "venue": "First Congregational Church",
-   "cost": "Free",
-   "free": true,
-   "url": "https://cringe.com/shows.php",
-   "base": 86,
-   "description": "Joshua Stafford plays live organ accompaniment to the silent film Nosferatu.",
-   "tags": [
-    "film",
-    "silent-film",
-    "halloween",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-30-lower-level-freaky-friday-a-70s-threads-",
-   "area": "home",
-   "title": "Lower Level: Freaky Friday: A 70s Threads Party - Blancaflor b3b Jar b3b Weldun",
-   "category": "nightlife",
-   "start": "2026-10-30T21:00",
-   "venue": "The Cave",
-   "cost": "$15",
-   "free": false,
-   "url": "https://cringe.com/shows.php",
-   "base": 70,
-   "description": "A 70s threads dance party at The Cave.",
-   "tags": [
-    "dance-night"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-30-worst-ghoul-in-america-hot-girl-hallowee",
-   "area": "home",
-   "title": "Worst Ghoul In America: Hot Girl Halloween Dance Night",
-   "category": "nightlife",
-   "start": "2026-10-30T22:00",
-   "venue": "Ace of Cups",
-   "cost": "$15.46",
-   "free": false,
-   "url": "https://aceofcupsbar.com/",
-   "base": 76,
-   "description": "Halloween dance night at Ace of Cups.",
-   "tags": [
-    "dance-night",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-31-studio-saturdays-open-studios-market-gal",
-   "area": "home",
-   "title": "Studio Saturdays: Open Studios, Market & Gallery",
-   "category": "community",
-   "start": "2026-10-31T12:00",
-   "venue": "400 West Rich",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 62,
-   "description": "Open studios, market and gallery at 400 West Rich.",
-   "tags": [
-    "market",
-    "art",
-    "makers"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-31-halloween-party",
-   "area": "home",
-   "title": "Halloween Party",
-   "category": "food",
-   "start": "2026-10-31T15:00",
-   "venue": "Seventh Son Brewing",
-   "cost": "See site",
-   "free": null,
-   "url": "http://seventhsonbrewing.com",
-   "base": 64,
-   "description": "Afternoon Halloween party at Seventh Son Brewing.",
-   "tags": [
-    "brewery",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-31-skully-s-halloween-bash-2026",
-   "area": "home",
-   "title": "Skully's Halloween Bash 2026",
-   "category": "nightlife",
-   "start": "2026-10-31T20:00",
-   "venue": "Skully's",
-   "cost": "$20",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 72,
-   "description": "Halloween bash at Skully's; free until 10 p.m.",
-   "tags": [
-    "dance-night",
-    "halloween"
-   ],
-   "source": "Cringe.com",
-   "summary": "Time shown is doors; showtime not listed."
-  },
-  {
-   "id": "2026-10-31-candy-rain-sinners-ball",
-   "area": "home",
-   "title": "Candy Rain - Sinners Ball",
-   "category": "nightlife",
-   "start": "2026-10-31T21:00",
-   "venue": "Ace of Cups",
-   "cost": "$10",
-   "free": false,
-   "url": "https://aceofcupsbar.com/",
-   "base": 66,
-   "description": "Halloween dance night at Ace of Cups.",
-   "tags": [
-    "dance-night",
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-10-31-top-floor-the-excellence-after-party-kid",
-   "area": "home",
-   "title": "Top Floor: The Excellence After Party: Kid Capri",
-   "category": "nightlife",
-   "start": "2026-10-31T23:00",
-   "venue": "COSI",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 40,
-   "description": "Late-night party at COSI.",
-   "tags": [
-    "halloween"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-01-community-days-d-a-de-los-muertos",
-   "area": "home",
-   "title": "Community Days: Día de los Muertos",
-   "category": "museum",
-   "start": "2026-11-01T10:00",
-   "venue": "Columbus Museum of Art",
-   "cost": "Free",
-   "free": true,
-   "url": "http://columbusmuseum.org",
-   "base": 72,
-   "description": "Free Día de los Muertos community day for all ages at the Columbus Museum of Art.",
-   "tags": [
-    "family",
-    "museum",
-    "dia-de-los-muertos"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-01-maddie-zahm-with-semler",
-   "area": "home",
-   "title": "Maddie Zahm with Semler",
-   "category": "music",
-   "start": "2026-11-01T19:00",
-   "venue": "Skully's",
-   "cost": "$30/$38",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 50,
-   "description": "Maddie Zahm's Everything All The Time Tour with Semler.",
-   "tags": [
-    "live-music",
-    "pop"
-   ],
-   "source": "Cringe.com"
-  },
   {
    "id": "2026-11-02-post-animal-maybe-you-have-to-tour",
    "area": "home",
@@ -1045,25 +767,6 @@
    "source": "Gateway Film Center"
   },
   {
-   "id": "2026-10-30-wild-horse-nine-sneak-preview",
-   "area": "home",
-   "title": "Wild Horse Nine: sneak preview",
-   "category": "film",
-   "start": "2026-10-30T19:00",
-   "venue": "Gateway Film Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
-   "base": 72,
-   "description": "Early screening of Martin McDonagh's new film, in which CIA agents face a trust-testing mission to Easter Island.",
-   "summary": "Also listed Nov 5.",
-   "tags": [
-    "new-release",
-    "one-night"
-   ],
-   "source": "Gateway Film Center"
-  },
-  {
    "id": "2026-10-30-wild-at-heart-1990-4k-restoration",
    "area": "home",
    "title": "Wild at Heart (1990) 4K restoration",
@@ -1101,27 +804,6 @@
     "repertory",
     "family",
     "animation"
-   ],
-   "source": "Gateway Film Center"
-  },
-  {
-   "id": "2026-10-31-hitchcocktober-psycho-1960-4k-restoratio",
-   "area": "home",
-   "title": "Hitchcocktober: Psycho (1960) 4K restoration",
-   "category": "film",
-   "start": "2026-10-31",
-   "allDay": true,
-   "until": "2026-11-01",
-   "venue": "Gateway Film Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://gatewayfilmcenter.org/hitchcocktober/",
-   "base": 74,
-   "description": "Alfred Hitchcock's thriller set at the Bates Motel, in 4K. The last film in Gateway's Hitchcocktober series.",
-   "tags": [
-    "repertory",
-    "horror",
-    "classic"
    ],
    "source": "Gateway Film Center"
   },
@@ -1955,116 +1637,6 @@
     "family"
    ],
    "source": "Fairs & Festivals"
-  },
-  {
-   "id": "2026-10-31-friko-something-worth-waiting-for-tour",
-   "area": "home",
-   "title": "Friko: Something Worth Waiting For Tour",
-   "category": "music",
-   "start": "2026-10-31T20:00",
-   "venue": "A&R Music Bar",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com",
-   "base": 70,
-   "description": "Chicago indie rock band Friko on tour behind their album Where we've been, Where we go from here, at a Columbus club show.",
-   "tags": [
-    "indie rock",
-    "concert"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-10-31-haunted-toy-shoppe",
-   "area": "home",
-   "title": "Haunted Toy Shoppe",
-   "category": "theater",
-   "start": "2026-10-31T14:00",
-   "venue": "Columbus Dance Theatre",
-   "cost": "$20 ($10 student)",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 55,
-   "description": "A Halloween-season dance theatre production with three afternoon performances; family friendly timing.",
-   "tags": [
-    "family",
-    "dance",
-    "halloween"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-01-haunted-toy-shoppe",
-   "area": "home",
-   "title": "Haunted Toy Shoppe",
-   "category": "theater",
-   "start": "2026-11-01T14:00",
-   "venue": "Columbus Dance Theatre",
-   "cost": "$20 ($10 student)",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 50,
-   "description": "Sunday performances (2pm, 3:30pm, 5pm) of the Halloween-season dance theatre production.",
-   "tags": [
-    "family",
-    "dance",
-    "halloween"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-01-teen-jesus-and-the-jean-teasers",
-   "area": "home",
-   "title": "Teen Jesus and the Jean Teasers",
-   "category": "music",
-   "start": "2026-11-01T18:00",
-   "venue": "Ace of Cups",
-   "cost": "$20",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 62,
-   "description": "Australian rock band Teen Jesus and the Jean Teasers play a Sunday-evening show.",
-   "tags": [
-    "indie rock",
-    "concert"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-01-sunday-sessions-vol-4-spooky-sessions",
-   "area": "home",
-   "title": "Sunday Sessions Vol. 4: Spooky Sessions",
-   "category": "nightlife",
-   "start": "2026-11-01T18:00",
-   "venue": "Cure 614",
-   "cost": "Free",
-   "free": true,
-   "url": "https://cringe.com",
-   "base": 52,
-   "description": "Free Sunday evening spooky-themed music session, 6-10pm.",
-   "tags": [
-    "music",
-    "halloween"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-01-lee-gantt",
-   "area": "home",
-   "title": "Lee Gantt",
-   "category": "music",
-   "start": "2026-11-01T11:30",
-   "venue": "Bristol Republic",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com",
-   "base": 38,
-   "description": "Daytime live music at Bristol Republic, 11:30am-2:30pm.",
-   "tags": [
-    "live music",
-    "brunch"
-   ],
-   "source": "Cringe"
   },
   {
    "id": "2026-11-06-yachtopia-live-band-yacht-rock-party",
@@ -9147,6 +8719,1934 @@
    "source": "Columbus Children's Theatre",
    "end": "2027-01-23T10:00",
    "address": "177 E Naghten St, Columbus, OH 43215"
+  },
+  {
+   "id": "2026-12-17-shakey-graves-fondness-etc-tour",
+   "area": "home",
+   "title": "Shakey Graves: Fondness, Etc. Tour",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Newport Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 70,
+   "description": "Austin singer-songwriter Shakey Graves on his Fondness, Etc. tour.",
+   "tags": [
+    "indie",
+    "americana"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-florry",
+   "area": "home",
+   "title": "Florry",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Ace of Cups",
+   "cost": "$19.79",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 65,
+   "description": "Philadelphia indie/country-rock band Florry. All ages.",
+   "tags": [
+    "indie",
+    "rock",
+    "all-ages"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-oliver-hazard",
+   "area": "home",
+   "title": "Oliver Hazard",
+   "category": "music",
+   "start": "2026-12-17T19:30",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Ohio indie-folk trio Oliver Hazard.",
+   "tags": [
+    "indie",
+    "folk"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-angela-perley-with-country-honk",
+   "area": "home",
+   "title": "Angela Perley with Country Honk",
+   "category": "music",
+   "start": "2026-12-17T19:30",
+   "venue": "Natalie's Grandview",
+   "cost": "$25",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Columbus songwriter Angela Perley with special guest Country Honk in the Music Hall.",
+   "tags": [
+    "indie",
+    "americana",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-sarah-colonna",
+   "area": "home",
+   "title": "Sarah Colonna",
+   "category": "comedy",
+   "start": "2026-12-17T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$27–37",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Stand-up from comedian and writer Sarah Colonna.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-wax-cafe-all-vinyl-house-night",
+   "area": "home",
+   "title": "Wax Cafe: All-Vinyl House Night",
+   "category": "nightlife",
+   "start": "2026-12-17T20:00",
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "All-vinyl house night with Chris Mckee & friends.",
+   "tags": [
+    "dance",
+    "house",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-adam-remnant-w-mery-steel",
+   "area": "home",
+   "title": "Adam Remnant w/ Mery Steel",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "$9.45",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Local songwriter Adam Remnant with Mery Steel.",
+   "tags": [
+    "indie",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-king-buffalo-with-doom-gong",
+   "area": "home",
+   "title": "King Buffalo with Doom Gong",
+   "category": "music",
+   "start": "2026-12-18T20:00",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 65,
+   "description": "Rochester psych-rock trio King Buffalo with Doom Gong. Doors 7pm.",
+   "tags": [
+    "rock",
+    "psych"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-the-husbands-w-engine-henry-harnetty",
+   "area": "home",
+   "title": "The Husbands w/ Engine & Henry Harnetty",
+   "category": "music",
+   "start": "2026-12-18T20:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "$9.45",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 65,
+   "description": "Local indie bill: The Husbands, Engine and Henry Harnetty. Ages 18+.",
+   "tags": [
+    "indie",
+    "local",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-the-floorwalkers-annual-holiday-show-night-1",
+   "area": "home",
+   "title": "The Floorwalkers Annual Holiday Show (Night 1)",
+   "category": "music",
+   "start": "2026-12-18T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "$26",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Columbus rock band The Floorwalkers' annual holiday show, first of two nights. All ages.",
+   "tags": [
+    "rock",
+    "local",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-server-silicon-death-ray-lore",
+   "area": "home",
+   "title": "Server, Silicon Death Ray, Lore",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Three-band local bill at Spacebar.",
+   "tags": [
+    "indie",
+    "local",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-bike-routes",
+   "area": "home",
+   "title": "Bike Routes",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "A&R Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Bike Routes at A&R Music Bar.",
+   "tags": [
+    "indie",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-al-jackson",
+   "area": "home",
+   "title": "Al Jackson",
+   "category": "comedy",
+   "start": "2026-12-18T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$22",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Stand-up from Al Jackson.",
+   "summary": "Also 9:45pm; plus Sat 6:30 and 9:15pm.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-detachi-album-release-party",
+   "area": "home",
+   "title": "Detachi Album Release Party",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Detachi album release with Veronica Violence, Srry2LuvU and Typo.2x.",
+   "tags": [
+    "local",
+    "punk"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-axemas-2026",
+   "area": "home",
+   "title": "Axemas 2026",
+   "category": "music",
+   "start": "2026-12-19T18:00",
+   "venue": "A&R Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Axemas 2026 holiday rock show.",
+   "tags": [
+    "rock",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-eddie-9v-w-leroy-from-the-north-birdy-and-the-wingmen",
+   "area": "home",
+   "title": "Eddie 9V w/ Leroy From The North & Birdy and the Wingmen",
+   "category": "music",
+   "start": "2026-12-19T19:30",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Atlanta blues-soul guitarist Eddie 9V with two openers.",
+   "summary": "Listed as low tickets.",
+   "tags": [
+    "blues",
+    "soul"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-the-floorwalkers-annual-holiday-show-night-2",
+   "area": "home",
+   "title": "The Floorwalkers Annual Holiday Show (Night 2)",
+   "category": "music",
+   "start": "2026-12-19T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Second night of The Floorwalkers' annual holiday show.",
+   "tags": [
+    "rock",
+    "local",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-matternews-benefit-ft-giant-claw-mark-scott",
+   "area": "home",
+   "title": "MatterNews Benefit ft. Giant Claw & Mark Scott",
+   "category": "music",
+   "start": "2026-12-19T19:00",
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Benefit show with Giant Claw, Mark Scott (Villagerrr), Jacoti Sommes and Powers / Rolin Duo.",
+   "tags": [
+    "electronic",
+    "experimental",
+    "benefit"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-pcrf-benefit-hummus-vacuum-lucky-shot-sheller-still-tired",
+   "area": "home",
+   "title": "PCRF Benefit: Hummus Vacuum, Lucky Shot, Sheller, Still Tired",
+   "category": "music",
+   "start": "2026-12-19T18:30",
+   "venue": "Dirty Dungarees",
+   "cost": "$10, pay what you can",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Four local bands play a benefit for the Palestine Children's Relief Fund.",
+   "tags": [
+    "indie",
+    "local",
+    "benefit"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-duke-ellington-s-nutcracker-suite",
+   "area": "home",
+   "title": "Duke Ellington's Nutcracker Suite",
+   "category": "music",
+   "start": "2026-12-19T20:00",
+   "venue": "Lincoln Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Ellington and Strayhorn's jazz take on the Nutcracker.",
+   "summary": "Also 3pm.",
+   "tags": [
+    "jazz",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-mojoflo-jingle-jam-2026",
+   "area": "home",
+   "title": "Mojoflo Jingle Jam 2026",
+   "category": "music",
+   "start": "2026-12-19T18:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Columbus funk/soul band Mojoflo's holiday show in the Music Hall.",
+   "summary": "Two shows, 6pm and 9pm.",
+   "tags": [
+    "funk",
+    "holiday",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-restart-house-music-dance-party",
+   "area": "home",
+   "title": "Restart House Music Dance Party",
+   "category": "nightlife",
+   "start": "2026-12-19T20:00",
+   "venue": "Brothers Drake Meadery & Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "House music dance party, 8pm to midnight.",
+   "tags": [
+    "dance",
+    "house",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-toy-drive-show-coward-cthultists-ourloveliesburied-tundra",
+   "area": "home",
+   "title": "Toy Drive Show: Coward, Cthultists, ourloveliesburied, Tundra",
+   "category": "music",
+   "start": "2026-12-20T18:00",
+   "venue": "Ace of Cups",
+   "cost": "$5 or a new toy",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Heavy local bill; admission is $5 or a new toy for the drive. All ages.",
+   "tags": [
+    "metal",
+    "local",
+    "benefit"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-cinema-cabaret-the-rocky-horror-picture-show",
+   "area": "home",
+   "title": "Cinema Cabaret: The Rocky Horror Picture Show",
+   "category": "film",
+   "start": "2026-12-20T20:30",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Rocky Horror screening with a live drag and burlesque shadow cast.",
+   "tags": [
+    "film",
+    "drag",
+    "burlesque"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-modular-synth-workshop-with-eden-grey",
+   "area": "home",
+   "title": "Modular Synth Workshop with Eden Grey",
+   "category": "talk",
+   "start": "2026-12-20T17:00",
+   "venue": "Honest Friend Brewing",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Free modular synth workshop at the brewery.",
+   "tags": [
+    "brewery",
+    "music",
+    "workshop"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-the-wonderfool-6th-annual-holiday-show",
+   "area": "home",
+   "title": "The Wonderfool: 6th Annual Holiday Show",
+   "category": "music",
+   "start": "2026-12-20T20:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Columbus band The Wonderfool's annual holiday show with special guest Trey Hedrick.",
+   "tags": [
+    "indie",
+    "local",
+    "holiday",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-the-everlasting-happiness-christmas-show",
+   "area": "home",
+   "title": "The Everlasting Happiness Christmas Show",
+   "category": "music",
+   "start": "2026-12-20T16:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Christmas show with Jeff Tobin and the 1990s, The Headwaters and Neal Havener.",
+   "tags": [
+    "local",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-columbus-symphony-handel-s-messiah",
+   "area": "home",
+   "title": "Columbus Symphony: Handel's Messiah",
+   "category": "music",
+   "start": "2026-12-20T15:00",
+   "venue": "Southern Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "The Columbus Symphony Orchestra performs Handel's Messiah.",
+   "summary": "Also Fri and Sat 7:30pm.",
+   "tags": [
+    "classical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-21-vaughn-wiester-s-famous-jazz-orchestra-with-rachel-sepulveda",
+   "area": "home",
+   "title": "Vaughn Wiester's Famous Jazz Orchestra with Rachel Sepulveda",
+   "category": "music",
+   "start": "2026-12-21T19:30",
+   "venue": "Boulevard Presbyterian Church (Grandview)",
+   "cost": "$15, $10 students, cash only",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Monday big-band night with special guest vocalist Rachel Sepulveda. Kids free with a paying guest.",
+   "summary": "Next week (Dec 28) with Kelly Delaveris.",
+   "tags": [
+    "jazz",
+    "big-band",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-21-holiday-hijinks",
+   "area": "home",
+   "title": "Holiday Hijinks",
+   "category": "comedy",
+   "start": "2026-12-21T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$25",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Holiday comedy showcase.",
+   "tags": [
+    "standup",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-21-fleshpile-benefit",
+   "area": "home",
+   "title": "Fleshpile Benefit",
+   "category": "music",
+   "start": "2026-12-21T19:00",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Benefit show at Dirty Dungarees.",
+   "tags": [
+    "local",
+    "benefit"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-twofer-tuesday-crowdwork",
+   "area": "home",
+   "title": "Twofer Tuesday Crowdwork",
+   "category": "comedy",
+   "start": "2026-12-22T20:00",
+   "venue": "The Attic",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Free crowd-work comedy night.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-teddy-pantelas-trio",
+   "area": "home",
+   "title": "Teddy Pantelas Trio",
+   "category": "music",
+   "start": "2026-12-22T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Jazz trio, two sets.",
+   "summary": "Sets at 6pm and 8:15pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-tuesday-night-revival-hot-rod-jenkins",
+   "area": "home",
+   "title": "Tuesday Night Revival: Hot Rod Jenkins",
+   "category": "music",
+   "start": "2026-12-22T18:00",
+   "venue": "Jackie O's On Fourth",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Free jam-trio night at Jackie O's.",
+   "tags": [
+    "brewery",
+    "jam"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-hairspray",
+   "area": "home",
+   "title": "Hairspray!",
+   "category": "theater",
+   "start": "2026-12-22T19:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Short North Stage's production of Hairspray!",
+   "summary": "Runs through Dec 27.",
+   "tags": [
+    "musical"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-dark-red-an-alt-r-b-night",
+   "area": "home",
+   "title": "Dark Red: An Alt R&B Night",
+   "category": "nightlife",
+   "start": "2026-12-23T21:00",
+   "venue": "Skully's Music Diner",
+   "cost": "$9+ (+$5 under 21)",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Alternative R&B dance night, 9pm–1am. Ages 18+.",
+   "tags": [
+    "dance",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-dj-trueskills-james-brown-tribute-night",
+   "area": "home",
+   "title": "DJ Trueskills: James Brown Tribute Night",
+   "category": "nightlife",
+   "start": "2026-12-23T21:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "James Brown tribute DJ night, 9pm–1am.",
+   "tags": [
+    "dance",
+    "dj",
+    "soul"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-colin-and-the-bowlers-annual-xmas-eve-eve-show",
+   "area": "home",
+   "title": "Colin and The Bowlers: Annual Xmas Eve Eve Show",
+   "category": "music",
+   "start": "2026-12-23T19:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Colin and The Bowlers' annual Christmas Eve eve show.",
+   "tags": [
+    "local",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-spinmas-coat-drive-raffle-rave",
+   "area": "home",
+   "title": "Spinmas Coat Drive Raffle Rave",
+   "category": "nightlife",
+   "start": "2026-12-23T19:00",
+   "venue": "Dirty Dungarees",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Coat-drive rave with Lit Wilson, Top Hatter, Genrenatic, Anudder Planet, Monarch and more.",
+   "tags": [
+    "dance",
+    "dj",
+    "electronic",
+    "benefit"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-emily-syring",
+   "area": "home",
+   "title": "Emily Syring",
+   "category": "music",
+   "start": "2026-12-23T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Jazz vocalist Emily Syring, two sets.",
+   "summary": "Sets at 6pm and 8:15pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-24-andicus",
+   "area": "home",
+   "title": "Andicus",
+   "category": "music",
+   "start": "2026-12-24",
+   "allDay": true,
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Christmas Eve set at Dick's Den.",
+   "tags": [
+    "jazz",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-25-hoodoo-soul-band-christmas-night",
+   "area": "home",
+   "title": "Hoodoo Soul Band: Christmas Night",
+   "category": "music",
+   "start": "2026-12-25T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Hoodoo Soul Band plays Christmas night.",
+   "tags": [
+    "soul",
+    "local",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-25-zontar-s-campers",
+   "area": "home",
+   "title": "Zontar's Campers",
+   "category": "music",
+   "start": "2026-12-25T21:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Christmas night at Dick's Den.",
+   "tags": [
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-glitch-90s-2000s-industrial-techno-electro-dance-night",
+   "area": "home",
+   "title": "Glitch: '90s–2000s Industrial, Techno & Electro Dance Night",
+   "category": "nightlife",
+   "start": "2026-12-26T20:00",
+   "venue": "Ace of Cups",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 75,
+   "description": "Dance night spinning '90s and 2000s industrial, techno and electro.",
+   "tags": [
+    "dance",
+    "industrial",
+    "goth",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-rat-motel-snowed-in-at-the-motel-w-faucetmouth-human-suit",
+   "area": "home",
+   "title": "Rat Motel: Snowed In at the Motel w/ Faucetmouth, Human Suit",
+   "category": "music",
+   "start": "2026-12-26T20:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Rat Motel's third annual post-Christmas show with Faucetmouth and Human Suit.",
+   "tags": [
+    "indie",
+    "local",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-insidiant-modern-witchcraft-rooks-carnage-of-the-witch",
+   "area": "home",
+   "title": "Insidiant, Modern Witchcraft, Rooks, Carnage of the Witch",
+   "category": "music",
+   "start": "2026-12-26T19:00",
+   "venue": "Spacebar",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Four-band dark/heavy local bill.",
+   "tags": [
+    "goth",
+    "darkwave",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-marlon-wayans",
+   "area": "home",
+   "title": "Marlon Wayans",
+   "category": "comedy",
+   "start": "2026-12-26T18:30",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$60–70",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Stand-up from Marlon Wayans.",
+   "summary": "Shows 3:30, 6:30 and 9:15pm Sat and Sun.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-sgt-peppercorn-s-marathon-2026",
+   "area": "home",
+   "title": "Sgt Peppercorn's Marathon 2026",
+   "category": "music",
+   "start": "2026-12-26T11:00",
+   "venue": "Bluestone",
+   "cost": "$38",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Sgt Peppercorn's annual all-day Beatles marathon.",
+   "tags": [
+    "beatles",
+    "tribute",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-sofar-sounds-secret-show",
+   "area": "home",
+   "title": "Sofar Sounds Secret Show",
+   "category": "music",
+   "start": "2026-12-26T20:00",
+   "venue": "Sofar Sounds (secret location)",
+   "cost": "$23",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Secret-lineup, secret-location intimate concert; the venue is revealed to ticket holders. Doors 7:30pm.",
+   "tags": [
+    "indie",
+    "intimate"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-techno-sessions-vol-23-ft-titonton",
+   "area": "home",
+   "title": "Techno Sessions Vol. 23 ft. Titonton",
+   "category": "nightlife",
+   "start": "2026-12-26T23:55",
+   "venue": "Raven",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Late-night techno with Columbus DJ Titonton Duvanté.",
+   "tags": [
+    "dance",
+    "techno",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-prime-time-comedy-showcase",
+   "area": "home",
+   "title": "Prime Time Comedy Showcase",
+   "category": "comedy",
+   "start": "2026-12-27T19:00",
+   "venue": "The Attic",
+   "cost": "$19.28",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Stand-up showcase.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-bobby-floyd-trio",
+   "area": "home",
+   "title": "Bobby Floyd Trio",
+   "category": "music",
+   "start": "2026-12-27T17:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Columbus Hammond organ great Bobby Floyd's trio in Charlie's.",
+   "tags": [
+    "jazz",
+    "organ",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-not-so-silent-night-2026",
+   "area": "home",
+   "title": "Not So Silent Night 2026",
+   "category": "theater",
+   "start": "2026-12-27T18:00",
+   "venue": "Shadowbox Live",
+   "cost": "$20–53.56",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Shadowbox's holiday sketch-and-music show.",
+   "summary": "Also 2pm.",
+   "tags": [
+    "holiday",
+    "sketch"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-28-good-reverend-sinners-holiday-emporium-ii",
+   "area": "home",
+   "title": "Good Reverend: Sinners Holiday Emporium II",
+   "category": "music",
+   "start": "2026-12-28T20:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Good Reverend with G Finesse and Unholy Swarm.",
+   "tags": [
+    "rock",
+    "local",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-28-vaughn-wiester-s-famous-jazz-orchestra-with-kelly-delaveris",
+   "area": "home",
+   "title": "Vaughn Wiester's Famous Jazz Orchestra with Kelly Delaveris",
+   "category": "music",
+   "start": "2026-12-28T19:30",
+   "venue": "Boulevard Presbyterian Church (Grandview)",
+   "cost": "$15, $10 students, cash only",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Monday big-band night with special guest vocalist Kelly Delaveris. Kids free with a paying guest.",
+   "tags": [
+    "jazz",
+    "big-band",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-quirky-feel-good-horror-the-very-special-occasion-band-debri",
+   "area": "home",
+   "title": "Quirky Feel-Good Horror, The Very Special Occasion Band, Debris",
+   "category": "music",
+   "start": "2026-12-29T19:00",
+   "venue": "Rumba Cafe",
+   "cost": "$6",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Three local bands for $6.",
+   "tags": [
+    "indie",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-s-t-a-t-i-c",
+   "area": "home",
+   "title": "S T A T I C",
+   "category": "music",
+   "start": "2026-12-29T19:00",
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "S T A T I C at Cafe Bourbon Street.",
+   "tags": [
+    "experimental",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-donnell-rawlings",
+   "area": "home",
+   "title": "Donnell Rawlings",
+   "category": "comedy",
+   "start": "2026-12-29T19:00",
+   "venue": "The Attic",
+   "cost": "$50.16",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Stand-up from Donnell Rawlings (Chappelle's Show).",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-tuesday-night-revival-andy-shaw",
+   "area": "home",
+   "title": "Tuesday Night Revival: Andy Shaw",
+   "category": "music",
+   "start": "2026-12-29T18:00",
+   "venue": "Jackie O's On Fourth",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Free singer-songwriter night.",
+   "tags": [
+    "brewery",
+    "singer-songwriter"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-in-excess-inxs-tribute",
+   "area": "home",
+   "title": "In Excess: INXS Tribute",
+   "category": "music",
+   "start": "2026-12-30T19:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 65,
+   "description": "INXS tribute with members of The Secret Life Of Houseplants and Woosley Band.",
+   "tags": [
+    "80s",
+    "tribute",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-dairy-family-reunion",
+   "area": "home",
+   "title": "Dairy Family (Reunion)",
+   "category": "music",
+   "start": "2026-12-30T19:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Reunion show from Dairy Family. Doors 7pm.",
+   "tags": [
+    "local",
+    "reunion"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-debut-tantes-burlesque",
+   "area": "home",
+   "title": "Debut-tantes Burlesque",
+   "category": "theater",
+   "start": "2026-12-30T19:30",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Sapphic Society presents a burlesque showcase of new performers.",
+   "tags": [
+    "burlesque"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-improv-triple-dipper",
+   "area": "home",
+   "title": "Improv Triple Dipper",
+   "category": "comedy",
+   "start": "2026-12-30T19:00",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Three improv sets in one night.",
+   "tags": [
+    "improv"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-with-rjd2",
+   "area": "home",
+   "title": "New Year's Eve with RJD2",
+   "category": "music",
+   "start": "2026-12-31",
+   "allDay": true,
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 75,
+   "description": "Columbus producer and DJ RJD2 headlines New Year's Eve in the Music Hall.",
+   "tags": [
+    "nye",
+    "dj",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-where-you-at-nye-satele-sonicc-blush-kmb",
+   "area": "home",
+   "title": "Where You At? NYE: Satele, Sonicc Blush, KMB",
+   "category": "music",
+   "start": "2026-12-31T21:00",
+   "venue": "A&R Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "New Year's Eve with Satele, Sonicc Blush and KMB.",
+   "tags": [
+    "nye",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-nye-electro-cult-circus-the-lycan-bite-more",
+   "area": "home",
+   "title": "NYE: Electro Cult Circus, The Lycan Bite & more",
+   "category": "music",
+   "start": "2026-12-31T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "New Year's Eve with Electro Cult Circus, The Lycan Bite, Risk Kishk, AJB & The Better Angels and Lou Mercy.",
+   "tags": [
+    "nye",
+    "goth",
+    "industrial",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-nye-bash-2026",
+   "area": "home",
+   "title": "NYE Bash 2026",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Skully's New Year's Eve party.",
+   "tags": [
+    "nye",
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-damn-girl-funkytown-new-year-s-eve",
+   "area": "home",
+   "title": "Damn Girl: Funkytown New Year's Eve",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Seventh Son Brewing",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Disco/funk dance party at the brewery, 9pm–1am.",
+   "tags": [
+    "nye",
+    "dance",
+    "brewery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-with-dale-jones",
+   "area": "home",
+   "title": "New Year's Eve with Dale Jones",
+   "category": "comedy",
+   "start": "2026-12-31T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$25–85",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "New Year's Eve stand-up with Dale Jones.",
+   "summary": "Shows at 7pm and 10pm; also Jan 1–3.",
+   "tags": [
+    "nye",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-land-grant-new-year-s-eve",
+   "area": "home",
+   "title": "Land Grant New Year's Eve",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "venue": "Land Grant Brewing Co.",
+   "cost": "$66.60–444 (RSVP)",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Ticketed New Year's Eve party at Land Grant, 8pm–1am.",
+   "tags": [
+    "nye",
+    "brewery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-swingin-new-year-s-eve",
+   "area": "home",
+   "title": "Swingin' New Year's Eve",
+   "category": "nightlife",
+   "start": "2026-12-31",
+   "allDay": true,
+   "venue": "Valley Dale Ballroom",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Swing-dance New Year's Eve at the historic ballroom.",
+   "tags": [
+    "nye",
+    "swing",
+    "big-band"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-vortex-nye",
+   "area": "home",
+   "title": "Vortex NYE",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "New Year's Eve dance night. Ages 21+.",
+   "tags": [
+    "nye",
+    "dance",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-01-yachtopia-s-live-band-yacht-rock-party",
+   "area": "home",
+   "title": "Yachtopia's Live Band Yacht Rock Party",
+   "category": "music",
+   "start": "2027-01-01T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "$20",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Live-band yacht rock party for New Year's Day.",
+   "tags": [
+    "tribute",
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-01-dale-jones",
+   "area": "home",
+   "title": "Dale Jones",
+   "category": "comedy",
+   "start": "2027-01-01T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$30",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Stand-up from Dale Jones.",
+   "summary": "Also Jan 2 at 6:30 and Jan 3 at 9:15pm.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-david-berman-silver-jews-tribute",
+   "area": "home",
+   "title": "David Berman / Silver Jews Tribute",
+   "category": "music",
+   "start": "2027-01-02T19:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 70,
+   "description": "Tribute to David Berman and Silver Jews with Silver Mountains, Ricky and the Tumbleweeds and Holling.",
+   "tags": [
+    "indie",
+    "tribute",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-cadaver-dogs",
+   "area": "home",
+   "title": "Cadaver Dogs",
+   "category": "music",
+   "start": "2027-01-02T20:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Cadaver Dogs at Rumba Cafe.",
+   "tags": [
+    "rock",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-saynt-bernard-unrivaled-split-point-choice-words",
+   "area": "home",
+   "title": "Saynt Bernard, Unrivaled, Split Point, Choice Words",
+   "category": "music",
+   "start": "2027-01-02T19:00",
+   "venue": "Ace of Cups",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Four-band local bill.",
+   "tags": [
+    "punk",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-blockout-bash-mixtape-showcase",
+   "area": "home",
+   "title": "Blockout Bash Mixtape Showcase",
+   "category": "music",
+   "start": "2027-01-02T19:00",
+   "venue": "Spacebar",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Matter of Planets, Betty Machete and the Angry Cougars, Server, and Damon May vs. Drake Talbot. Doors 7pm.",
+   "tags": [
+    "local",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-harry-romero-ope-6-year-anniversary",
+   "area": "home",
+   "title": "Harry Romero: OPE 6-Year Anniversary",
+   "category": "nightlife",
+   "start": "2027-01-02T22:15",
+   "venue": "Otherworld",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "House DJ Harry Romero for the OPE party's sixth anniversary, until 2:30am.",
+   "tags": [
+    "dance",
+    "house",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-night-shift-exhibition-wrap-party",
+   "area": "home",
+   "title": "Night Shift: Exhibition Wrap Party",
+   "category": "museum",
+   "start": "2027-01-02T17:00",
+   "venue": "The Pizzuti",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Free evening party closing out the current exhibitions.",
+   "tags": [
+    "art",
+    "party"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-henry-allen",
+   "area": "home",
+   "title": "Henry Allen",
+   "category": "comedy",
+   "start": "2027-01-02T21:00",
+   "venue": "The Attic",
+   "cost": "$27.29",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Stand-up from Henry Allen.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-angelo-colina",
+   "area": "home",
+   "title": "Angelo Colina",
+   "category": "comedy",
+   "start": "2027-01-03T17:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$32–42",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Stand-up from Angelo Colina.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-tolkien-society-stage-reading",
+   "area": "home",
+   "title": "Tolkien Society Stage Reading",
+   "category": "talk",
+   "start": "2027-01-03T16:00",
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Tolkien Society stage reading at the coffeehouse-bookstore.",
+   "tags": [
+    "books",
+    "reading"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-judo",
+   "area": "home",
+   "title": "Judo",
+   "category": "music",
+   "start": "2027-01-05T19:00",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Judo at Dirty Dungarees.",
+   "tags": [
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-jasmine-spitzer",
+   "area": "home",
+   "title": "Jasmine Spitzer",
+   "category": "music",
+   "start": "2027-01-05T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Jazz at Ginger Rabbit, two sets.",
+   "summary": "Sets at 6pm and 8:15pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-06-echoes",
+   "area": "home",
+   "title": "Echoes",
+   "category": "theater",
+   "start": "2027-01-06T19:00",
+   "venue": "MadLab",
+   "cost": "Pay what you can",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Echoes at MadLab theatre.",
+   "tags": [
+    "experimental"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-06-whirlybirds",
+   "area": "home",
+   "title": "Whirlybirds",
+   "category": "music",
+   "start": "2027-01-06T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Whirlybirds at Ginger Rabbit.",
+   "summary": "Sets at 6pm and 8:15pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-sons-of-gladys-elvis-birthday-tribute",
+   "area": "home",
+   "title": "Sons of Gladys: Elvis Birthday Tribute",
+   "category": "music",
+   "start": "2027-01-07T19:30",
+   "venue": "Natalie's Grandview",
+   "cost": "$30",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Elvis birthday tribute show in the Music Hall.",
+   "tags": [
+    "tribute",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-liteweight-champion-king-blue-heron-sgt-hare-apollo",
+   "area": "home",
+   "title": "Liteweight Champion, King Blue Heron, Sgt. Hare Apollo",
+   "category": "music",
+   "start": "2027-01-07T19:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Three-band local indie bill.",
+   "tags": [
+    "indie",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-anthony-robustiano",
+   "area": "home",
+   "title": "Anthony Robustiano",
+   "category": "comedy",
+   "start": "2027-01-07T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$32–42",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Stand-up from Anthony Robustiano.",
+   "tags": [
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-freakshow-hosted-by-mizer-malicious",
+   "area": "home",
+   "title": "Freakshow hosted by Mizer Malicious",
+   "category": "nightlife",
+   "start": "2027-01-07T20:00",
+   "venue": "Spacebar",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Variety/drag freak show.",
+   "tags": [
+    "drag",
+    "burlesque"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-morgue-masquerade",
+   "area": "home",
+   "title": "Morgue Masquerade",
+   "category": "nightlife",
+   "start": "2027-01-08T22:00",
+   "venue": "Ace of Cups",
+   "cost": "$19.79",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 75,
+   "description": "Masked goth dance party. Doors 10pm.",
+   "tags": [
+    "goth",
+    "dance",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-the-moonbats-present-the-doors-60th-anniversary",
+   "area": "home",
+   "title": "The Moonbats Present The Doors: 60th Anniversary",
+   "category": "music",
+   "start": "2027-01-08T20:00",
+   "venue": "Natalie's Grandview",
+   "cost": "$25 standing, $35 seated",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Doors tribute from The Moonbats marking the band's 60th anniversary.",
+   "tags": [
+    "tribute",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-2000s-rave",
+   "area": "home",
+   "title": "2000s Rave",
+   "category": "nightlife",
+   "start": "2027-01-08T21:00",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "2000s-themed rave night.",
+   "tags": [
+    "dance",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-90s-night-w-wonder-doug-broken-boy",
+   "area": "home",
+   "title": "90s Night w/ Wonder Doug & Broken Boy",
+   "category": "nightlife",
+   "start": "2027-01-08T21:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "'90s dance night. Ages 21+.",
+   "tags": [
+    "dance",
+    "dj",
+    "90s"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-sylmar-mudd",
+   "area": "home",
+   "title": "Sylmar & Mudd",
+   "category": "music",
+   "start": "2027-01-08T20:00",
+   "venue": "Rumba Cafe",
+   "cost": "$12",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Sylmar & Mudd at Rumba Cafe.",
+   "tags": [
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-zoso-the-ultimate-led-zeppelin-experience",
+   "area": "home",
+   "title": "Zoso: The Ultimate Led Zeppelin Experience",
+   "category": "music",
+   "start": "2027-01-09T19:00",
+   "venue": "KEMBA Live!",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Led Zeppelin tribute band Zoso.",
+   "tags": [
+    "tribute",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-miranda-sound-western-reserve-lp-celebration-alligator",
+   "area": "home",
+   "title": "Miranda Sound: Western Reserve LP Celebration, Alligator",
+   "category": "music",
+   "start": "2027-01-09T20:00",
+   "venue": "Natalie's Grandview",
+   "cost": "$10/$12",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 65,
+   "description": "Columbus indie rockers Miranda Sound celebrate their Western Reserve LP (20-ish years on) with Alligator.",
+   "tags": [
+    "indie",
+    "local",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-nothin-tape-release-ft-spirit-level-lavender-jets-adam-ellio",
+   "area": "home",
+   "title": "Nothin' Tape Release ft. Spirit Level, Lavender Jets, Adam Elliott",
+   "category": "music",
+   "start": "2027-01-09T19:00",
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 70,
+   "description": "Tape release show with Spirit Level, Lavender Jets and Adam Elliott (Times New Viking).",
+   "tags": [
+    "indie",
+    "local"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-burning-brain-band-solemn-ward-jenntaiga",
+   "area": "home",
+   "title": "Burning Brain Band, Solemn Ward, JennTaiga",
+   "category": "music",
+   "start": "2027-01-09",
+   "allDay": true,
+   "venue": "Spacebar",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Three-band local bill.",
+   "tags": [
+    "local",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-cv-freqs-modular-synth-demos-workshop",
+   "area": "home",
+   "title": "CV Freqs: Modular Synth Demos & Workshop",
+   "category": "talk",
+   "start": "2027-01-09T14:00",
+   "venue": "Spacebar",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Free afternoon of modular synth demos.",
+   "tags": [
+    "music",
+    "workshop",
+    "synth"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-the-dirty-grass-players-mama-said-string-band",
+   "area": "home",
+   "title": "The Dirty Grass Players & Mama Said String Band",
+   "category": "music",
+   "start": "2027-01-09T19:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Bluegrass double bill.",
+   "tags": [
+    "bluegrass"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-10-lorraine-w-circuit-circuit",
+   "area": "home",
+   "title": "Lorraine w/ Circuit Circuit",
+   "category": "music",
+   "start": "2027-01-10T17:30",
+   "venue": "Rumba Cafe",
+   "cost": "$18.95",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Lorraine with Circuit Circuit, early show.",
+   "tags": [
+    "indie"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-10-stella-lefty-long-way-home-tour",
+   "area": "home",
+   "title": "Stella Lefty: Long Way Home Tour",
+   "category": "music",
+   "start": "2027-01-10T19:00",
+   "venue": "KEMBA Live!",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Stella Lefty on the Long Way Home tour.",
+   "tags": [
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-10-memphis-or-bust-blues-challenge-fundraiser",
+   "area": "home",
+   "title": "Memphis or Bust! Blues Challenge Fundraiser",
+   "category": "music",
+   "start": "2027-01-10T16:00",
+   "venue": "Dolphin Lounge",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Fundraiser for local acts headed to the International Blues Challenge: 614BluesEd, Benjamin Callender, Anything Blue. Doors 3:45pm.",
+   "tags": [
+    "blues",
+    "benefit"
+   ],
+   "source": "Cringe.com"
   }
  ]
 }
