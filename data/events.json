@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:26:11-05:00",
+ "updated": "2026-12-17T12:05:00-05:00",
  "events": [
   {
    "id": "2026-11-02-post-animal-maybe-you-have-to-tour",
@@ -16595,6 +16595,1470 @@
    ],
    "source": "Columbus Navigator",
    "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-19-eddie-9v-with-leroy-from-the-north-birdy-and-the-w",
+   "area": "home",
+   "title": "Eddie 9V with Leroy From The North & Birdy and the Wingmen",
+   "category": "music",
+   "start": "2026-12-19T19:30",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://skullys.org/",
+   "base": 72,
+   "description": "Atlanta blues/soul guitarist Eddie 9V with two openers. Cringe lists low tickets.",
+   "tags": [
+    "blues",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-2000-s-rave",
+   "area": "home",
+   "title": "2000's Rave",
+   "category": "nightlife",
+   "start": "2027-01-08T21:00",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://skullys.org/",
+   "base": 55,
+   "description": "2000s-themed rave night.",
+   "tags": [
+    "dance-night",
+    "2000s"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-re-charge-two-guys-spy-dub-tour",
+   "area": "home",
+   "title": "Re:Charge: Two Guys, Spy Dub Tour",
+   "category": "music",
+   "start": "2026-12-17T20:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.promowestlive.com/columbus/the-summit-music-hall",
+   "base": 55,
+   "description": "Two Guys on the Spy Dub tour.",
+   "tags": [
+    "electronic",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-dizgo-two-night-holiday-run",
+   "area": "home",
+   "title": "Dizgo: Two Night Holiday Run",
+   "category": "music",
+   "start": "2026-12-19T19:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.promowestlive.com/columbus/the-summit-music-hall",
+   "base": 55,
+   "description": "Night two of Dizgo's holiday run (also Fri Dec 18).",
+   "tags": [
+    "electronic",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-fishy-fish-drag-showcase",
+   "area": "home",
+   "title": "Fishy Fish Drag Showcase",
+   "category": "nightlife",
+   "start": "2026-12-18T21:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.spacebarcolumbus.com/",
+   "base": 50,
+   "description": "Drag showcase at Spacebar.",
+   "tags": [
+    "drag"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-winter-wonderettes",
+   "area": "home",
+   "title": "Winter Wonderettes",
+   "category": "theater",
+   "start": "2026-12-18T19:00",
+   "venue": "Little Theatre Off Broadway",
+   "cost": "$20 adults / $15 seniors",
+   "free": false,
+   "url": "https://www.ltob.org/",
+   "base": 55,
+   "description": "Holiday musical revue at Little Theatre Off Broadway; runs Dec 17-20.",
+   "tags": [
+    "theater",
+    "musical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-mad-mad-men-swingin-holiday-show-2026",
+   "area": "home",
+   "title": "Mad, Mad Men Swingin' Holiday Show 2026",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "McConnell Arts Center",
+   "cost": "$40",
+   "free": false,
+   "url": "https://www.worthington.org/mcconnell",
+   "base": 55,
+   "description": "Swing-era holiday concert in Worthington (also Dec 17 and 19).",
+   "tags": [
+    "swing",
+    "holiday",
+    "worthington"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-mad-mad-men-swingin-holiday-show-2026",
+   "area": "home",
+   "title": "Mad, Mad Men Swingin' Holiday Show 2026",
+   "category": "music",
+   "start": "2026-12-19T19:00",
+   "venue": "McConnell Arts Center",
+   "cost": "$40",
+   "free": false,
+   "url": "https://www.worthington.org/mcconnell",
+   "base": 55,
+   "description": "Swing-era holiday concert in Worthington.",
+   "tags": [
+    "swing",
+    "holiday",
+    "worthington"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-holiday-lunchbox-2026",
+   "area": "home",
+   "title": "Holiday Lunchbox 2026",
+   "category": "theater",
+   "start": "2026-12-18T13:00",
+   "venue": "Shadowbox Live",
+   "cost": "$30.90",
+   "free": false,
+   "url": "https://shadowboxlive.org/",
+   "base": 55,
+   "description": "Lunchtime holiday sketch and music revue by the Shadowbox company.",
+   "tags": [
+    "sketch",
+    "music",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-holiday-hoopla-2026",
+   "area": "home",
+   "title": "Holiday Hoopla 2026",
+   "category": "theater",
+   "start": "2026-12-18T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "$92.70",
+   "free": false,
+   "url": "https://shadowboxlive.org/",
+   "base": 65,
+   "description": "Shadowbox Live's holiday sketch-and-rock revue with dinner-theater seating.",
+   "tags": [
+    "sketch",
+    "music",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-unleashed",
+   "area": "home",
+   "title": "Unleashed",
+   "category": "theater",
+   "start": "2027-01-08T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://shadowboxlive.org/",
+   "base": 60,
+   "description": "Shadowbox Live production, Jan 7-9.",
+   "tags": [
+    "sketch",
+    "music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-drag-queen-bingo-hilariously-inappropriate",
+   "area": "home",
+   "title": "Drag Queen Bingo (Hilariously Inappropriate)",
+   "category": "nightlife",
+   "start": "2026-12-18T19:00",
+   "venue": "Up Front at Shadowbox",
+   "cost": "$27",
+   "free": false,
+   "url": "https://shadowboxlive.org/",
+   "base": 55,
+   "description": "Adult drag bingo night.",
+   "tags": [
+    "drag",
+    "games"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-music-by-moonlight-jazz-ensemble",
+   "area": "home",
+   "title": "Music by Moonlight Jazz Ensemble",
+   "category": "music",
+   "start": "2026-12-19T19:00",
+   "venue": "Up Front at Shadowbox",
+   "cost": "$15",
+   "free": false,
+   "url": "https://shadowboxlive.org/",
+   "base": 58,
+   "description": "Jazz ensemble set at Shadowbox's Up Front room.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-who-the-f-k-are-you",
+   "area": "home",
+   "title": "Who The F**k Are You?",
+   "category": "comedy",
+   "start": "2026-12-17T19:30",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.thenesttheatre.com/",
+   "base": 50,
+   "description": "Improv show at The Nest Theatre.",
+   "tags": [
+    "improv"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-improv-level-2-graduate-showcase",
+   "area": "home",
+   "title": "Improv Level 2 Graduate Showcase",
+   "category": "comedy",
+   "start": "2026-12-17T20:00",
+   "venue": "Hashtag Comedy Club",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.hashtagcomedyclub.com/",
+   "base": 40,
+   "description": "Student improv showcase.",
+   "tags": [
+    "improv"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-drunk-powerpoint",
+   "area": "home",
+   "title": "Drunk PowerPoint",
+   "category": "comedy",
+   "start": "2026-12-18T20:30",
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.kaferouac.com/",
+   "base": 50,
+   "description": "Improvised-presentation comedy night at Kafe Kerouac.",
+   "tags": [
+    "comedy",
+    "games"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-columbus-unscripted-community-show",
+   "area": "home",
+   "title": "Columbus Unscripted: Community Show",
+   "category": "comedy",
+   "start": "2026-12-18T19:00",
+   "venue": "Wild Goose Creative",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.wildgoosecreative.org/",
+   "base": 45,
+   "description": "Improv community show.",
+   "tags": [
+    "improv"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-the-p3-magic-secret-show",
+   "area": "home",
+   "title": "The P3 Magic Secret Show",
+   "category": "theater",
+   "start": "2026-12-19T19:00",
+   "venue": "P3 Magic Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.p3magic.com/",
+   "base": 50,
+   "description": "Close-up magic show, about an hour.",
+   "tags": [
+    "magic"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-tony-roberts",
+   "area": "home",
+   "title": "Tony Roberts",
+   "category": "comedy",
+   "start": "2027-01-09T19:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$27–$32",
+   "free": false,
+   "url": "https://columbus.funnybone.com/",
+   "base": 60,
+   "description": "Stand-up at the Columbus Funny Bone (Easton).",
+   "tags": [
+    "stand-up"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-home-for-the-holidays",
+   "area": "home",
+   "title": "Home for the Holidays",
+   "category": "nightlife",
+   "start": "2026-12-18T20:00",
+   "venue": "District West",
+   "cost": "$20 (18+)",
+   "free": false,
+   "url": "https://www.districtwest.com/",
+   "base": 50,
+   "description": "Holiday drag/cabaret show; also Dec 17 and 19.",
+   "tags": [
+    "drag",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-riddim-rat-christmas",
+   "area": "home",
+   "title": "Riddim Rat Christmas",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.dirtydungarees.com/",
+   "base": 45,
+   "description": "Holiday show at Dirty Dungarees.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-candy-rain",
+   "area": "home",
+   "title": "Candy Rain",
+   "category": "nightlife",
+   "start": "2026-12-19T21:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://theoraclebar.com/",
+   "base": 60,
+   "description": "Dance night at The Oracle.",
+   "tags": [
+    "dance-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-gear",
+   "area": "home",
+   "title": "Gear",
+   "category": "nightlife",
+   "start": "2026-12-19T22:00",
+   "venue": "A.W.O.L.",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.awolcolumbus.com/",
+   "base": 50,
+   "description": "Late-night gear/leather night at A.W.O.L.",
+   "tags": [
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-lucky-blu-willie-nelson-mandela",
+   "area": "home",
+   "title": "Lucky Blu, Willie Nelson Mandela",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.eldoradosbar.com/",
+   "base": 45,
+   "description": "Live music at Eldorado's.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-minty-fresh",
+   "area": "home",
+   "title": "Minty Fresh",
+   "category": "music",
+   "start": "2026-12-18T21:00",
+   "venue": "Park Street Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Live music at Park Street Tavern.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-norside",
+   "area": "home",
+   "title": "Norside",
+   "category": "music",
+   "start": "2026-12-19T21:00",
+   "venue": "Park Street Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Live music at Park Street Tavern.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-bourbon-stew",
+   "area": "home",
+   "title": "Bourbon Stew",
+   "category": "music",
+   "start": "2026-12-19T18:00",
+   "venue": "American Legion Post #490",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live band at American Legion Post 490.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-don-norman",
+   "area": "home",
+   "title": "Don Norman",
+   "category": "music",
+   "start": "2026-12-18T20:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at India Oak Grill.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-stolen-goods",
+   "area": "home",
+   "title": "Stolen Goods",
+   "category": "music",
+   "start": "2026-12-19T20:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at India Oak Grill.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-jonathan-hape",
+   "area": "home",
+   "title": "Jonathan Hape",
+   "category": "music",
+   "start": "2026-12-18T18:30",
+   "venue": "Asterisk Supper Club",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Dinner-set live music at Asterisk Supper Club.",
+   "tags": [
+    "live-music",
+    "dinner"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-byron-stripling-and-bobby-floyd",
+   "area": "home",
+   "title": "Byron Stripling and Bobby Floyd",
+   "category": "music",
+   "start": "2026-12-29T17:45",
+   "venue": "The Refectory",
+   "cost": "$155",
+   "free": false,
+   "url": "https://www.therefectory.com/",
+   "base": 62,
+   "description": "Jazz trumpet and piano with dinner at The Refectory; also Dec 28.",
+   "tags": [
+    "jazz",
+    "dinner"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-24-balletmet-the-nutcracker",
+   "area": "home",
+   "title": "BalletMet: The Nutcracker",
+   "category": "theater",
+   "start": "2026-12-24T12:00",
+   "venue": "Ohio Theatre",
+   "cost": "$45.25–$139.75",
+   "free": false,
+   "url": "https://www.capa.com/",
+   "base": 70,
+   "description": "BalletMet's Nutcracker, all ages; noon Christmas Eve matinee.",
+   "tags": [
+    "ballet",
+    "holiday",
+    "family"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-balletmet-the-nutcracker",
+   "area": "home",
+   "title": "BalletMet: The Nutcracker",
+   "category": "theater",
+   "start": "2026-12-27T12:00",
+   "venue": "Ohio Theatre",
+   "cost": "$45.25–$139.75",
+   "free": false,
+   "url": "https://www.capa.com/",
+   "base": 70,
+   "description": "BalletMet's Nutcracker, all ages; noon matinee.",
+   "tags": [
+    "ballet",
+    "holiday",
+    "family"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-balletmet-the-nutcracker",
+   "area": "home",
+   "title": "BalletMet: The Nutcracker",
+   "category": "theater",
+   "start": "2026-12-19T14:00",
+   "venue": "Ohio Theatre",
+   "cost": "$45.25–$139.75",
+   "free": false,
+   "url": "https://www.capa.com/",
+   "base": 70,
+   "description": "BalletMet's Nutcracker, all ages; 2pm and 7:30pm shows.",
+   "tags": [
+    "ballet",
+    "holiday",
+    "family"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-la-chick",
+   "area": "home",
+   "title": "LA Chick",
+   "category": "nightlife",
+   "start": "2026-12-18T21:00",
+   "venue": "Veil Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "21+ night at Veil Bar.",
+   "tags": [
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-holiday-themed-party",
+   "area": "home",
+   "title": "Holiday Themed Party",
+   "category": "nightlife",
+   "start": "2026-12-19T20:00",
+   "venue": "Crystal Ballroom Dance Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.crystalballroomcolumbus.com/",
+   "base": 40,
+   "description": "Social ballroom dance party.",
+   "tags": [
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-bach-to-rock-christmas-concert",
+   "area": "home",
+   "title": "Bach to Rock Christmas Concert",
+   "category": "music",
+   "start": "2026-12-20T16:00",
+   "venue": "Black Swan Bar & Grill",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Student-band Christmas concert.",
+   "tags": [
+    "holiday",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-moksha-string-band",
+   "area": "home",
+   "title": "Moksha String Band",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "String band at Dick's Den.",
+   "tags": [
+    "live-music",
+    "bluegrass"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-the-mezzanines",
+   "area": "home",
+   "title": "The Mezzanines",
+   "category": "music",
+   "start": "2026-12-18T18:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Live music at Dick's Den.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-drew-hoschar",
+   "area": "home",
+   "title": "Drew Hoschar",
+   "category": "music",
+   "start": "2026-12-18T22:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Late set at Dick's Den.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-jazz-stage-dave-shelton-friends",
+   "area": "home",
+   "title": "Jazz Stage: Dave Shelton + Friends",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Live jazz at the Saddle Club stage in Bridge Park, Dublin.",
+   "tags": [
+    "jazz",
+    "dublin"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-ryan-mundy",
+   "area": "home",
+   "title": "Ryan Mundy",
+   "category": "music",
+   "start": "2026-12-19T21:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Bristol Main Stage live set in Bridge Park, Dublin.",
+   "tags": [
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-matt-sullivan-friends",
+   "area": "home",
+   "title": "Matt Sullivan & Friends",
+   "category": "music",
+   "start": "2027-01-09T19:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at India Oak Grill.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-12-onewe",
+   "area": "home",
+   "title": "Onewe",
+   "category": "music",
+   "start": "2027-01-12",
+   "allDay": true,
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The King of Clubs; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-15-emo-nite",
+   "area": "home",
+   "title": "Emo Nite",
+   "category": "music",
+   "start": "2027-01-15",
+   "allDay": true,
+   "venue": "A&R Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at A&R Music Bar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-15-rachel-s-papers-with-the-jacket-pact",
+   "area": "home",
+   "title": "Rachel's Papers (with The Jacket Pact)",
+   "category": "music",
+   "start": "2027-01-15",
+   "allDay": true,
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Cafe Bourbon Street; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-16-space-wizard-with-mport",
+   "area": "home",
+   "title": "Space Wizard (with Mport)",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Skully's Music Diner; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-16-george-barrie-band",
+   "area": "home",
+   "title": "George Barrie Band",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Natalie's Grandview; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-16-mummula-die-electrics-the-shotdowns-anywhere-else",
+   "area": "home",
+   "title": "Mummula, Die Electrics, The Shotdowns, Anywhere Else",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The Summit Music Hall; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-16-subliminal-verses",
+   "area": "home",
+   "title": "Subliminal Verses",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The King of Clubs; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-16-the-hellroys",
+   "area": "home",
+   "title": "The Hellroys",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "Rambling House Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rambling House Music Bar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-17-evnne",
+   "area": "home",
+   "title": "Evnne",
+   "category": "music",
+   "start": "2027-01-17",
+   "allDay": true,
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The King of Clubs; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-17-keenan-trevon",
+   "area": "home",
+   "title": "Keenan TreVon",
+   "category": "music",
+   "start": "2027-01-17",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-21-davey-and-the-midnights",
+   "area": "home",
+   "title": "Davey and The Midnights",
+   "category": "music",
+   "start": "2027-01-21",
+   "allDay": true,
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Natalie's Grandview; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-21-pocket-vinyl",
+   "area": "home",
+   "title": "Pocket Vinyl",
+   "category": "music",
+   "start": "2027-01-21",
+   "allDay": true,
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Spacebar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-21-player-dave",
+   "area": "home",
+   "title": "player dave",
+   "category": "music",
+   "start": "2027-01-21",
+   "allDay": true,
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The Summit Music Hall; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-22-alexandra-kay",
+   "area": "home",
+   "title": "Alexandra Kay",
+   "category": "music",
+   "start": "2027-01-22",
+   "allDay": true,
+   "venue": "Bluestone",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Bluestone; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-22-truss-with-sarah-cowan-and-dimwit",
+   "area": "home",
+   "title": "Truss (with Sarah Cowan and Dimwit)",
+   "category": "music",
+   "start": "2027-01-22",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-22-lee-gantt",
+   "area": "home",
+   "title": "Lee Gantt",
+   "category": "music",
+   "start": "2027-01-22",
+   "allDay": true,
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Woodlands Tavern; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-22-the-galloping-hour",
+   "area": "home",
+   "title": "The Galloping Hour",
+   "category": "music",
+   "start": "2027-01-22",
+   "allDay": true,
+   "venue": "Rambling House Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rambling House Music Bar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-yookie",
+   "area": "home",
+   "title": "YOOKiE",
+   "category": "music",
+   "start": "2027-01-23",
+   "allDay": true,
+   "venue": "Otherworld",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Otherworld; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-rachel-baiman",
+   "area": "home",
+   "title": "Rachel Baiman",
+   "category": "music",
+   "start": "2027-01-23",
+   "allDay": true,
+   "venue": "Canzani Center (CCAD)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Canzani Center (CCAD); start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-hyryder",
+   "area": "home",
+   "title": "Hyryder",
+   "category": "music",
+   "start": "2027-01-23",
+   "allDay": true,
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Woodlands Tavern; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-jump-america-van-halen-experience",
+   "area": "home",
+   "title": "Jump America: Van Halen Experience",
+   "category": "music",
+   "start": "2027-01-23",
+   "allDay": true,
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The King of Clubs; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-9-volt-haunted-house",
+   "area": "home",
+   "title": "9 Volt Haunted House",
+   "category": "music",
+   "start": "2027-01-23",
+   "allDay": true,
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Spacebar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-american-motors-with-exit-angles",
+   "area": "home",
+   "title": "American Motors (with Exit Angles)",
+   "category": "music",
+   "start": "2027-01-23",
+   "allDay": true,
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Cafe Bourbon Street; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-24-stella-and-vs-self",
+   "area": "home",
+   "title": "Stella and Vs Self",
+   "category": "music",
+   "start": "2027-01-24",
+   "allDay": true,
+   "venue": "Ace of Cups",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Ace of Cups; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-24-jesse-clegg-with-msaki",
+   "area": "home",
+   "title": "Jesse Clegg (with Msaki)",
+   "category": "music",
+   "start": "2027-01-24",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-24-the-whiteouts",
+   "area": "home",
+   "title": "The Whiteouts",
+   "category": "music",
+   "start": "2027-01-24",
+   "allDay": true,
+   "venue": "Rambling House Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rambling House Music Bar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-26-sadurn",
+   "area": "home",
+   "title": "sadurn",
+   "category": "music",
+   "start": "2027-01-26",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-27-babytron",
+   "area": "home",
+   "title": "Babytron",
+   "category": "music",
+   "start": "2027-01-27",
+   "allDay": true,
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Skully's Music Diner; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-28-slow-joy-with-idkconundrum",
+   "area": "home",
+   "title": "Slow Joy (with idkconundrum)",
+   "category": "music",
+   "start": "2027-01-28",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-28-the-depeche-mode-experience",
+   "area": "home",
+   "title": "The Depeche Mode Experience",
+   "category": "music",
+   "start": "2027-01-28",
+   "allDay": true,
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Skully's Music Diner; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-29-emo-night-brooklyn",
+   "area": "home",
+   "title": "Emo Night Brooklyn",
+   "category": "music",
+   "start": "2027-01-29",
+   "allDay": true,
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Skully's Music Diner; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-29-tara-clerkin-trio",
+   "area": "home",
+   "title": "Tara Clerkin Trio",
+   "category": "music",
+   "start": "2027-01-29",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-30-rayland-baxter-and-dylan-leblanc",
+   "area": "home",
+   "title": "Rayland Baxter and Dylan LeBlanc",
+   "category": "music",
+   "start": "2027-01-30",
+   "allDay": true,
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Woodlands Tavern; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-30-mcguffey-lane",
+   "area": "home",
+   "title": "McGuffey Lane",
+   "category": "music",
+   "start": "2027-01-30",
+   "allDay": true,
+   "venue": "KEMBA Live!",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at KEMBA Live!; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-30-smells-like-nirvana",
+   "area": "home",
+   "title": "Smells Like Nirvana",
+   "category": "music",
+   "start": "2027-01-30",
+   "allDay": true,
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The King of Clubs; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-30-the-cordial-sins",
+   "area": "home",
+   "title": "The Cordial Sins",
+   "category": "music",
+   "start": "2027-01-30",
+   "allDay": true,
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Rumba Cafe; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-30-k-pop-night",
+   "area": "home",
+   "title": "K-Pop Night",
+   "category": "music",
+   "start": "2027-01-30",
+   "allDay": true,
+   "venue": "A&R Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at A&R Music Bar; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-30-lowdown-brass-band",
+   "area": "home",
+   "title": "Lowdown Brass Band",
+   "category": "music",
+   "start": "2027-01-30",
+   "allDay": true,
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at Natalie's Grandview; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-31-saving-abel",
+   "area": "home",
+   "title": "Saving Abel",
+   "category": "music",
+   "start": "2027-01-31",
+   "allDay": true,
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/metro-areas/9480-us-columbus",
+   "base": 58,
+   "description": "Live show at The King of Clubs; start time not listed on Songkick, check the venue before going.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
   }
  ]
 }
