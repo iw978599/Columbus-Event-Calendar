@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:30:00-05:00",
+ "updated": "2026-12-17T10:26:11-05:00",
  "events": [
   {
    "id": "2026-11-02-post-animal-maybe-you-have-to-tour",
@@ -4371,7 +4371,7 @@
    "area": "home",
    "title": "Browns at New York Giants",
    "category": "sports",
-   "start": "2026-12-20",
+   "start": "2026-12-20T13:00",
    "allDay": true,
    "venue": "On TV",
    "cost": "Free on TV",
@@ -4379,7 +4379,7 @@
    "url": "https://www.clevelandbrowns.com/schedule/",
    "base": 74,
    "description": "Week 15 away game for the Browns at the Giants. Watch on TV or at a Browns Backers bar such as Meister's in Grandview.",
-   "summary": "Kickoff time not confirmed in my sources.",
+   "summary": "Kickoff 1:00 pm ET on CBS. Away game: TV or Browns Backers watch party.",
    "tags": [
     "football",
     "browns"
@@ -4392,7 +4392,7 @@
    "area": "home",
    "title": "Browns at Baltimore Ravens",
    "category": "sports",
-   "start": "2026-12-27",
+   "start": "2026-12-27T13:00",
    "allDay": true,
    "venue": "On TV",
    "cost": "Free on TV",
@@ -4400,7 +4400,7 @@
    "url": "https://www.clevelandbrowns.com/schedule/",
    "base": 74,
    "description": "Week 16 away game for the Browns at the Ravens. Watch on TV or at a Browns Backers bar.",
-   "summary": "Kickoff time not confirmed in my sources.",
+   "summary": "Kickoff 1:00 pm ET on CBS. Away game: TV or Browns Backers watch party.",
    "tags": [
     "football",
     "browns"
@@ -5700,7 +5700,7 @@
    "area": "home",
    "title": "Ohio State women's basketball at Stanford (Bay Area Women's Classic)",
    "category": "sports",
-   "start": "2026-12-20",
+   "start": "2026-12-20T20:30",
    "allDay": true,
    "venue": "On TV",
    "cost": "See site",
@@ -5708,7 +5708,7 @@
    "url": "https://ohiostatebuckeyes.com/news/2026/7/16/womens-basketball-ohio-state-returns-to-invisalign-bay-area-womens-classic-december-20",
    "base": 60,
    "description": "Ohio State plays Stanford in the second game of a doubleheader at Chase Center in San Francisco (Nebraska vs. Cal is the first game). Away game: TV/streaming only.",
-   "summary": "Tip time not confirmed; check Ohio State athletics.",
+   "summary": "Tip 8:30 pm ET on BTN (away, at Stanford).",
    "tags": [
     "womens-sports",
     "basketball",
@@ -8558,7 +8558,7 @@
    "area": "home",
    "title": "Ohio State women's basketball vs. Oregon",
    "category": "sports",
-   "start": "2026-12-29",
+   "start": "2026-12-29T18:30",
    "venue": "Schottenstein Center",
    "cost": "See site",
    "free": null,
@@ -8573,7 +8573,7 @@
    ],
    "source": "ABC6 / Ohio State Athletics",
    "allDay": true,
-   "summary": "Tip time not announced yet; check the schedule.",
+   "summary": "Tip 6:30 pm ET, streaming on B1G+. Home game at the Schottenstein Center.",
    "team": "buckeyes"
   },
   {
@@ -8581,7 +8581,7 @@
    "area": "home",
    "title": "Ohio State women's basketball vs. Maryland",
    "category": "sports",
-   "start": "2027-01-02",
+   "start": "2027-01-02T16:00",
    "venue": "Schottenstein Center",
    "cost": "See site",
    "free": null,
@@ -8596,7 +8596,7 @@
    ],
    "source": "ABC6 / Ohio State Athletics",
    "allDay": true,
-   "summary": "Tip time not announced yet; check the schedule.",
+   "summary": "Tip 4:00 pm ET on BTN. Home game at the Schottenstein Center.",
    "team": "buckeyes"
   },
   {
@@ -8604,7 +8604,7 @@
    "area": "home",
    "title": "Ohio State women's basketball vs. Illinois",
    "category": "sports",
-   "start": "2027-01-13",
+   "start": "2027-01-13T18:30",
    "venue": "Schottenstein Center",
    "cost": "See site",
    "free": null,
@@ -8619,7 +8619,7 @@
    ],
    "source": "ABC6 / Ohio State Athletics",
    "allDay": true,
-   "summary": "Tip time not announced yet; check the schedule.",
+   "summary": "Tip 6:30 pm ET. Home game at the Schottenstein Center.",
    "team": "buckeyes"
   },
   {
@@ -10628,7 +10628,8 @@
    "tags": [
     "rock"
    ],
-   "source": "Cringe.com"
+   "source": "Cringe.com",
+   "summary": "Listed as sold out on the venue site."
   },
   {
    "id": "2027-01-10-memphis-or-bust-blues-challenge-fundraiser",
@@ -10647,6 +10648,5973 @@
     "benefit"
    ],
    "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-jake-smith-sextet",
+   "area": "home",
+   "title": "Jake Smith Sextet",
+   "category": "music",
+   "start": "2026-12-17T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Live jazz at Ginger Rabbit; sets at 6pm and 8:15pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-the-spikedrivers-annual-holiday-happy-hour-show",
+   "area": "home",
+   "title": "The Spikedrivers Annual Holiday Happy Hour Show",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Annual holiday happy-hour show by The Spikedrivers.",
+   "tags": [
+    "live-music",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-winter-wonderettes",
+   "area": "home",
+   "title": "Winter Wonderettes",
+   "category": "theater",
+   "start": "2026-12-17T19:30",
+   "venue": "Little Theatre Off Broadway",
+   "cost": "$20 adults, $15 seniors",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Holiday musical revue at Little Theatre Off Broadway, Dec 17-20.",
+   "tags": [
+    "theater",
+    "musical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-contemporary-theatre-of-ohio-a-christmas-carol",
+   "area": "home",
+   "title": "Contemporary Theatre of Ohio: A Christmas Carol",
+   "category": "theater",
+   "start": "2026-12-17T19:30",
+   "venue": "Riffe Center Studio 2",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 52,
+   "description": "The Contemporary Theatre of Ohio's A Christmas Carol at the Riffe Center, Dec 17-20.",
+   "tags": [
+    "theater",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-17-holiday-hoopla-2026",
+   "area": "home",
+   "title": "Holiday Hoopla 2026",
+   "category": "theater",
+   "start": "2026-12-17T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "$69.53",
+   "free": false,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 58,
+   "description": "Shadowbox Live's holiday sketch-comedy and rock show; runs most nights through Dec 26.",
+   "tags": [
+    "sketch-comedy",
+    "holiday",
+    "live-music"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2026-12-17-mad-mad-men-swingin-holiday-show-2026",
+   "area": "home",
+   "title": "Mad, Mad Men Swingin' Holiday Show 2026",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "McConnell Arts Center",
+   "cost": "$40",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Swing-era holiday show at the McConnell Arts Center in Worthington, Dec 17-19.",
+   "tags": [
+    "swing",
+    "holiday",
+    "live-music",
+    "worthington"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-mr-scrooge",
+   "area": "home",
+   "title": "Mr. Scrooge",
+   "category": "theater",
+   "start": "2026-12-18T19:30",
+   "venue": "Riffe Center Studio 1",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Mr. Scrooge, a Columbus Children's Theatre holiday production, at the Riffe Center Studio One (Dec 18-23).",
+   "tags": [
+    "theater",
+    "holiday",
+    "family"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-18-the-hip-hop-nutcracker",
+   "area": "home",
+   "title": "The Hip Hop Nutcracker",
+   "category": "theater",
+   "start": "2026-12-18T19:30",
+   "venue": "Palace Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 60,
+   "description": "Nutcracker set in present-day New York City with a dozen dancers, a DJ and a violinist; Kurtis Blow opens as MC.",
+   "tags": [
+    "dance",
+    "holiday",
+    "hip-hop"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-18-jim-brickman-a-christmas-celebration",
+   "area": "home",
+   "title": "Jim Brickman: A Christmas Celebration",
+   "category": "music",
+   "start": "2026-12-18T19:30",
+   "venue": "Davidson Theatre, Riffe Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 45,
+   "description": "Pianist Jim Brickman's holiday concert at the Riffe Center's Davidson Theatre.",
+   "tags": [
+    "holiday",
+    "live-music"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-18-comedy-for-charity-night",
+   "area": "home",
+   "title": "Comedy for Charity Night",
+   "category": "comedy",
+   "start": "2026-12-18T20:00",
+   "venue": "Lincoln Theatre",
+   "cost": "$46.38",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Benefit comedy night at the Lincoln Theatre.",
+   "tags": [
+    "comedy",
+    "benefit"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-kate-del",
+   "area": "home",
+   "title": "Kate DeL",
+   "category": "music",
+   "start": "2026-12-18T19:15",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 56,
+   "description": "Jazz vocalist Kate DeL at Ginger Rabbit; sets 7:15pm and 9:30pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-gabrielle-solange-friends-sounds-like-christmas",
+   "area": "home",
+   "title": "Gabrielle Solange & Friends: Sounds Like Christmas",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "Natalie's Grandview",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Holiday concert in Natalie's Music Hall.",
+   "tags": [
+    "holiday",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-christmas-in-the-ballroom-with-rick-brunetto-his-big-band",
+   "area": "home",
+   "title": "Christmas in the Ballroom with Rick Brunetto & His Big Band",
+   "category": "music",
+   "start": "2026-12-18T18:30",
+   "venue": "Valley Dale Ballroom",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Big-band Christmas dance evening at Valley Dale Ballroom, 6:30-10pm.",
+   "tags": [
+    "swing",
+    "holiday",
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-here-the-improvised-musical",
+   "area": "home",
+   "title": "HERE: the (Improvised) Musical",
+   "category": "comedy",
+   "start": "2026-12-18T20:00",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Improvised musical at The Nest Theatre; Improv Triple Dipper follows at 9:30pm.",
+   "tags": [
+    "improv",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-tbd-the-improvised-musical",
+   "area": "home",
+   "title": "TBD: The Improvised Musical!",
+   "category": "comedy",
+   "start": "2026-12-18T19:00",
+   "venue": "Hashtag Comedy Club",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Improvised musical at Hashtag Comedy Club; The Long Game follows at 9pm.",
+   "tags": [
+    "improv",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-naughty-or-nice-2",
+   "area": "home",
+   "title": "Naughty or Nice 2",
+   "category": "nightlife",
+   "start": "2026-12-18",
+   "allDay": true,
+   "venue": "A.W.O.L.",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Holiday-themed party at A.W.O.L. (ages 21+), Dec 18-20.",
+   "tags": [
+    "nightlife",
+    "theme-night"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-18-the-songs-that-saved-us-record-listening-party-swap",
+   "area": "home",
+   "title": "The Songs That Saved Us: Record Listening Party & Swap",
+   "category": "nightlife",
+   "start": "2026-12-18T19:30",
+   "venue": "Bada Bean Bada Booze (Italian Village)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Record listening party and vinyl swap at Bada Bean Bada Booze.",
+   "tags": [
+    "vinyl",
+    "music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-bass-bunker-vol-18-ft-rzrkt",
+   "area": "home",
+   "title": "Bass Bunker Vol. 18 ft. Rzrkt",
+   "category": "nightlife",
+   "start": "2026-12-18T23:55",
+   "venue": "Raven",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Late-night bass music at Raven.",
+   "tags": [
+    "electronic",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-neo-v-lt-s-christmas-dress-up-party",
+   "area": "home",
+   "title": "Neo Vølt's Christmas Dress-Up Party",
+   "category": "nightlife",
+   "start": "2026-12-18T21:00",
+   "venue": "Duecento IV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Christmas dress-up dance party at Duecento IV.",
+   "tags": [
+    "theme-night",
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-hairspray",
+   "area": "home",
+   "title": "Hairspray!",
+   "category": "theater",
+   "start": "2026-12-18T19:30",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 60,
+   "description": "Short North Stage's Hairspray at the Garden Theater, Dec 17-27.",
+   "tags": [
+    "theater",
+    "musical"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-18-tutu-2026",
+   "area": "home",
+   "title": "Tutu (2026)",
+   "category": "film",
+   "start": "2026-12-18T19:15",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 58,
+   "description": "Documentary directed by Sam Pollard: a portrait of Desmond Tutu, the archbishop who helped end apartheid. Plays Dec 18-25; more showtimes on the site.",
+   "tags": [
+    "film",
+    "documentary"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-18-balletmet-the-nutcracker-ugly-sweater-night",
+   "area": "home",
+   "title": "BalletMet: The Nutcracker (Ugly Sweater Night)",
+   "category": "theater",
+   "start": "2026-12-18T19:30",
+   "venue": "Ohio Theatre",
+   "cost": "$45.25–$139.75",
+   "free": false,
+   "url": "https://www.capa.com/events",
+   "base": 62,
+   "description": "BalletMet's Nutcracker; Friday is Ugly Sweater Night. Also Sat 2pm and 7:30pm, Sun 12pm and 5:30pm.",
+   "tags": [
+    "ballet",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-18-columbus-symphony-handel-s-messiah",
+   "area": "home",
+   "title": "Columbus Symphony: Handel's Messiah",
+   "category": "music",
+   "start": "2026-12-18T19:30",
+   "venue": "Southern Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 58,
+   "description": "Elias Miller conducts the Columbus Symphony and Chorus in Handel's oratorio; also Dec 19 7:30pm and Dec 20 3pm.",
+   "tags": [
+    "classical",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-19-icp-s-big-ballas-holiday-party-2026",
+   "area": "home",
+   "title": "ICP's Big Ballas Holiday Party 2026",
+   "category": "music",
+   "start": "2026-12-19T18:00",
+   "venue": "Newport Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 35,
+   "description": "Insane Clown Posse holiday party with Wakko the Kid, Green Jelly, P.O.R. and more.",
+   "tags": [
+    "hip-hop",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-saturday-s-children-a-grateful-dead-experience",
+   "area": "home",
+   "title": "Saturday's Children: A Grateful Dead Experience",
+   "category": "music",
+   "start": "2026-12-19T19:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Grateful Dead tribute at Rumba Cafe; the Floorwalkers' holiday show Night 2 follows at 9pm.",
+   "tags": [
+    "tribute",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-the-stolen-faces-a-tribute-to-the-grateful-dead",
+   "area": "home",
+   "title": "The Stolen Faces: A Tribute to the Grateful Dead",
+   "category": "music",
+   "start": "2026-12-19T19:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Grateful Dead tribute band at Woodlands Tavern.",
+   "tags": [
+    "tribute",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-family-garden-with-natural-sway",
+   "area": "home",
+   "title": "Family Garden with Natural Sway",
+   "category": "music",
+   "start": "2026-12-19T20:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "$9.45",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Band bill at Rambling House; ages 18+.",
+   "tags": [
+    "indie-rock",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-andy-shaw-band",
+   "area": "home",
+   "title": "Andy Shaw Band",
+   "category": "music",
+   "start": "2026-12-19T22:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Live music at Dick's Den (10pm); Meg Paulsen plays at 6pm.",
+   "tags": [
+    "live-music",
+    "blues"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-andrew-hartman",
+   "area": "home",
+   "title": "Andrew Hartman",
+   "category": "music",
+   "start": "2026-12-19T19:15",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Jazz at Ginger Rabbit; sets 7:15pm and 9:30pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-artist-in-residence-show-3-sunrising-feat-dvvid-watson-kevin",
+   "area": "home",
+   "title": "Artist-in-Residence Show #3: Sunrising feat. Dvvid Watson + Kevin Holland",
+   "category": "music",
+   "start": "2026-12-19T19:30",
+   "venue": "Old First Presbyterian Church",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Third artist-in-residence show at Old First Presbyterian.",
+   "tags": [
+    "live-music",
+    "experimental"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-fine-actually-a-night-of-comedy-with-holly-hudson",
+   "area": "home",
+   "title": "Fine, Actually: A Night of Comedy with Holly Hudson",
+   "category": "comedy",
+   "start": "2026-12-19T20:00",
+   "venue": "The Attic",
+   "cost": "$21.57–$27.29",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Stand-up show at The Attic (21+); Comedy Cash Contest follows at 9pm.",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-holiday-town-a-hallmark-parody",
+   "area": "home",
+   "title": "Holiday Town: A Hallmark Parody",
+   "category": "comedy",
+   "start": "2026-12-19T19:30",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Hallmark-movie parody at The Nest Theatre; Cagematch Improv at 9pm.",
+   "tags": [
+    "improv",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-salsa-baul-nomar-rojas-salzamora",
+   "area": "home",
+   "title": "Salsa Baul: Nomar Rojas, Salzamora",
+   "category": "nightlife",
+   "start": "2026-12-19T21:00",
+   "venue": "Bodi",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Salsa night at Bodi, 9pm.",
+   "tags": [
+    "latin",
+    "dance",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-jingle-jam-614-party",
+   "area": "home",
+   "title": "Jingle Jam 614 Party",
+   "category": "nightlife",
+   "start": "2026-12-19T22:00",
+   "venue": "Noir",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Hip-hop and R&B holiday party at Noir.",
+   "tags": [
+    "hip-hop",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-smoakland-sfam",
+   "area": "home",
+   "title": "Smoakland, SFAM",
+   "category": "nightlife",
+   "start": "2026-12-19T22:00",
+   "venue": "Otherworld",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Electronic show at Otherworld, 10pm-2am.",
+   "tags": [
+    "electronic",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-thique-cabaret-dance-party",
+   "area": "home",
+   "title": "Thique: Cabaret & Dance Party",
+   "category": "nightlife",
+   "start": "2026-12-19T23:00",
+   "venue": "District West",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Cabaret and dance party at District West.",
+   "tags": [
+    "lgbtq",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-candlelight-christmas-classics",
+   "area": "home",
+   "title": "Candlelight: Christmas Classics",
+   "category": "theater",
+   "start": "2026-12-19T18:30",
+   "venue": "Canzani Center (CCAD)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Candlelight concert of Christmas classics at the Canzani Center (CCAD), 6:30pm and 8:45pm.",
+   "tags": [
+    "classical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-contemporary-theatre-of-ohio-a-christmas-carol",
+   "area": "home",
+   "title": "Contemporary Theatre of Ohio: A Christmas Carol",
+   "category": "theater",
+   "start": "2026-12-19T19:30",
+   "venue": "Riffe Center Studio 2",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 50,
+   "description": "The Contemporary Theatre of Ohio's A Christmas Carol, 8pm.",
+   "tags": [
+    "theater",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-19-columbus-symphony-handel-s-messiah",
+   "area": "home",
+   "title": "Columbus Symphony: Handel's Messiah",
+   "category": "theater",
+   "start": "2026-12-19T19:30",
+   "venue": "Southern Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Columbus Symphony and Chorus perform Handel's Messiah.",
+   "tags": [
+    "classical",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-19-not-so-silent-night-2026",
+   "area": "home",
+   "title": "Not So Silent Night 2026",
+   "category": "theater",
+   "start": "2026-12-19T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "$20–$53.56",
+   "free": false,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 50,
+   "description": "Shadowbox's holiday musical, Sat/Sun matinee and Sun evening shows through Dec 27.",
+   "tags": [
+    "sketch-comedy",
+    "holiday"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2026-12-19-holiday-classics-a-christmas-story-1983",
+   "area": "home",
+   "title": "Holiday Classics: A Christmas Story (1983)",
+   "category": "film",
+   "start": "2026-12-19T14:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 58,
+   "description": "Bob Clark's 1983 comedy about Ralphie's quest for the perfect Christmas present, plays Dec 19-20. PG.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-19-dune-part-three",
+   "area": "home",
+   "title": "Dune: Part Three",
+   "category": "film",
+   "start": "2026-12-19T19:00",
+   "venue": "Drexel Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://drexel.net/",
+   "base": 45,
+   "description": "Current release at the Drexel (showtimes 12:15, 3:45 and 7:15pm on weekends).",
+   "tags": [
+    "film"
+   ],
+   "source": "Drexel Theatre"
+  },
+  {
+   "id": "2026-12-20-the-backwoods-trio",
+   "area": "home",
+   "title": "The Backwoods Trio",
+   "category": "music",
+   "start": "2026-12-20T15:00",
+   "venue": "Rumba Cafe",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Free afternoon set at Rumba Cafe, 3pm.",
+   "tags": [
+    "live-music",
+    "americana"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-tony-monaco-with-derek-dicenzo-and-reggie-jackson",
+   "area": "home",
+   "title": "Tony Monaco with Derek DiCenzo and Reggie Jackson",
+   "category": "music",
+   "start": "2026-12-20T17:00",
+   "venue": "Natalie's Grandview",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Hammond organ jazz at Charlie's in Natalie's, 5-6:30pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-music-in-the-library-gary-puckett-friends",
+   "area": "home",
+   "title": "Music in the Library: Gary Puckett & Friends",
+   "category": "music",
+   "start": "2026-12-20T15:00",
+   "venue": "Westerville Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Free concert at Westerville Public Library, 3pm.",
+   "tags": [
+    "live-music",
+    "free"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-christmas-lessons-and-carols",
+   "area": "home",
+   "title": "Christmas Lessons and Carols",
+   "category": "music",
+   "start": "2026-12-20T16:00",
+   "venue": "First Congregational Church",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Free service of Christmas lessons and carols, 4pm.",
+   "tags": [
+    "holiday",
+    "choral"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-the-6th-annual-tony-hagood-quintet-plays-jazz-holiday-standa",
+   "area": "home",
+   "title": "The 6th Annual Tony Hagood Quintet Plays Jazz Holiday Standards",
+   "category": "museum",
+   "start": "2026-12-20T14:00",
+   "venue": "Columbus Museum of Art",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Jazz holiday standards at the museum, 2-4pm (also Sat Dec 19).",
+   "tags": [
+    "jazz",
+    "museum",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-glee-drag-brunch",
+   "area": "home",
+   "title": "Glee Drag Brunch",
+   "category": "comedy",
+   "start": "2026-12-20T14:00",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$27–$42",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Glee-tribute drag brunch at the Funny Bone in Easton, 2pm.",
+   "tags": [
+    "drag",
+    "brunch",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-cinema-cabaret",
+   "area": "home",
+   "title": "Cinema Cabaret",
+   "category": "nightlife",
+   "start": "2026-12-20T20:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Monthly cabaret and movie night at Spacebar.",
+   "tags": [
+    "cabaret",
+    "film",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-not-so-silent-night-2026-evening",
+   "area": "home",
+   "title": "Not So Silent Night 2026 (evening)",
+   "category": "theater",
+   "start": "2026-12-20T18:00",
+   "venue": "Shadowbox Live",
+   "cost": "$20–$53.56",
+   "free": false,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 48,
+   "description": "Sunday evening performance.",
+   "tags": [
+    "sketch-comedy",
+    "holiday"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2026-12-20-sax-strings-unplugged-stephen-stringz-ric-sexton",
+   "area": "home",
+   "title": "Sax + Strings Unplugged: Stephen Stringz + Ric Sexton",
+   "category": "food",
+   "start": "2026-12-20T18:00",
+   "venue": "Xperience Bar & Kitchen",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live sax and violin dinner music 6-8pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-balletmet-the-nutcracker-sunday-matinee",
+   "area": "home",
+   "title": "BalletMet: The Nutcracker (Sunday matinee)",
+   "category": "theater",
+   "start": "2026-12-20T14:00",
+   "venue": "Ohio Theatre",
+   "cost": "$45.25–$139.75",
+   "free": false,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Sunday 12pm and 5:30pm performances of BalletMet's Nutcracker.",
+   "tags": [
+    "ballet",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-21-ric-boals-blues-jam-christmas-party",
+   "area": "home",
+   "title": "Ric Boals Blues Jam Christmas Party",
+   "category": "music",
+   "start": "2026-12-21T19:00",
+   "venue": "Dolphin Lounge",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Blues jam holiday party at the Dolphin Lounge, 7-11pm.",
+   "tags": [
+    "blues",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-21-holiday-hoopla-2026",
+   "area": "home",
+   "title": "Holiday Hoopla 2026",
+   "category": "theater",
+   "start": "2026-12-21T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 50,
+   "description": "Shadowbox Live's holiday sketch-and-rock show; also Dec 22 and 23.",
+   "tags": [
+    "sketch-comedy",
+    "holiday"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2026-12-21-holiday-classics-it-s-a-wonderful-life-1946-4k-restoration",
+   "area": "home",
+   "title": "Holiday Classics: It's a Wonderful Life (1946) 4K Restoration",
+   "category": "film",
+   "start": "2026-12-21T19:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 66,
+   "description": "Frank Capra's holiday classic with James Stewart and Donna Reed, in 4K; plays Dec 21-24. PG.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-22-elmer-flood-then-the-san-francisco-threesome",
+   "area": "home",
+   "title": "Elmer Flood, then The San Francisco Threesome",
+   "category": "music",
+   "start": "2026-12-22T20:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Local bands at Eldorado's: Elmer Flood 8pm, The San Francisco Threesome 9pm.",
+   "tags": [
+    "live-music",
+    "rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-holiday-classics-it-s-a-wonderful-life-1946",
+   "area": "home",
+   "title": "Holiday Classics: It's a Wonderful Life (1946)",
+   "category": "film",
+   "start": "2026-12-22T19:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 62,
+   "description": "Frank Capra's holiday classic in 4K.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-22-holiday-hoopla-2026",
+   "area": "home",
+   "title": "Holiday Hoopla 2026",
+   "category": "theater",
+   "start": "2026-12-22T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 50,
+   "description": "Shadowbox Live's holiday sketch-and-rock show.",
+   "tags": [
+    "sketch-comedy",
+    "holiday"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2026-12-23-katie-and-kevin-cowtown-acoustic-christmas-party",
+   "area": "home",
+   "title": "Katie and Kevin: Cowtown Acoustic Christmas Party",
+   "category": "music",
+   "start": "2026-12-23T19:45",
+   "venue": "Fenders",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Acoustic holiday party at Fenders.",
+   "tags": [
+    "live-music",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-balletmet-nutcracker-caroling",
+   "area": "home",
+   "title": "BalletMet Nutcracker Caroling",
+   "category": "music",
+   "start": "2026-12-23T19:00",
+   "venue": "Columbus Maennerchor",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Caroling event with BalletMet's Nutcracker.",
+   "tags": [
+    "holiday",
+    "choral"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-holiday-hoopla-2026",
+   "area": "home",
+   "title": "Holiday Hoopla 2026",
+   "category": "theater",
+   "start": "2026-12-23T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 50,
+   "description": "Shadowbox Live's holiday sketch-and-rock show.",
+   "tags": [
+    "sketch-comedy",
+    "holiday"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2026-12-23-holiday-classics-it-s-a-wonderful-life-1946",
+   "area": "home",
+   "title": "Holiday Classics: It's a Wonderful Life (1946)",
+   "category": "film",
+   "start": "2026-12-23T19:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 62,
+   "description": "Frank Capra's holiday classic in 4K.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-23-holly-jolly-christmas",
+   "area": "home",
+   "title": "Holly Jolly Christmas",
+   "category": "nightlife",
+   "start": "2026-12-23T21:00",
+   "venue": "District West",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Holiday night at District West.",
+   "tags": [
+    "lgbtq",
+    "nightlife",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-kayleigh-at-asterisk-supper-club",
+   "area": "home",
+   "title": "Kayleigh at Asterisk Supper Club",
+   "category": "food",
+   "start": "2026-12-23T18:00",
+   "venue": "Asterisk Supper Club",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music dinner at Asterisk Supper Club, 6pm.",
+   "tags": [
+    "live-music",
+    "dinner"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-24-christmas-eve-dj-set",
+   "area": "home",
+   "title": "Christmas Eve DJ Set",
+   "category": "nightlife",
+   "start": "2026-12-24T20:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Christmas Eve DJ set at Eldorado's.",
+   "tags": [
+    "nightlife",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-24-holiday-classics-it-s-a-wonderful-life-1946",
+   "area": "home",
+   "title": "Holiday Classics: It's a Wonderful Life (1946)",
+   "category": "film",
+   "start": "2026-12-24T13:30",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 64,
+   "description": "Christmas Eve matinees at 1:30 and 4:30pm.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-24-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-24T14:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 65,
+   "description": "Robert Eggers' new film with Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe: a harrowing tale of devotion and damnation. Plays Dec 24-Jan 1 in 4K laser; check site for times.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-25-church-presents-gothmas",
+   "area": "home",
+   "title": "CHURCH presents Gothmas",
+   "category": "nightlife",
+   "start": "2026-12-25T22:00",
+   "venue": "Spacebar",
+   "cost": "$5",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 82,
+   "description": "Goth and darkwave Christmas night at Spacebar, 10pm-2:30am (21+).",
+   "tags": [
+    "goth",
+    "darkwave",
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-25-holiday-classics-white-christmas-1954-4k-restoration",
+   "area": "home",
+   "title": "Holiday Classics: White Christmas (1954) 4K Restoration",
+   "category": "film",
+   "start": "2026-12-25T16:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 60,
+   "description": "The Bing Crosby/Danny Kaye musical, Dec 25 4:45pm and Dec 26 1:30pm.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-25-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-25T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 62,
+   "description": "Robert Eggers' Werwulf, 4K laser presentation.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-26-tony-hagood-trio",
+   "area": "home",
+   "title": "Tony Hagood Trio",
+   "category": "music",
+   "start": "2026-12-26T19:15",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 56,
+   "description": "Jazz at Ginger Rabbit, sets 7:15 and 9:30pm; Ria Blaq at 5:30pm ($10).",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-shuffle-street",
+   "area": "home",
+   "title": "Shuffle Street",
+   "category": "music",
+   "start": "2026-12-26T20:00",
+   "venue": "Natalie's Grandview",
+   "cost": "$20",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Music Hall show at Natalie's.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-travis-irvine-s-home-for-the-holidays-christmas-comedy-show",
+   "area": "home",
+   "title": "Travis Irvine's Home for the Holidays Christmas Comedy Show",
+   "category": "comedy",
+   "start": "2026-12-26T20:30",
+   "venue": "Natalie's Grandview",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Christmas comedy show in Charlie's at Natalie's.",
+   "tags": [
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-popup-comedy-jam",
+   "area": "home",
+   "title": "Popup Comedy Jam",
+   "category": "comedy",
+   "start": "2026-12-26T19:00",
+   "venue": "The Attic",
+   "cost": "$19.28",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Stand-up show at The Attic; the 4th Year Anniversary Celebration follows at 9pm ($15.84).",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-yours-for-the-taking",
+   "area": "home",
+   "title": "Yours For The Taking",
+   "category": "music",
+   "start": "2026-12-26T21:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Live band on the Bristol Main Stage at Bridge Park, Dublin.",
+   "tags": [
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-brett-burleson",
+   "area": "home",
+   "title": "Brett Burleson",
+   "category": "music",
+   "start": "2026-12-26T22:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live music at Dick's Den, 10pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-balletmet-the-nutcracker",
+   "area": "home",
+   "title": "BalletMet: The Nutcracker",
+   "category": "theater",
+   "start": "2026-12-26T19:30",
+   "venue": "Ohio Theatre",
+   "cost": "$45.25–$139.75",
+   "free": false,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "2pm and 7:30pm performances.",
+   "tags": [
+    "ballet",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-26-cirque-dreams-holidaze",
+   "area": "home",
+   "title": "Cirque Dreams Holidaze",
+   "category": "theater",
+   "start": "2026-12-26T15:00",
+   "venue": "Palace Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 52,
+   "description": "Holiday Cirque show at the Palace, Dec 26 at 3 and 7pm and Dec 27 at 2pm.",
+   "tags": [
+    "circus",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-26-hairspray",
+   "area": "home",
+   "title": "Hairspray!",
+   "category": "theater",
+   "start": "2026-12-26T19:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 58,
+   "description": "Short North Stage's Hairspray, 2pm and 7pm.",
+   "tags": [
+    "theater",
+    "musical"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-26-holiday-classics-white-christmas-1954",
+   "area": "home",
+   "title": "Holiday Classics: White Christmas (1954)",
+   "category": "film",
+   "start": "2026-12-26T13:30",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 56,
+   "description": "Saturday matinee of the classic musical.",
+   "tags": [
+    "film",
+    "holiday",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-26-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-26T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 60,
+   "description": "Robert Eggers' Werwulf; many showtimes through the weekend.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-26-for-the-culture",
+   "area": "home",
+   "title": "For the Culture",
+   "category": "nightlife",
+   "start": "2026-12-26T22:00",
+   "venue": "Noir",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Hip-hop and R&B night at Noir.",
+   "tags": [
+    "hip-hop",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-saturday-night-cabaret",
+   "area": "home",
+   "title": "Saturday Night Cabaret",
+   "category": "nightlife",
+   "start": "2026-12-26T23:00",
+   "venue": "District West",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Late cabaret at District West.",
+   "tags": [
+    "lgbtq",
+    "cabaret",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-two-for-one",
+   "area": "home",
+   "title": "Two For One",
+   "category": "nightlife",
+   "start": "2026-12-26T20:00",
+   "venue": "Veil Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live band at Veil Bar, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-umoja-opening-ceremony-kwanzaa-2026",
+   "area": "home",
+   "title": "Umoja Opening Ceremony: Kwanzaa 2026",
+   "category": "community",
+   "start": "2026-12-26T16:00",
+   "venue": "King Arts Complex",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Opening ceremony for Kwanzaa at the King Arts Complex, 4pm.",
+   "tags": [
+    "community",
+    "culture"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-george-barrie-band-happy-hour-concert",
+   "area": "home",
+   "title": "George Barrie Band Happy Hour Concert",
+   "category": "music",
+   "start": "2026-12-27T18:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Happy hour concert with members of the Hoodoo Soul Band, 6pm.",
+   "tags": [
+    "live-music",
+    "soul"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-elsinore",
+   "area": "home",
+   "title": "Elsinore",
+   "category": "film",
+   "start": "2026-12-17T18:45",
+   "venue": "Drexel Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://drexel.net/",
+   "base": 48,
+   "description": "Current release at the Drexel (R, 1h51), shown at 4:00 and 6:45pm Thu-Mon.",
+   "tags": [
+    "film"
+   ],
+   "source": "Drexel Theatre"
+  },
+  {
+   "id": "2026-12-18-avengers-doomsday",
+   "area": "home",
+   "title": "Avengers: Doomsday",
+   "category": "film",
+   "start": "2026-12-18T19:00",
+   "venue": "Drexel Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://drexel.net/",
+   "base": 40,
+   "description": "Current release at the Drexel (PG-13, 2h30), 3:30 and 7:00pm Thu-Mon.",
+   "tags": [
+    "film"
+   ],
+   "source": "Drexel Theatre"
+  },
+  {
+   "id": "2026-12-27-harmonic-soul-band-ft-maverick-son",
+   "area": "home",
+   "title": "Harmonic Soul Band ft. Maverick & Son",
+   "category": "music",
+   "start": "2026-12-27T20:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Evening set in Charlie's at Natalie's, 8pm.",
+   "tags": [
+    "live-music",
+    "soul"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-holiday-classics-in-bruges-2008",
+   "area": "home",
+   "title": "Holiday Classics: In Bruges (2008)",
+   "category": "film",
+   "start": "2026-12-27T14:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 66,
+   "description": "Martin McDonagh's debut: two Dublin hitmen lie low in Bruges, with Colin Farrell, Brendan Gleeson and Ralph Fiennes. Sun Dec 27 1:30pm and Mon Dec 28 4pm. R.",
+   "tags": [
+    "film",
+    "classic",
+    "comedy"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-27-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-27T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 60,
+   "description": "Robert Eggers' Werwulf, 4K laser; Dec 27 shows at 11:30am, 2:15, 5:00 and 7:45pm.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-28-open-mic-hosted-by-ethan-benton",
+   "area": "home",
+   "title": "Open Mic hosted by Ethan Benton",
+   "category": "music",
+   "start": "2026-12-28T19:00",
+   "venue": "The Summit Music Hall",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 35,
+   "description": "Weekly open mic at the Summit, 7-11pm.",
+   "tags": [
+    "live-music",
+    "open-mic"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-28-holiday-classics-in-bruges-2008",
+   "area": "home",
+   "title": "Holiday Classics: In Bruges (2008)",
+   "category": "film",
+   "start": "2026-12-28T16:00",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 60,
+   "description": "Martin McDonagh's hitman comedy-drama with Colin Farrell and Brendan Gleeson.",
+   "tags": [
+    "film",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-28-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-28T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 58,
+   "description": "Robert Eggers' Werwulf, 4K laser; Dec 28 shows at 5:00 and 7:45pm.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-28-byron-stripling-and-bobby-floyd-dinner-concert",
+   "area": "home",
+   "title": "Byron Stripling and Bobby Floyd (dinner concert)",
+   "category": "food",
+   "start": "2026-12-28T17:45",
+   "venue": "The Refectory",
+   "cost": "$155",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Dinner and jazz concert at The Refectory, 5:45pm; repeats Dec 29.",
+   "tags": [
+    "jazz",
+    "dinner"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-ben-maloney-quartet-christmas",
+   "area": "home",
+   "title": "Ben Maloney Quartet Christmas",
+   "category": "music",
+   "start": "2026-12-29T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 56,
+   "description": "Jazz quartet at Ginger Rabbit, 6pm and 8:15pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-dave-hawkins",
+   "area": "home",
+   "title": "Dave Hawkins",
+   "category": "music",
+   "start": "2026-12-29T19:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live music at Eldorado's, 7pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-holiday-classics-when-harry-met-sally-1989-4k-restoration",
+   "area": "home",
+   "title": "Holiday Classics: When Harry Met Sally... (1989) 4K Restoration",
+   "category": "film",
+   "start": "2026-12-29T19:30",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 64,
+   "description": "Rob Reiner's romantic comedy with Billy Crystal and Meg Ryan; Dec 29 and 30. R.",
+   "tags": [
+    "film",
+    "classic",
+    "romance"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-29-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-29T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 58,
+   "description": "Robert Eggers' Werwulf; Dec 29 shows at 5:00 and 8:00pm.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-30-george-delancey-trio",
+   "area": "home",
+   "title": "George DeLancey Trio",
+   "category": "music",
+   "start": "2026-12-30T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Jazz trio at Ginger Rabbit, 6pm and 8:15pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-june-hardcore-show",
+   "area": "home",
+   "title": "June Hardcore Show",
+   "category": "music",
+   "start": "2026-12-30T18:00",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Hardcore show at Dirty Dungarees, 6pm.",
+   "tags": [
+    "punk",
+    "hardcore",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-new-standard-soul-jam",
+   "area": "home",
+   "title": "New Standard Soul Jam",
+   "category": "music",
+   "start": "2026-12-30T20:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Free soul band night with an open jam from 9:30pm.",
+   "tags": [
+    "live-music",
+    "soul",
+    "free"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-30-holiday-classics-when-harry-met-sally-1989",
+   "area": "home",
+   "title": "Holiday Classics: When Harry Met Sally... (1989)",
+   "category": "film",
+   "start": "2026-12-30T17:15",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 58,
+   "description": "Rob Reiner's classic romantic comedy in 4K.",
+   "tags": [
+    "film",
+    "classic",
+    "romance"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-30-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-30T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 56,
+   "description": "Robert Eggers' Werwulf; 4:30 and 7:30pm shows.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-30-a-year-in-review",
+   "area": "home",
+   "title": "A Year in Review!",
+   "category": "nightlife",
+   "start": "2026-12-30T21:00",
+   "venue": "District West",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "End-of-year show at District West.",
+   "tags": [
+    "lgbtq",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-come-party-nye-with-swift-lee",
+   "area": "home",
+   "title": "Come Party NYE with Swift Lee!",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://calendar.google.com/calendar/ical/theoraclebar%40gmail.com/public/basic.ics",
+   "base": 68,
+   "description": "New Year's Eve DJ night at The Oracle (from the venue's public calendar).",
+   "tags": [
+    "nightlife",
+    "goth",
+    "dj"
+   ],
+   "source": "The Oracle public calendar"
+  },
+  {
+   "id": "2026-12-31-whirlybirds-a-very-whirly-nye",
+   "area": "home",
+   "title": "Whirlybirds: A Very Whirly NYE",
+   "category": "music",
+   "start": "2026-12-31T22:00",
+   "venue": "Natalie's Grandview",
+   "cost": "$34",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Charlie's at Natalie's NYE with Whirlybirds, 10pm.",
+   "tags": [
+    "nye",
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-ekoostik-hookah-new-year-s-eve",
+   "area": "home",
+   "title": "Ekoostik Hookah New Year's Eve",
+   "category": "music",
+   "start": "2026-12-31T20:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Ohio jam band on New Year's Eve at Woodlands Tavern.",
+   "tags": [
+    "nye",
+    "live-music",
+    "jam"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-champagne-wishes-and-caviar-dreams",
+   "area": "home",
+   "title": "Champagne Wishes and Caviar Dreams",
+   "category": "music",
+   "start": "2026-12-31T19:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$100",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "New Year's Eve jazz dinner and show, 6pm and 8:30pm.",
+   "tags": [
+    "nye",
+    "jazz"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-countdown-show-with-agostino-zoida",
+   "area": "home",
+   "title": "New Year's Eve Countdown Show with Agostino Zoida",
+   "category": "comedy",
+   "start": "2026-12-31T20:00",
+   "venue": "The Attic",
+   "cost": "$44.44",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "NYE comedy countdown; early show at 7:30pm ($33), late at 10pm.",
+   "tags": [
+    "nye",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-with-michael-christopher",
+   "area": "home",
+   "title": "New Year's Eve with Michael Christopher",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "NYE live music at Bristol Republic, Bridge Park (Dublin), 9pm; DJ M3ki upstairs at 10pm.",
+   "tags": [
+    "nye",
+    "dublin",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-louder-nye-ft-mzg",
+   "area": "home",
+   "title": "Louder NYE ft. MZG",
+   "category": "nightlife",
+   "start": "2026-12-31T22:00",
+   "venue": "Raven",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "NYE dance party at Raven.",
+   "tags": [
+    "nye",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-paradise-circus-khun-sol-la-joya-shoon-tweety",
+   "area": "home",
+   "title": "Paradise Circus: Khun Sol, La Joya, Shoon, Tweety",
+   "category": "nightlife",
+   "start": "2026-12-31T22:00",
+   "venue": "MJ Event Venue",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "All-night NYE dance event, 10pm-5am.",
+   "tags": [
+    "nye",
+    "electronic",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-holiday-classics-the-apartment-1960-4k-restoration",
+   "area": "home",
+   "title": "Holiday Classics: The Apartment (1960) 4K Restoration",
+   "category": "film",
+   "start": "2026-12-31T16:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 60,
+   "description": "Billy Wilder's Best Picture winner with Jack Lemmon and Shirley MacLaine; Dec 31 and Jan 1 at 4:45pm.",
+   "tags": [
+    "film",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-31-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2026-12-31T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 55,
+   "description": "Robert Eggers' Werwulf, NYE showing.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2027-01-01-michael-christopher-band",
+   "area": "home",
+   "title": "Michael Christopher Band",
+   "category": "music",
+   "start": "2027-01-01T21:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Live music on the Bristol Main Stage at Bridge Park, Dublin.",
+   "tags": [
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-01-dave-hawkins",
+   "area": "home",
+   "title": "Dave Hawkins",
+   "category": "music",
+   "start": "2027-01-01T18:00",
+   "venue": "Gatsby's Bar and Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at Gatsby's, 6pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-01-two-for-one",
+   "area": "home",
+   "title": "Two For One",
+   "category": "music",
+   "start": "2027-01-01T20:00",
+   "venue": "Veil Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at Veil Bar, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-01-holiday-classics-the-apartment-1960",
+   "area": "home",
+   "title": "Holiday Classics: The Apartment (1960)",
+   "category": "film",
+   "start": "2027-01-01T16:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 56,
+   "description": "Billy Wilder's comedy-drama, 4K restoration.",
+   "tags": [
+    "film",
+    "classic"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2027-01-01-werwulf-2026",
+   "area": "home",
+   "title": "Werwulf (2026)",
+   "category": "film",
+   "start": "2027-01-01T19:45",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 56,
+   "description": "Robert Eggers' Werwulf; last scheduled day Jan 1.",
+   "tags": [
+    "film",
+    "horror"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2027-01-01-edm-bass-night-presented-by-djgriff",
+   "area": "home",
+   "title": "EDM Bass Night presented by Djgriff",
+   "category": "nightlife",
+   "start": "2027-01-01T21:30",
+   "venue": "Duecento IV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Bass-heavy dance night at Duecento IV.",
+   "tags": [
+    "electronic",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-free-intro-to-ballroom-dancing-group-class",
+   "area": "home",
+   "title": "Free Intro to Ballroom Dancing Group Class",
+   "category": "nightlife",
+   "start": "2027-01-02T14:30",
+   "venue": "Crystal Ballroom Dance Center",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Free beginner ballroom group class at Crystal Ballroom Dance Center, 2:30pm.",
+   "tags": [
+    "dance",
+    "class",
+    "free"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-space-camp-nosphere",
+   "area": "home",
+   "title": "Space Camp: Nosphere",
+   "category": "music",
+   "start": "2027-01-02T20:00",
+   "venue": "Skully's Music Diner",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Space Camp night at Skully's, 8pm.",
+   "tags": [
+    "electronic",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-chuck-starr",
+   "area": "home",
+   "title": "Chuck Starr",
+   "category": "music",
+   "start": "2027-01-02T19:15",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Jazz at Ginger Rabbit, sets 7:15 and 9:30pm; Robert Mason at 5:30pm ($10).",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-astro-cat",
+   "area": "home",
+   "title": "Astro Cat",
+   "category": "music",
+   "start": "2027-01-02T20:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at India Oak Grill, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-reflektion",
+   "area": "home",
+   "title": "ReFlektion",
+   "category": "nightlife",
+   "start": "2027-01-02T21:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live band at Bristol Republic, Dublin; Tom Lees plays at 1pm.",
+   "tags": [
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-singalong-brunch-with-dj-q",
+   "area": "home",
+   "title": "Singalong Brunch with DJ Q",
+   "category": "food",
+   "start": "2027-01-03T11:00",
+   "venue": "Crooked Can",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Sing-along brunch (21+) at Crooked Can, 11am.",
+   "tags": [
+    "brunch",
+    "dj"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-harmony-live-gospel-experience",
+   "area": "home",
+   "title": "Harmony: Live Gospel Experience",
+   "category": "music",
+   "start": "2027-01-03T18:00",
+   "venue": "Natalie's Grandview",
+   "cost": "$20",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Gospel concert in Natalie's Music Hall.",
+   "tags": [
+    "gospel",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-the-early-interval",
+   "area": "home",
+   "title": "The Early Interval",
+   "category": "music",
+   "start": "2027-01-03T16:00",
+   "venue": "First Congregational Church",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Early-music concert at First Congregational Church, 4pm.",
+   "tags": [
+    "classical",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-jon-cross-at-bristol-main-stage",
+   "area": "home",
+   "title": "Jon Cross at Bristol Main Stage",
+   "category": "music",
+   "start": "2027-01-03T11:30",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Sunday brunch music at Bridge Park, Dublin.",
+   "tags": [
+    "live-music",
+    "dublin",
+    "brunch"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-shorties-book-club",
+   "area": "home",
+   "title": "Shorties Book Club",
+   "category": "talk",
+   "start": "2027-01-03",
+   "allDay": true,
+   "venue": "Clintonville Books",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Short-fiction book club at Clintonville Books.",
+   "tags": [
+    "books",
+    "talk"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-04-cat-s-corner-solo-jazz-class-and-open-hours",
+   "area": "home",
+   "title": "Cat's Corner Solo Jazz Class and Open Hours",
+   "category": "nightlife",
+   "start": "2027-01-04T18:00",
+   "venue": "Tap Shop",
+   "cost": "$5",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Solo jazz dance class at 6pm and open dance hours at 7pm ($5) at Tap Shop.",
+   "tags": [
+    "dance",
+    "swing",
+    "class"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-04-bodi-mondays-tech-house-latin-tech-live-painting",
+   "area": "home",
+   "title": "Bodi Mondays: Tech House / Latin Tech / Live Painting",
+   "category": "nightlife",
+   "start": "2027-01-04T18:00",
+   "venue": "Bodi",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Weekly Monday dance night with live painting at Bodi.",
+   "tags": [
+    "house",
+    "latin",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-tuesday-night-revival-jordan-popovsky",
+   "area": "home",
+   "title": "Tuesday Night Revival: Jordan Popovsky",
+   "category": "music",
+   "start": "2027-01-05T18:00",
+   "venue": "Jackie O's On Fourth",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Free singer-songwriter night, 6-8pm.",
+   "tags": [
+    "live-music",
+    "free",
+    "brewery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-squeezin-wheezin-with-mike-farrenkopf",
+   "area": "home",
+   "title": "Squeezin & Wheezin with Mike Farrenkopf",
+   "category": "music",
+   "start": "2027-01-05T18:00",
+   "venue": "Hofbrauhaus",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Accordion and German-style music at Hofbrauhaus in Grandview Yard, 6pm.",
+   "tags": [
+    "live-music",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-operation-mincemeat-a-new-musical-broadway-in-columbus",
+   "area": "home",
+   "title": "Operation Mincemeat: A New Musical (Broadway in Columbus)",
+   "category": "theater",
+   "start": "2027-01-05T19:30",
+   "venue": "CAPA venue (see site)",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 66,
+   "description": "PNC Broadway in Columbus presents Operation Mincemeat, Jan 5-10; venue and showtimes on capa.com.",
+   "tags": [
+    "theater",
+    "musical",
+    "broadway"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2027-01-06-paul-smock",
+   "area": "home",
+   "title": "Paul Smock",
+   "category": "music",
+   "start": "2027-01-06T18:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live music at Woodlands Tavern, 6pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-06-community-music-night-jam",
+   "area": "home",
+   "title": "Community Music Night Jam",
+   "category": "music",
+   "start": "2027-01-06T19:00",
+   "venue": "First Unitarian Church of Columbus",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Community jam night, 7pm.",
+   "tags": [
+    "live-music",
+    "community"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-unleashed",
+   "area": "home",
+   "title": "Unleashed",
+   "category": "theater",
+   "start": "2027-01-07T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 55,
+   "description": "Shadowbox Live's new show Unleashed, Jan 7-9 (and onward).",
+   "tags": [
+    "sketch-comedy",
+    "live-music"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2027-01-07-mary-mcclendon",
+   "area": "home",
+   "title": "Mary McClendon",
+   "category": "music",
+   "start": "2027-01-07T18:00",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Jazz at Ginger Rabbit, 6pm and 8:15pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-saddle-club-jazz-stage-ben-maloney",
+   "area": "home",
+   "title": "Saddle Club Jazz Stage: Ben Maloney",
+   "category": "music",
+   "start": "2027-01-07T19:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Live jazz at Bridge Park, Dublin, 7pm.",
+   "tags": [
+    "jazz",
+    "dublin",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-katanya-brewer",
+   "area": "home",
+   "title": "KaTanya Brewer",
+   "category": "music",
+   "start": "2027-01-07T18:30",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Free concert at the Grandview Heights library, 6:30pm.",
+   "tags": [
+    "live-music",
+    "grandview",
+    "free"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-icon-the-voices-that-changed-music-columbus-symphony",
+   "area": "home",
+   "title": "ICON: The Voices That Changed Music (Columbus Symphony)",
+   "category": "theater",
+   "start": "2027-01-08T19:30",
+   "venue": "Riffe Center Davidson Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Columbus Symphony concert at the Riffe Center, Jan 8-9; check capa.com.",
+   "tags": [
+    "classical",
+    "pops"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2027-01-08-reg-thomas",
+   "area": "home",
+   "title": "Reg Thomas",
+   "category": "comedy",
+   "start": "2027-01-08T19:00",
+   "venue": "The Attic",
+   "cost": "$25.27",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Stand-up at The Attic, 7pm; Saya Meads at 9pm ($27.29).",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-tony-roberts",
+   "area": "home",
+   "title": "Tony Roberts",
+   "category": "comedy",
+   "start": "2027-01-08",
+   "allDay": true,
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$27–$32",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Stand-up at the Funny Bone in Easton, Jan 8-9.",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-08-sayer",
+   "area": "home",
+   "title": "Sayer",
+   "category": "music",
+   "start": "2027-01-08T21:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Live show at the Summit, 9pm.",
+   "tags": [
+    "live-music",
+    "electronic"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-human-kind-null-entertainment-present-togeki-dubstep-electro",
+   "area": "home",
+   "title": "Human(kind) & Null Entertainment present: Togeki (dubstep/electronic)",
+   "category": "music",
+   "start": "2027-01-08T20:00",
+   "venue": "Cafe Bourbon Street",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Electronic night at Cafe Bourbon Street, 8pm.",
+   "tags": [
+    "electronic",
+    "club-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-van-gilder",
+   "area": "home",
+   "title": "Van Gilder",
+   "category": "music",
+   "start": "2027-01-08T18:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live music at Woodlands Tavern, 6pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-the-organization",
+   "area": "home",
+   "title": "The Organization",
+   "category": "music",
+   "start": "2027-01-08T17:30",
+   "venue": "Ginger Rabbit Jazz Lounge",
+   "cost": "$35",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Jazz at Ginger Rabbit: Erik Augis Trio at 5:30pm ($10), The Organization at 7:15 and 9:30pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-trailer-park-ninjas",
+   "area": "home",
+   "title": "Trailer Park Ninjas",
+   "category": "music",
+   "start": "2027-01-08T20:00",
+   "venue": "Black Swan Bar & Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live band at Black Swan, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-trae-myers-alan-carl",
+   "area": "home",
+   "title": "Trae Myers + Alan Carl",
+   "category": "music",
+   "start": "2027-01-09T19:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Live show at the Summit; doors 7pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-full-cord",
+   "area": "home",
+   "title": "Full Cord",
+   "category": "music",
+   "start": "2027-01-09T20:30",
+   "venue": "Natalie's Grandview",
+   "cost": "$25",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Live set in Charlie's at Natalie's.",
+   "tags": [
+    "live-music",
+    "bluegrass"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-aretha-franklin-tribute",
+   "area": "home",
+   "title": "Aretha Franklin Tribute",
+   "category": "music",
+   "start": "2027-01-09T19:30",
+   "venue": "Sahara Lux Restaurant and Lounge",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Tribute night at Sahara Lux.",
+   "tags": [
+    "tribute",
+    "soul",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-reg-thomas",
+   "area": "home",
+   "title": "Reg Thomas",
+   "category": "comedy",
+   "start": "2027-01-09T19:00",
+   "venue": "The Attic",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Stand-up at The Attic, 7pm and 9pm shows.",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-unleashed",
+   "area": "home",
+   "title": "Unleashed",
+   "category": "theater",
+   "start": "2027-01-09T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 52,
+   "description": "Shadowbox Live's Unleashed.",
+   "tags": [
+    "sketch-comedy",
+    "live-music"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2027-01-09-ryan-mundy",
+   "area": "home",
+   "title": "Ryan Mundy",
+   "category": "music",
+   "start": "2027-01-09T21:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live band on the Bristol Main Stage at Bridge Park, Dublin; Tom Lees plays at 1pm.",
+   "tags": [
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-operation-mincemeat-a-new-musical",
+   "area": "home",
+   "title": "Operation Mincemeat: A New Musical",
+   "category": "theater",
+   "start": "2027-01-09T20:00",
+   "venue": "CAPA venue (see site)",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 62,
+   "description": "Broadway in Columbus, Jan 5-10; check capa.com for the showtimes.",
+   "tags": [
+    "theater",
+    "musical",
+    "broadway"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2027-01-10-lez-dance",
+   "area": "home",
+   "title": "Lez Dance",
+   "category": "nightlife",
+   "start": "2027-01-10T21:00",
+   "venue": "Slammers Bar & Pizza Kitchen",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 72,
+   "description": "Lesbian/queer women's dance night at Slammers, 9pm.",
+   "tags": [
+    "lgbtq",
+    "queer-women",
+    "dance"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-10-blue-eyes-black",
+   "area": "home",
+   "title": "Blue Eyes Black",
+   "category": "music",
+   "start": "2027-01-10",
+   "allDay": true,
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live music at India Oak Grill.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-10-philosophy-book-club",
+   "area": "home",
+   "title": "Philosophy Book Club",
+   "category": "talk",
+   "start": "2027-01-10",
+   "allDay": true,
+   "venue": "Clintonville Books",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Philosophy book club at Clintonville Books.",
+   "tags": [
+    "books",
+    "talk"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-18-campfire-hot-cocoa",
+   "area": "home",
+   "title": "Campfire & Hot Cocoa",
+   "category": "community",
+   "start": "2026-12-18T17:30",
+   "venue": "Blacklick Woods Metro Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.metroparks.net/events/",
+   "base": 68,
+   "description": "Campfire, hot chocolate and extended hours at the Nature Center and Canopy Walk, 5:30-7:30pm; also Dec 19.",
+   "tags": [
+    "hike",
+    "outdoors",
+    "family",
+    "metro-parks"
+   ],
+   "source": "Metro Parks"
+  },
+  {
+   "id": "2026-12-19-campfire-hot-cocoa",
+   "area": "home",
+   "title": "Campfire & Hot Cocoa",
+   "category": "community",
+   "start": "2026-12-19T17:30",
+   "venue": "Blacklick Woods Metro Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.metroparks.net/events/",
+   "base": 66,
+   "description": "Campfire, hot chocolate and extended Nature Center hours, 5:30-7:30pm.",
+   "tags": [
+    "hike",
+    "outdoors",
+    "family",
+    "metro-parks"
+   ],
+   "source": "Metro Parks"
+  },
+  {
+   "id": "2026-12-31-trails-mocktails",
+   "area": "home",
+   "title": "Trails & Mocktails",
+   "category": "community",
+   "start": "2026-12-31T13:00",
+   "venue": "Scioto Grove Metro Park",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.metroparks.net/events/",
+   "base": 66,
+   "description": "About a 2-mile New Year's Eve hike followed by non-alcoholic drinks, 1-3pm.",
+   "tags": [
+    "hike",
+    "outdoors",
+    "metro-parks"
+   ],
+   "source": "Metro Parks"
+  },
+  {
+   "id": "2026-12-18-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-18T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 72,
+   "description": "Holiday light display at the Conservatory, Fri-Sat 5-10pm, Sun-Thu 5-9pm, through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-19-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-19T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 72,
+   "description": "Holiday light display at the Conservatory, 5-10pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-20-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-20T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 70,
+   "description": "Holiday light display, Sunday 5-9pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-21-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-21T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 68,
+   "description": "Holiday light display, 5-9pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-22-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-22T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 66,
+   "description": "Holiday light display, 5-9pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-23-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-23T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 66,
+   "description": "Holiday light display, 5-9pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-29-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-29T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 64,
+   "description": "Holiday light display, 5-9pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-30-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2026-12-30T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 64,
+   "description": "Holiday light display, 5-9pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2027-01-01-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2027-01-01T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 64,
+   "description": "Holiday light display, Fri 5-10pm; the run ends Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2027-01-02-conservatory-aglow",
+   "area": "home",
+   "title": "Conservatory Aglow",
+   "category": "community",
+   "start": "2027-01-02T17:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$28.35 ($17.33 ages 3–12)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 66,
+   "description": "Holiday light display, Sat 5-10pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "garden"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2027-01-03-january-community-day",
+   "area": "home",
+   "title": "January Community Day",
+   "category": "community",
+   "start": "2027-01-03T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "Free with Franklin County or Columbus ID",
+   "free": true,
+   "url": "https://fpconservatory.org/events/",
+   "base": 68,
+   "description": "Free admission day at the Conservatory for Franklin County or Columbus residents with ID.",
+   "tags": [
+    "family",
+    "garden",
+    "free"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-28-around-the-world-in-3-days-k-6-holiday-camp",
+   "area": "home",
+   "title": "Around the World in 3 Days (K-6 holiday camp)",
+   "category": "community",
+   "start": "2026-12-28T09:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "$80 ($70 members)",
+   "free": false,
+   "url": "https://fpconservatory.org/events/",
+   "base": 55,
+   "description": "Three-day holiday-break program for grades K-6, Dec 28-30.",
+   "tags": [
+    "family",
+    "class",
+    "kids"
+   ],
+   "source": "Franklin Park Conservatory"
+  },
+  {
+   "id": "2026-12-18-columbus-clippers-holiday-lights",
+   "area": "home",
+   "title": "Columbus Clippers Holiday Lights",
+   "category": "community",
+   "start": "2026-12-18T19:00",
+   "venue": "Huntington Park",
+   "cost": "$12 advance, $13 day of",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 66,
+   "description": "More than a million lights at Huntington Park with a drone show at 7:45pm; Fri-Sun through Dec 31.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-19-columbus-clippers-holiday-lights",
+   "area": "home",
+   "title": "Columbus Clippers Holiday Lights",
+   "category": "community",
+   "start": "2026-12-19T17:00",
+   "venue": "Huntington Park",
+   "cost": "$12 advance, $13 day of",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 66,
+   "description": "More than a million lights at Huntington Park with a drone show at 7:45pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-20-columbus-clippers-holiday-lights",
+   "area": "home",
+   "title": "Columbus Clippers Holiday Lights",
+   "category": "community",
+   "start": "2026-12-20T17:00",
+   "venue": "Huntington Park",
+   "cost": "$12 advance, $13 day of",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 64,
+   "description": "More than a million lights at Huntington Park with a drone show at 7:45pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-26-columbus-clippers-holiday-lights",
+   "area": "home",
+   "title": "Columbus Clippers Holiday Lights",
+   "category": "community",
+   "start": "2026-12-26T17:00",
+   "venue": "Huntington Park",
+   "cost": "$12 advance, $13 day of",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "More than a million lights at Huntington Park with a drone show at 7:45pm.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-27-columbus-clippers-holiday-lights",
+   "area": "home",
+   "title": "Columbus Clippers Holiday Lights",
+   "category": "community",
+   "start": "2026-12-27T17:00",
+   "venue": "Huntington Park",
+   "cost": "$12 advance, $13 day of",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "More than a million lights at Huntington Park; the display ends Dec 31.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-18-wander-nights-at-wanderlights",
+   "area": "home",
+   "title": "Wander Nights at Wanderlights",
+   "category": "community",
+   "start": "2026-12-18T17:00",
+   "venue": "Columbus Commons",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 70,
+   "description": "Last two Wander Nights downtown: free hot chocolate and carousel rides at Columbus Commons, fire pits at the Scioto Mile Fountain, Santa in the Lazarus Building; 5-9pm Fri and Sat.",
+   "tags": [
+    "holiday",
+    "lights",
+    "family",
+    "downtown"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-19-wander-nights-at-wanderlights",
+   "area": "home",
+   "title": "Wander Nights at Wanderlights",
+   "category": "community",
+   "start": "2026-12-19T17:00",
+   "venue": "Columbus Commons",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 70,
+   "description": "Last Wander Night downtown: free hot chocolate and carousel rides, fire pits, Santa in the Lazarus Building; 5-9pm.",
+   "tags": [
+    "holiday",
+    "lights",
+    "family",
+    "downtown"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-19-unsilent-night",
+   "area": "home",
+   "title": "Unsilent Night",
+   "category": "community",
+   "start": "2026-12-19T17:45",
+   "venue": "Goodale Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 55,
+   "description": "A crowd of Bluetooth speakers walks from Goodale Park to Columbus Commons playing a shared composition.",
+   "tags": [
+    "walk",
+    "music",
+    "free"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-19-lego-block-party",
+   "area": "home",
+   "title": "LEGO Block Party",
+   "category": "museum",
+   "start": "2026-12-19T11:00",
+   "venue": "Columbus Museum of Art",
+   "cost": "Included with admission",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "LEGO building event at the museum, 11am-4pm.",
+   "tags": [
+    "family",
+    "museum",
+    "lego"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-19-winter-solstice-celebration",
+   "area": "home",
+   "title": "Winter Solstice Celebration",
+   "category": "community",
+   "start": "2026-12-19T16:00",
+   "venue": "Grange Insurance Audubon Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Winter solstice celebration at the Audubon Center.",
+   "tags": [
+    "family",
+    "outdoors",
+    "nature"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-uptown-scrooge-abridged",
+   "area": "home",
+   "title": "Uptown Scrooge: Abridged!",
+   "category": "theater",
+   "start": "2026-12-19T13:00",
+   "venue": "MadLab",
+   "cost": "$17.50–$29.50 ($16 kids/students)",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Abridged holiday Scrooge show at MadLab, 1pm and 3pm.",
+   "tags": [
+    "family",
+    "theater",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-elf-jr",
+   "area": "home",
+   "title": "Elf Jr.",
+   "category": "theater",
+   "start": "2026-12-18T19:00",
+   "venue": "MadLab",
+   "cost": "$18 + fee",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Youth musical Elf Jr. at MadLab, Dec 18-20.",
+   "tags": [
+    "family",
+    "theater",
+    "musical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-the-snowy-day",
+   "area": "home",
+   "title": "The Snowy Day",
+   "category": "theater",
+   "start": "2026-12-20T14:00",
+   "venue": "Columbus Children's Theatre",
+   "cost": "$11 ($6.75 kids)",
+   "free": false,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Columbus Children's Theatre's The Snowy Day, sessions between 9am and 2pm on Sunday.",
+   "tags": [
+    "family",
+    "theater",
+    "kids"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-21-mr-scrooge-family-matinee",
+   "area": "home",
+   "title": "Mr. Scrooge (family matinee)",
+   "category": "theater",
+   "start": "2026-12-21T13:00",
+   "venue": "Riffe Center Studio 1",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Columbus Children's Theatre's Mr. Scrooge at the Riffe Center, 1pm, 4pm and 7pm Dec 21-23.",
+   "tags": [
+    "family",
+    "theater",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-22-mr-scrooge-family-matinee",
+   "area": "home",
+   "title": "Mr. Scrooge (family matinee)",
+   "category": "theater",
+   "start": "2026-12-22T13:00",
+   "venue": "Riffe Center Studio 1",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Columbus Children's Theatre's Mr. Scrooge, 1pm, 4pm and 7pm.",
+   "tags": [
+    "family",
+    "theater",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-23-mr-scrooge-family-matinee",
+   "area": "home",
+   "title": "Mr. Scrooge (family matinee)",
+   "category": "theater",
+   "start": "2026-12-23T13:00",
+   "venue": "Riffe Center Studio 1",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Columbus Children's Theatre's Mr. Scrooge, 1pm, 4pm and 7pm.",
+   "tags": [
+    "family",
+    "theater",
+    "holiday"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-21-christkindlmarkt-dublin",
+   "area": "home",
+   "title": "Christkindlmarkt Dublin",
+   "category": "festival",
+   "start": "2026-12-21T12:00",
+   "venue": "Riverside Crossing Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 68,
+   "description": "Dublin's German-style Christmas market, free to walk through; open noon-9pm Dec 21-23 and noon-4pm Dec 24 (closed Christmas).",
+   "tags": [
+    "market",
+    "holiday",
+    "family",
+    "dublin"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-22-christkindlmarkt-dublin",
+   "area": "home",
+   "title": "Christkindlmarkt Dublin",
+   "category": "festival",
+   "start": "2026-12-22T12:00",
+   "venue": "Riverside Crossing Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 66,
+   "description": "Dublin's German-style Christmas market, noon-9pm.",
+   "tags": [
+    "market",
+    "holiday",
+    "family",
+    "dublin"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-23-christkindlmarkt-dublin",
+   "area": "home",
+   "title": "Christkindlmarkt Dublin",
+   "category": "festival",
+   "start": "2026-12-23T12:00",
+   "venue": "Riverside Crossing Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 66,
+   "description": "Dublin's German-style Christmas market, noon-9pm.",
+   "tags": [
+    "market",
+    "holiday",
+    "family",
+    "dublin"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-24-christkindlmarkt-dublin-final-day",
+   "area": "home",
+   "title": "Christkindlmarkt Dublin (final day)",
+   "category": "festival",
+   "start": "2026-12-24T12:00",
+   "venue": "Riverside Crossing Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "Last day of Dublin's Christmas market, noon-4pm.",
+   "tags": [
+    "market",
+    "holiday",
+    "family",
+    "dublin"
+   ],
+   "source": "Columbus Navigator"
+  },
+  {
+   "id": "2026-12-22-songs-signs-and-rhymes",
+   "area": "home",
+   "title": "Songs, Signs, and Rhymes",
+   "category": "community",
+   "start": "2026-12-22T10:30",
+   "venue": "Bexley Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Weekly Tuesday sing-along storytime at the Bexley library, 10:30-11am.",
+   "tags": [
+    "family",
+    "storytime",
+    "library"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-songs-signs-and-rhymes",
+   "area": "home",
+   "title": "Songs, Signs, and Rhymes",
+   "category": "community",
+   "start": "2026-12-29T10:30",
+   "venue": "Bexley Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Weekly Tuesday sing-along storytime, 10:30-11am.",
+   "tags": [
+    "family",
+    "storytime",
+    "library"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-songs-signs-and-rhymes",
+   "area": "home",
+   "title": "Songs, Signs, and Rhymes",
+   "category": "community",
+   "start": "2027-01-05T10:30",
+   "venue": "Bexley Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Weekly Tuesday sing-along storytime, 10:30-11am.",
+   "tags": [
+    "family",
+    "storytime",
+    "library"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-weekly-storytime-at-barnes-noble-easton",
+   "area": "home",
+   "title": "Weekly Storytime at Barnes & Noble Easton",
+   "category": "community",
+   "start": "2026-12-22T11:00",
+   "venue": "Barnes & Noble (Easton)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Tuesday storytime, 11am-noon.",
+   "tags": [
+    "family",
+    "storytime"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-weekly-storytime-at-barnes-noble-easton",
+   "area": "home",
+   "title": "Weekly Storytime at Barnes & Noble Easton",
+   "category": "community",
+   "start": "2026-12-29T11:00",
+   "venue": "Barnes & Noble (Easton)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Tuesday storytime, 11am-noon.",
+   "tags": [
+    "family",
+    "storytime"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-05-weekly-storytime-at-barnes-noble-easton",
+   "area": "home",
+   "title": "Weekly Storytime at Barnes & Noble Easton",
+   "category": "community",
+   "start": "2027-01-05T11:00",
+   "venue": "Barnes & Noble (Easton)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Tuesday storytime, 11am-noon.",
+   "tags": [
+    "family",
+    "storytime"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-harlem-globetrotters-rivalry-tour",
+   "area": "home",
+   "title": "Harlem Globetrotters: Rivalry Tour",
+   "category": "community",
+   "start": "2026-12-27T14:00",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Globetrotters at the Schottenstein Center, 2pm and 7pm.",
+   "tags": [
+    "family",
+    "basketball",
+    "show"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-kid-s-noon-years-eve-party",
+   "area": "home",
+   "title": "Kid's Noon Years Eve Party",
+   "category": "community",
+   "start": "2026-12-31T11:00",
+   "venue": "Seventh Son Brewing",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Noon Year's Eve party for kids, 11am-1pm.",
+   "tags": [
+    "family",
+    "nye",
+    "brewery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-noon-year-s-eve-party",
+   "area": "home",
+   "title": "Noon Year's Eve Party",
+   "category": "community",
+   "start": "2026-12-31T10:00",
+   "venue": "Crooked Can",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 56,
+   "description": "Family fun Noon Year's Eve party at Crooked Can, 10am.",
+   "tags": [
+    "family",
+    "nye",
+    "brewery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-pbj-jazz-concert-with-columbus-jazz",
+   "area": "home",
+   "title": "PBJ & Jazz Concert with Columbus Jazz",
+   "category": "music",
+   "start": "2027-01-09T11:30",
+   "venue": "Columbus Metropolitan Library (Main)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 58,
+   "description": "Free family jazz concert at the Main Library, 11:30am.",
+   "tags": [
+    "family",
+    "jazz",
+    "library",
+    "free"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-the-little-black-fish-a-folktale-from-iran-cultural-connecti",
+   "area": "home",
+   "title": "The Little Black Fish: A Folktale from Iran (Cultural Connections)",
+   "category": "theater",
+   "start": "2027-01-09T19:00",
+   "venue": "McConnell Arts Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Folktale performance in the McConnell Arts Center's Cultural Connections series, 7pm.",
+   "tags": [
+    "family",
+    "theater",
+    "worthington"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-24-the-debut-2026",
+   "area": "home",
+   "title": "The Debut (2026)",
+   "category": "film",
+   "start": "2026-12-24T13:15",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 58,
+   "description": "Jesse Eisenberg's comedy: a housewife becomes a zealous method actor in a community theater production. With Julianne Moore and Paul Giamatti. Plays Dec 24-Jan 1.",
+   "tags": [
+    "film",
+    "comedy"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-28-the-debut-2026",
+   "area": "home",
+   "title": "The Debut (2026)",
+   "category": "film",
+   "start": "2026-12-28T19:30",
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
+   "base": 52,
+   "description": "Jesse Eisenberg's comedy with Julianne Moore as a housewife turned zealous method actor; Dec 28 shows at 4:30 and 7:30pm.",
+   "tags": [
+    "film",
+    "comedy"
+   ],
+   "source": "Gateway Film Center"
+  },
+  {
+   "id": "2026-12-31-early-eve-a-family-friendly-new-year-s-eve",
+   "area": "home",
+   "title": "Early Eve: A Family-Friendly New Year's Eve",
+   "category": "community",
+   "start": "2026-12-31T11:00",
+   "venue": "Land Grant Brewing Co.",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Family-friendly early New Year's Eve, 11am-3pm.",
+   "tags": [
+    "family",
+    "nye",
+    "brewery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-jazz-night-with-alex-daniel-and-friends",
+   "area": "home",
+   "title": "Jazz Night with Alex Daniel and Friends",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Honest Friend Brewing",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 62,
+   "description": "Weekly jazz night at the brewery, 7pm.",
+   "tags": [
+    "jazz",
+    "brewery",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-jazz-night-with-the-brewtet",
+   "area": "home",
+   "title": "Jazz Night with The Brewtet",
+   "category": "music",
+   "start": "2026-12-17T18:30",
+   "venue": "Zaftig Brewing and Taproom (Worthington)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 62,
+   "description": "Weekly jazz night at Zaftig Brewing in Worthington, 6:30-9:30pm.",
+   "tags": [
+    "jazz",
+    "brewery",
+    "worthington",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-third-thursday-singer-songwriter-concert-series-with-sirens",
+   "area": "home",
+   "title": "Third Thursday Singer-Songwriter Concert Series with Sirens",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Bexley Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Monthly singer-songwriter series hosted by Parker MacDonell with guest artist Sirens.",
+   "tags": [
+    "live-music",
+    "folk",
+    "library"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-chase-harter",
+   "area": "home",
+   "title": "Chase Harter",
+   "category": "comedy",
+   "start": "2026-12-17T20:00",
+   "venue": "The Attic",
+   "cost": "$21.56–$27.28",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Stand-up at The Attic (21+).",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-the-arrival-a-christmas-experience",
+   "area": "home",
+   "title": "The Arrival: A Christmas Experience",
+   "category": "music",
+   "start": "2026-12-17T19:00",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Christmas stage production at the Schottenstein Center.",
+   "tags": [
+    "holiday",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-17-candlelight-christmas-carols-on-strings",
+   "area": "home",
+   "title": "Candlelight: Christmas Carols on Strings",
+   "category": "music",
+   "start": "2026-12-17T18:30",
+   "venue": "Short North Church",
+   "cost": "$37.50",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Candlelight string concert of Christmas carols at Short North Church.",
+   "tags": [
+    "classical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-spillhouse-look-at-me-now",
+   "area": "home",
+   "title": "Spillhouse: Look At Me Now",
+   "category": "comedy",
+   "start": "2026-12-18T19:00",
+   "venue": "The Attic",
+   "cost": "$33",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Spillhouse show at The Attic, 7pm and 9:30pm.",
+   "tags": [
+    "comedy",
+    "improv"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-the-moment-with-todd-clemmer-and-chris-lucas",
+   "area": "home",
+   "title": "The Moment with Todd Clemmer and Chris Lucas",
+   "category": "music",
+   "start": "2026-12-18T18:30",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Live music at Woodlands Tavern; John Boerstler & Friends play at 6pm.",
+   "tags": [
+    "live-music",
+    "roots"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-between-us-j-rawls-ed-d",
+   "area": "home",
+   "title": "Between Us: J Rawls, Ed.D.",
+   "category": "museum",
+   "start": "2026-12-18T19:00",
+   "venue": "The Pizzuti",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Evening program at the Pizzuti Collection, 7-10pm.",
+   "tags": [
+    "art",
+    "talk"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-dizgo-two-night-holiday-run",
+   "area": "home",
+   "title": "Dizgo: Two Night Holiday Run",
+   "category": "music",
+   "start": "2026-12-18T19:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Dizgo's holiday run at the Summit Music Hall (Dec 18-19).",
+   "tags": [
+    "live-music",
+    "electronic"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-the-trains",
+   "area": "home",
+   "title": "The Trains",
+   "category": "music",
+   "start": "2026-12-18T20:00",
+   "venue": "Gatsby's Bar and Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live band at Gatsby's, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-pack-the-house-friday-with-off-the-charts",
+   "area": "home",
+   "title": "Pack-the-House Friday with Off The Charts!",
+   "category": "music",
+   "start": "2026-12-18T18:30",
+   "venue": "Wyandotte Winery",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Free live music at Wyandotte Winery, 6:30pm.",
+   "tags": [
+    "live-music",
+    "free",
+    "winery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-ugly-sweater-christmas-bash",
+   "area": "home",
+   "title": "Ugly Sweater Christmas Bash",
+   "category": "nightlife",
+   "start": "2026-12-18T21:00",
+   "venue": "Parlay Sporting Club + Kitchen",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Ugly-sweater party at Parlay, 9pm.",
+   "tags": [
+    "theme-night",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-creed-fisher-the-whiskey-me-tour",
+   "area": "home",
+   "title": "Creed Fisher: The Whiskey & Me Tour",
+   "category": "music",
+   "start": "2026-12-18T18:30",
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Country singer Creed Fisher at The King of Clubs, 6:30pm.",
+   "tags": [
+    "country",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-18-brushes-and-budz-broken-circuit-matty-reed",
+   "area": "home",
+   "title": "Brushes and Budz: Broken Circuit & Matty Reed",
+   "category": "music",
+   "start": "2026-12-18T18:30",
+   "venue": "The Dallas at Milo",
+   "cost": "$20 advance, $25 door",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Art-and-music event at The Dallas at Milo, 6pm.",
+   "tags": [
+    "art",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-al-jackson",
+   "area": "home",
+   "title": "Al Jackson",
+   "category": "comedy",
+   "start": "2026-12-19T18:30",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$22",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Stand-up at the Funny Bone in Easton, 6:30pm and 9:15pm.",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-hairspray",
+   "area": "home",
+   "title": "Hairspray!",
+   "category": "theater",
+   "start": "2026-12-19T19:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 58,
+   "description": "Short North Stage's Hairspray, 2pm and 7pm.",
+   "tags": [
+    "theater",
+    "musical"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-19-winter-wonderettes",
+   "area": "home",
+   "title": "Winter Wonderettes",
+   "category": "theater",
+   "start": "2026-12-19T20:00",
+   "venue": "Little Theatre Off Broadway",
+   "cost": "$20 adults, $15 seniors",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Holiday musical revue, 8pm.",
+   "tags": [
+    "theater",
+    "musical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-analog-soul",
+   "area": "home",
+   "title": "Analog Soul",
+   "category": "nightlife",
+   "start": "2026-12-19T21:00",
+   "venue": "Cure 614",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Soul and R&B night at Cure, 9pm-1:30am.",
+   "tags": [
+    "soul",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-elvis-christmas-with-the-king",
+   "area": "home",
+   "title": "Elvis: Christmas with The King",
+   "category": "music",
+   "start": "2026-12-19T18:30",
+   "venue": "The King of Clubs",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Elvis tribute Christmas show, 6:30pm.",
+   "tags": [
+    "tribute",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-dinner-detective-game-over",
+   "area": "home",
+   "title": "Dinner Detective: Game Over",
+   "category": "food",
+   "start": "2026-12-19T18:00",
+   "venue": "Embassy Suites Columbus",
+   "cost": "$75 + fees (ages 15+)",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Interactive murder-mystery dinner show, 6pm.",
+   "tags": [
+    "dinner",
+    "mystery",
+    "theme-night"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-innervision",
+   "area": "home",
+   "title": "Innervision",
+   "category": "music",
+   "start": "2026-12-19T20:00",
+   "venue": "Gatsby's Bar and Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live band at Gatsby's, 7pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-the-liquor-talking",
+   "area": "home",
+   "title": "The Liquor Talking",
+   "category": "music",
+   "start": "2026-12-19T20:00",
+   "venue": "Traditions Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live band at Traditions Tavern, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-eldo-s-xmas-party-the-bluecats-bad-karl",
+   "area": "home",
+   "title": "Eldo's Xmas Party: The Bluecats, Bad Karl",
+   "category": "music",
+   "start": "2026-12-19T20:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Holiday party with two local bands at Eldorado's.",
+   "tags": [
+    "live-music",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-concert-at-holy-trinity",
+   "area": "home",
+   "title": "Concert at Holy Trinity",
+   "category": "music",
+   "start": "2026-12-20T16:00",
+   "venue": "Holy Trinity Lutheran Church",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Sunday-afternoon concert, 4pm.",
+   "tags": [
+    "choral",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-winter-wonderettes-sunday-matinee",
+   "area": "home",
+   "title": "Winter Wonderettes (Sunday matinee)",
+   "category": "theater",
+   "start": "2026-12-20T15:00",
+   "venue": "Little Theatre Off Broadway",
+   "cost": "$20 adults, $15 seniors",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Matinee of the holiday musical revue, 3pm.",
+   "tags": [
+    "theater",
+    "musical",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-hairspray-sunday-matinee",
+   "area": "home",
+   "title": "Hairspray! (Sunday matinee)",
+   "category": "theater",
+   "start": "2026-12-20T14:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 55,
+   "description": "Short North Stage's Hairspray, 2pm.",
+   "tags": [
+    "theater",
+    "musical"
+   ],
+   "source": "CAPA"
+  },
+  {
+   "id": "2026-12-20-new-classic-sci-fi-book-club",
+   "area": "home",
+   "title": "New/Classic Sci-Fi Book Club",
+   "category": "talk",
+   "start": "2026-12-20T15:00",
+   "venue": "Clintonville Books",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Sci-fi book club at Clintonville Books, 3pm.",
+   "tags": [
+    "books",
+    "sci-fi"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-kirk-diggler-album-release-party",
+   "area": "home",
+   "title": "Kirk Diggler Album Release Party",
+   "category": "music",
+   "start": "2026-12-20T17:00",
+   "venue": "The Dallas at Milo",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Album release show at The Dallas at Milo, 5pm.",
+   "tags": [
+    "live-music",
+    "indie-rock"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-sunday-songwriter-showcase",
+   "area": "home",
+   "title": "Sunday Songwriter Showcase",
+   "category": "music",
+   "start": "2026-12-20T13:00",
+   "venue": "Global Gallery Coffee House",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Weekly songwriter showcase at Global Gallery, 1pm.",
+   "tags": [
+    "live-music",
+    "folk"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-21-argentine-tango-practica",
+   "area": "home",
+   "title": "Argentine Tango Practica",
+   "category": "nightlife",
+   "start": "2026-12-21T20:15",
+   "venue": "Dance Plus Ballroom",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Open tango practice at Dance Plus Ballroom, 8:15pm.",
+   "tags": [
+    "dance",
+    "tango"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-21-how-the-west-stole-christmas",
+   "area": "home",
+   "title": "How the West Stole Christmas",
+   "category": "nightlife",
+   "start": "2026-12-21T21:45",
+   "venue": "District West",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Holiday night at District West, 9:45pm.",
+   "tags": [
+    "lgbtq",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-22-morgan-macdonell-and-maneri-happy-holidays-dinner-concert",
+   "area": "home",
+   "title": "Morgan, MacDonell, and Maneri: Happy Holidays! (dinner concert)",
+   "category": "food",
+   "start": "2026-12-22T17:45",
+   "venue": "The Refectory",
+   "cost": "$140",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Holiday dinner concert at The Refectory, 5:45pm.",
+   "tags": [
+    "jazz",
+    "dinner"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-midweek-music-colin-lazarski",
+   "area": "home",
+   "title": "Midweek Music: Colin Lazarski",
+   "category": "music",
+   "start": "2026-12-23T18:00",
+   "venue": "Barcelona",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Midweek live music at Barcelona, 6pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-the-romantic-solitude-christmas-party",
+   "area": "home",
+   "title": "The Romantic Solitude Christmas Party",
+   "category": "nightlife",
+   "start": "2026-12-23T19:00",
+   "venue": "Oddfellows",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Christmas party at Oddfellows.",
+   "tags": [
+    "theme-night",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-pad-set-suggestion-heavy-improv",
+   "area": "home",
+   "title": "Pad Set: Suggestion-Heavy Improv!",
+   "category": "comedy",
+   "start": "2026-12-26T19:30",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Improv show at The Nest Theatre, 7:30pm.",
+   "tags": [
+    "improv",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-dead-serious",
+   "area": "home",
+   "title": "Dead Serious",
+   "category": "music",
+   "start": "2026-12-26T21:00",
+   "venue": "Woodlands Tavern",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Free Grateful Dead tribute set at Woodlands Tavern, 9pm.",
+   "tags": [
+    "tribute",
+    "live-music",
+    "free"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-heavy-metal-night",
+   "area": "home",
+   "title": "Heavy Metal Night",
+   "category": "music",
+   "start": "2026-12-26T20:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Metal night at Eldorado's.",
+   "tags": [
+    "metal",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-26-hodge-podge",
+   "area": "home",
+   "title": "Hodge Podge",
+   "category": "music",
+   "start": "2026-12-26T20:00",
+   "venue": "Gatsby's Bar and Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live band at Gatsby's, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-marlon-wayans",
+   "area": "home",
+   "title": "Marlon Wayans",
+   "category": "comedy",
+   "start": "2026-12-27T15:30",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$60–$70",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 68,
+   "description": "Marlon Wayans at the Funny Bone in Easton, 3:30, 6:30 and 9:15pm.",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-abschiedsfeier-a-farewell-celebration",
+   "area": "home",
+   "title": "Abschiedsfeier: A Farewell Celebration",
+   "category": "community",
+   "start": "2026-12-27T12:00",
+   "venue": "Mozart's Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Farewell celebration at Mozart's Cafe, noon-5pm.",
+   "tags": [
+    "community",
+    "food"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-29-t-talks",
+   "area": "home",
+   "title": "T-Talks",
+   "category": "talk",
+   "start": "2026-12-29T18:30",
+   "venue": "Wild Goose Creative",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Free community talks at Wild Goose Creative, 6:30-9pm.",
+   "tags": [
+    "talk",
+    "community"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-masquerade-ball-with-dj-cale",
+   "area": "home",
+   "title": "New Year's Eve Masquerade Ball with DJ Cale",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Bodi",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Masquerade NYE ball at Bodi, 9pm-2:30am.",
+   "tags": [
+    "nye",
+    "latin",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-see-you-in-hell-a-nye-cabaret-show",
+   "area": "home",
+   "title": "See You In Hell! A NYE Cabaret Show",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Honest Friend Brewing",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "New Year's Eve cabaret at the brewery, 9pm.",
+   "tags": [
+    "nye",
+    "cabaret"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-black-white-gold-midnight-ball",
+   "area": "home",
+   "title": "New Year's Eve: Black, White & Gold Midnight Ball",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Crystal Ballroom Dance Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Ballroom NYE midnight ball, 9pm.",
+   "tags": [
+    "nye",
+    "dance",
+    "ballroom"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-celebration-mike-phillips",
+   "area": "home",
+   "title": "New Year's Eve Celebration: Mike Phillips",
+   "category": "music",
+   "start": "2026-12-31T20:00",
+   "venue": "Icon Jazz Lounge at Hyatt Regency Columbus",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "NYE jazz with national artist Mike Phillips; sets at 8pm and 11pm.",
+   "tags": [
+    "nye",
+    "jazz"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-brass-eye-shimmer-in-the-sky-new-year-s-eve",
+   "area": "home",
+   "title": "Brass Eye: Shimmer in the Sky, New Year's Eve",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "venue": "Junto Hotel",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "NYE party at Junto Hotel, 8pm.",
+   "tags": [
+    "nye",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-new-year-s-eve-under-the-midnight-sun-party",
+   "area": "home",
+   "title": "New Year's Eve Under the Midnight Sun Party",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "venue": "Understory",
+   "cost": "$65",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "NYE party at Understory, 8pm.",
+   "tags": [
+    "nye",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-glotaku-presents-neko-nye",
+   "area": "home",
+   "title": "Glotaku Presents: Neko NYE",
+   "category": "music",
+   "start": "2026-12-31T20:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "NYE electronic show at the Summit, 8pm.",
+   "tags": [
+    "nye",
+    "electronic"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-twinsick",
+   "area": "home",
+   "title": "Twinsick",
+   "category": "music",
+   "start": "2026-12-31T21:00",
+   "venue": "Bluestone",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "NYE show at The Bluestone, 9pm.",
+   "tags": [
+    "nye",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-the-deeptones",
+   "area": "home",
+   "title": "The Deeptones",
+   "category": "music",
+   "start": "2026-12-31T22:00",
+   "venue": "Dick's Den",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "NYE live music at Dick's Den, 10pm.",
+   "tags": [
+    "nye",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-reggae-night-6-degrees-of-dub-12-o-clock-tribe-with-raga-del",
+   "area": "home",
+   "title": "Reggae Night: 6 Degrees of Dub & 12 O'Clock Tribe with Raga Del Norte",
+   "category": "music",
+   "start": "2026-12-31T20:00",
+   "venue": "The Dallas at Milo",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Reggae NYE at The Dallas at Milo, 8-10pm.",
+   "tags": [
+    "nye",
+    "reggae",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-three-ton-toad",
+   "area": "home",
+   "title": "Three Ton Toad",
+   "category": "music",
+   "start": "2026-12-31T20:00",
+   "venue": "Fenders",
+   "cost": "$15",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "NYE show at Fenders.",
+   "tags": [
+    "nye",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-hizzy-fitz-on-the-hunt-willie-phoenix",
+   "area": "home",
+   "title": "Hizzy Fitz, On The Hunt, Willie Phoenix",
+   "category": "music",
+   "start": "2026-12-31T18:00",
+   "venue": "Eldorado's Food & Spirits",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "NYE local bands at Eldorado's, 6pm.",
+   "tags": [
+    "nye",
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-parlay-nye-2027",
+   "area": "home",
+   "title": "Parlay NYE 2027",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "venue": "Parlay Sporting Club + Kitchen",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "NYE party at Parlay; doors 8pm.",
+   "tags": [
+    "nye",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-last-call-the-new-years-celebration",
+   "area": "home",
+   "title": "Last Call: The New Years Celebration",
+   "category": "nightlife",
+   "start": "2026-12-31T21:00",
+   "venue": "Noir",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "NYE party at Noir, 9pm.",
+   "tags": [
+    "nye",
+    "nightlife"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-01-the-jon-cross-band-new-year-s-day",
+   "area": "home",
+   "title": "The Jon Cross Band: New Year's Day",
+   "category": "music",
+   "start": "2027-01-01",
+   "allDay": true,
+   "venue": "Fenders",
+   "cost": "$5",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "New Year's Day show at Fenders.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-02-dale-jones",
+   "area": "home",
+   "title": "Dale Jones",
+   "category": "comedy",
+   "start": "2027-01-02T18:30",
+   "venue": "Funny Bone Comedy Club",
+   "cost": "$30",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 52,
+   "description": "Stand-up at the Funny Bone in Easton, 6:30pm.",
+   "tags": [
+    "comedy",
+    "standup"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-flowersforpersophone",
+   "area": "home",
+   "title": "Flowersforpersophone",
+   "category": "music",
+   "start": "2027-01-02T19:00",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Live show at Dirty Dungarees, 7pm.",
+   "tags": [
+    "live-music",
+    "indie"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-megabeth",
+   "area": "home",
+   "title": "Megabeth",
+   "category": "music",
+   "start": "2027-01-02T19:00",
+   "venue": "Gatsby's Bar and Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live band at Gatsby's, 7pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-ldnl",
+   "area": "home",
+   "title": "LDNL",
+   "category": "music",
+   "start": "2027-01-02T20:00",
+   "venue": "Veil Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live music at Veil Bar, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-03-732-electric-duo",
+   "area": "home",
+   "title": "732 Electric Duo",
+   "category": "music",
+   "start": "2027-01-03T20:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 35,
+   "description": "Live music at India Oak Grill.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-07-charlie-bruskotter-trio",
+   "area": "home",
+   "title": "Charlie Bruskotter Trio",
+   "category": "music",
+   "start": "2027-01-07",
+   "allDay": true,
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Live music at Kafe Kerouac.",
+   "tags": [
+    "live-music",
+    "jazz"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-08-dave-eidelberg",
+   "area": "home",
+   "title": "Dave Eidelberg",
+   "category": "music",
+   "start": "2027-01-08T19:00",
+   "venue": "Harry Buffalo (Westerville)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at Harry Buffalo in Westerville, 7-10pm.",
+   "tags": [
+    "live-music",
+    "acoustic"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-chuck-starr",
+   "area": "home",
+   "title": "Chuck Starr",
+   "category": "music",
+   "start": "2027-01-08T20:00",
+   "venue": "Veil Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live music at Veil Bar, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-the-quarrytones",
+   "area": "home",
+   "title": "The Quarrytones",
+   "category": "music",
+   "start": "2027-01-08",
+   "allDay": true,
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Live music at Kafe Kerouac.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-09-the-hip-replacements",
+   "area": "home",
+   "title": "The Hip Replacements",
+   "category": "music",
+   "start": "2027-01-09T20:00",
+   "venue": "Veil Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live band at Veil Bar, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-the-dinner-detective-dirty-money",
+   "area": "home",
+   "title": "The Dinner Detective: Dirty Money",
+   "category": "food",
+   "start": "2027-01-09T18:00",
+   "venue": "Embassy Suites Columbus",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Interactive murder-mystery dinner show, 6pm.",
+   "tags": [
+    "dinner",
+    "mystery"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-09-the-trains",
+   "area": "home",
+   "title": "The Trains",
+   "category": "music",
+   "start": "2027-01-09T20:00",
+   "venue": "Gatsby's Bar and Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 38,
+   "description": "Live band at Gatsby's, 8pm.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-10-browns-at-cincinnati-bengals",
+   "area": "home",
+   "title": "Browns at Cincinnati Bengals",
+   "category": "sports",
+   "start": "2027-01-10",
+   "allDay": true,
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.clevelandbrowns.com/schedule/",
+   "base": 70,
+   "description": "Cleveland Browns at the Cincinnati Bengals at Paycor Stadium.",
+   "summary": "Regular-season finale in Cincinnati; kickoff time not set yet (TV: check listings).",
+   "tags": [
+    "football",
+    "browns",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "browns"
+  },
+  {
+   "id": "2027-01-07-ohio-state-women-s-basketball-at-michigan",
+   "area": "home",
+   "title": "Ohio State women's basketball at Michigan",
+   "category": "sports",
+   "start": "2027-01-07T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 66,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Tip 7:00 pm ET on Peacock (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-10-ohio-state-women-s-basketball-at-wisconsin",
+   "area": "home",
+   "title": "Ohio State women's basketball at Wisconsin",
+   "category": "sports",
+   "start": "2027-01-10T15:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 66,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Tip 3:00 pm ET (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-16-ohio-state-women-s-basketball-at-nebraska",
+   "area": "home",
+   "title": "Ohio State women's basketball at Nebraska",
+   "category": "sports",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 66,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Date and time to be confirmed; listed for Fox (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-21-ohio-state-women-s-basketball-at-maryland",
+   "area": "home",
+   "title": "Ohio State women's basketball at Maryland",
+   "category": "sports",
+   "start": "2027-01-21T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 66,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Tip 7:00 pm ET on FS1 (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-24-ohio-state-women-s-basketball-vs.-minnesota",
+   "area": "home",
+   "title": "Ohio State women's basketball vs. Minnesota",
+   "category": "sports",
+   "start": "2027-01-24T14:00",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 66,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Tip 2:00 pm ET on BTN. Home game at the Schottenstein Center.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-28-ohio-state-women-s-basketball-vs.-northwestern",
+   "area": "home",
+   "title": "Ohio State women's basketball vs. Northwestern",
+   "category": "sports",
+   "start": "2027-01-28T18:30",
+   "venue": "Schottenstein Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 66,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Tip 6:30 pm ET. Home game at the Schottenstein Center.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-01-ohio-state-women-s-hockey-at-yale",
+   "area": "home",
+   "title": "Ohio State women's hockey at Yale",
+   "category": "sports",
+   "start": "2027-01-01T14:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 2:00 pm ET at Ingalls Rink, New Haven; streaming on ESPN+ (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-02-ohio-state-women-s-hockey-at-yale-(game-2)",
+   "area": "home",
+   "title": "Ohio State women's hockey at Yale (game 2)",
+   "category": "sports",
+   "start": "2027-01-02T14:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 2:00 pm ET at Ingalls Rink, New Haven; streaming on ESPN+ (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-08-ohio-state-women-s-hockey-at-minnesota-duluth",
+   "area": "home",
+   "title": "Ohio State women's hockey at Minnesota Duluth",
+   "category": "sports",
+   "start": "2027-01-08T16:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 4:00 pm ET at AMSOIL Arena (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-09-ohio-state-women-s-hockey-at-minnesota-duluth-(game-2)",
+   "area": "home",
+   "title": "Ohio State women's hockey at Minnesota Duluth (game 2)",
+   "category": "sports",
+   "start": "2027-01-09T15:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 3:00 pm ET at AMSOIL Arena (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-15-ohio-state-women-s-hockey-at-bemidji-state",
+   "area": "home",
+   "title": "Ohio State women's hockey at Bemidji State",
+   "category": "sports",
+   "start": "2027-01-15T16:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 4:00 pm ET at Sanford Center (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-16-ohio-state-women-s-hockey-at-bemidji-state-(game-2)",
+   "area": "home",
+   "title": "Ohio State women's hockey at Bemidji State (game 2)",
+   "category": "sports",
+   "start": "2027-01-16T15:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 3:00 pm ET at Sanford Center (away).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-22-ohio-state-women-s-hockey-vs-minnesota",
+   "area": "home",
+   "title": "Ohio State women's hockey vs. Minnesota",
+   "category": "sports",
+   "start": "2027-01-22T18:00",
+   "venue": "OSU Ice Rink",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 6:00 pm ET. Home series at the OSU Ice Rink; game 2 is Saturday at 3:00 pm.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-23-ohio-state-women-s-hockey-vs-minnesota-(game-2)",
+   "area": "home",
+   "title": "Ohio State women's hockey vs. Minnesota (game 2)",
+   "category": "sports",
+   "start": "2027-01-23T15:00",
+   "venue": "OSU Ice Rink",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-ice-hockey/schedule/",
+   "base": 66,
+   "description": "Ohio State women's hockey, a national power (WCHA).",
+   "summary": "Puck drop 3:00 pm ET at the OSU Ice Rink.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-23-cavs-at-mavericks",
+   "area": "home",
+   "title": "Cavs at Mavericks",
+   "category": "sports",
+   "start": "2027-01-23T20:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
+   "base": 62,
+   "description": "Cleveland Cavaliers NBA game.",
+   "summary": "TV: check listings.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "cavs"
+  },
+  {
+   "id": "2027-01-25-cavs-at-pelicans",
+   "area": "home",
+   "title": "Cavs at Pelicans",
+   "category": "sports",
+   "start": "2027-01-25T20:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
+   "base": 62,
+   "description": "Cleveland Cavaliers NBA game.",
+   "summary": "TV: check listings.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "cavs"
+  },
+  {
+   "id": "2027-01-27-cavs-vs-detroit-pistons",
+   "area": "home",
+   "title": "Cavs vs. Detroit Pistons",
+   "category": "sports",
+   "start": "2027-01-27T19:00",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
+   "base": 62,
+   "description": "Cleveland Cavaliers NBA game.",
+   "summary": "In Cleveland, about a 2 hr 15 min drive from Columbus. TV: ESPN.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "ESPN schedule",
+   "team": "cavs"
+  },
+  {
+   "id": "2027-01-15-umphrey-s-mcgee-fresh-cut-2027",
+   "area": "home",
+   "title": "Umphrey's McGee: Fresh Cut 2027",
+   "category": "music",
+   "start": "2027-01-15T19:00",
+   "venue": "KEMBA Live!",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.promowestlive.com/columbus/kemba-live",
+   "base": 66,
+   "description": "Jam-band Umphrey's McGee at KEMBA Live!; doors 7pm.",
+   "tags": [
+    "jam-band",
+    "live-music"
+   ],
+   "source": "KEMBA Live! (Promowest)"
+  },
+  {
+   "id": "2027-01-23-earlybirds-club-y2k-party",
+   "area": "home",
+   "title": "Earlybirds Club: Y2K Party",
+   "category": "nightlife",
+   "start": "2027-01-23T18:00",
+   "venue": "Newport Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.promowestlive.com/columbus/newport-music-hall",
+   "base": 60,
+   "description": "Earlybirds Club's early-evening Y2K dance party at the Newport; doors 6pm.",
+   "tags": [
+    "dance",
+    "2000s",
+    "nightlife"
+   ],
+   "source": "Newport Music Hall (Promowest)"
+  },
+  {
+   "id": "2027-01-08-black-gold-silver-screen-cinema-of-oil",
+   "area": "home",
+   "title": "Black Gold, Silver Screen: Cinema of Oil",
+   "category": "film",
+   "start": "2027-01-08",
+   "allDay": true,
+   "venue": "Wexner Center for the Arts",
+   "cost": "See site",
+   "free": null,
+   "url": "https://wexarts.org/film-video",
+   "base": 58,
+   "description": "Wexner Center film series on cinema about oil, Jan 8-27; dates and times on the site.",
+   "tags": [
+    "film",
+    "series"
+   ],
+   "source": "Wexner Center for the Arts",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-14-sonnets-and-cinema",
+   "area": "home",
+   "title": "Sonnets and Cinema",
+   "category": "film",
+   "start": "2027-01-14",
+   "allDay": true,
+   "venue": "Wexner Center for the Arts",
+   "cost": "See site",
+   "free": null,
+   "url": "https://wexarts.org/film-video",
+   "base": 55,
+   "description": "Wexner Center film series, Jan 14-28; dates and times on the site.",
+   "tags": [
+    "film",
+    "series"
+   ],
+   "source": "Wexner Center for the Arts",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-22-double-feature-parasite-and-sorry-to-bother-you",
+   "area": "home",
+   "title": "Double Feature: Parasite and Sorry to Bother You",
+   "category": "film",
+   "start": "2027-01-22T19:00",
+   "venue": "Wexner Center for the Arts",
+   "cost": "See site",
+   "free": null,
+   "url": "https://wexarts.org/film-video",
+   "base": 68,
+   "description": "Bong Joon Ho's Parasite (2019) paired with Boots Riley's Sorry to Bother You (2018).",
+   "tags": [
+    "film",
+    "double-feature"
+   ],
+   "source": "Wexner Center for the Arts"
+  },
+  {
+   "id": "2027-01-26-jimmy-yashaddai-owens-2024-with-the-filmmaker-in-person",
+   "area": "home",
+   "title": "Jimmy (Yashaddai Owens, 2024) with the filmmaker in person",
+   "category": "film",
+   "start": "2027-01-26T19:00",
+   "venue": "Wexner Center for the Arts",
+   "cost": "See site",
+   "free": null,
+   "url": "https://wexarts.org/film-video",
+   "base": 60,
+   "description": "Contemporary Screen / Visiting Filmmakers screening with director Yashaddai Owens present.",
+   "tags": [
+    "film",
+    "talk"
+   ],
+   "source": "Wexner Center for the Arts"
+  },
+  {
+   "id": "2027-01-15-deconstructing-the-music-live-the-dark-side-of-the-moon",
+   "area": "home",
+   "title": "Deconstructing The Music Live! The Dark Side of the Moon",
+   "category": "music",
+   "start": "2027-01-15",
+   "allDay": true,
+   "venue": "CAPA venue (see site)",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 62,
+   "description": "CAPA Presents a live deconstruction of Pink Floyd's The Dark Side of the Moon; showtime on capa.com.",
+   "tags": [
+    "live-music",
+    "classic-rock"
+   ],
+   "source": "CAPA",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-15-columbus-symphony-winter-music-festival-shostakovich-prokofi",
+   "area": "home",
+   "title": "Columbus Symphony: Winter Music Festival, Shostakovich & Prokofiev",
+   "category": "music",
+   "start": "2027-01-15",
+   "allDay": true,
+   "venue": "CAPA venue (see site)",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 52,
+   "description": "Columbus Symphony concerts Jan 15-16; times on capa.com.",
+   "tags": [
+    "classical"
+   ],
+   "source": "CAPA",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-16-opera-columbus-all-star-masterclass-concert",
+   "area": "home",
+   "title": "Opera Columbus All-Star Masterclass Concert",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "CAPA venue (see site)",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 45,
+   "description": "Opera Columbus masterclass concert; details on capa.com.",
+   "tags": [
+    "opera",
+    "classical"
+   ],
+   "source": "CAPA",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-16-promusica-mendelssohn-rodrigo-morricone",
+   "area": "home",
+   "title": "ProMusica: Mendelssohn, Rodrigo & Morricone",
+   "category": "music",
+   "start": "2027-01-16",
+   "allDay": true,
+   "venue": "CAPA venue (see site)",
+   "map": false,
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 50,
+   "description": "ProMusica Columbus Chamber Orchestra, Jan 16-17; details on capa.com.",
+   "tags": [
+    "classical"
+   ],
+   "source": "CAPA",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-14-speak-of-the-devil",
+   "area": "home",
+   "title": "Speak of the Devil",
+   "category": "theater",
+   "start": "2027-01-14T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 55,
+   "description": "Shadowbox Live's Metamedia show opening Jan 14; check site for showtimes.",
+   "tags": [
+    "sketch-comedy",
+    "live-music"
+   ],
+   "source": "Shadowbox Live"
+  },
+  {
+   "id": "2027-01-21-dear-evan-hansen-short-north-stage",
+   "area": "home",
+   "title": "Dear Evan Hansen (Short North Stage)",
+   "category": "theater",
+   "start": "2027-01-21",
+   "allDay": true,
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/events",
+   "base": 62,
+   "description": "Short North Stage's production, Jan 21-Feb 14 (PG-13); showtimes on the site.",
+   "tags": [
+    "theater",
+    "musical"
+   ],
+   "source": "CAPA",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-21-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2026-12-21",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-23-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2026-12-23",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-25-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2026-12-25",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-28-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2026-12-28",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-30-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2026-12-30",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-01-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2027-01-01",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2027-01-03-butch-bando-s-holiday-fantasy-of-lights",
+   "area": "home",
+   "title": "Butch Bando's Holiday Fantasy of Lights",
+   "category": "community",
+   "start": "2027-01-03",
+   "allDay": true,
+   "venue": "Alum Creek State Park Campgrounds",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 60,
+   "description": "Drive-through light show with 3 miles of twinkling displays; runs Nov 20 through Jan 3.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-22-lucy-depp-park-holiday-light-spectacular",
+   "area": "home",
+   "title": "Lucy Depp Park Holiday Light Spectacular",
+   "category": "community",
+   "start": "2026-12-22",
+   "allDay": true,
+   "venue": "Lucy Depp Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "Free drive-through holiday light show across 13 acres in Powell.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-25-lucy-depp-park-holiday-light-spectacular",
+   "area": "home",
+   "title": "Lucy Depp Park Holiday Light Spectacular",
+   "category": "community",
+   "start": "2026-12-25",
+   "allDay": true,
+   "venue": "Lucy Depp Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "Free drive-through holiday light show across 13 acres in Powell.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
+  },
+  {
+   "id": "2026-12-29-lucy-depp-park-holiday-light-spectacular",
+   "area": "home",
+   "title": "Lucy Depp Park Holiday Light Spectacular",
+   "category": "community",
+   "start": "2026-12-29",
+   "allDay": true,
+   "venue": "Lucy Depp Park",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.columbusnavigator.com/things-to-do/",
+   "base": 62,
+   "description": "Free drive-through holiday light show across 13 acres in Powell.",
+   "tags": [
+    "lights",
+    "holiday",
+    "family",
+    "drive-through"
+   ],
+   "source": "Columbus Navigator",
+   "summary": "Start time not listed; check the venue."
   }
  ]
 }

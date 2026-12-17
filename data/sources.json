@@ -186,6 +186,26 @@
     "name": "SportsBrackets Cavaliers schedule",
     "url": "https://sportsbrackets.net/?p=26025",
     "goodFor": "full Cavs schedule tables with times and TV when nba.com/espn pages render empty"
+   },
+   {
+    "name": "ESPN team schedule API (site.api.espn.com)",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/schedule",
+    "goodFor": "Open JSON with exact kickoff/tip times and TV for any team: swap sport/league/team (e.g. basketball/nba/teams/cle, basketball/womens-college-basketball/teams/194, hockey/womens-college-hockey/teams/194). Times are UTC."
+   },
+   {
+    "name": "Promowest Columbus (Newport, KEMBA Live!)",
+    "url": "https://www.promowestlive.com/columbus/kemba-live",
+    "goodFor": "Open pages listing upcoming shows with doors times; also /columbus/newport-music-hall"
+   },
+   {
+    "name": "Columbus Navigator weekend posts",
+    "url": "https://www.columbusnavigator.com/things-to-do/",
+    "goodFor": "Weekend 'at a glance' tables with times, venues and costs; open to fetch"
+   },
+   {
+    "name": "Wexner Center film/video",
+    "url": "https://wexarts.org/film-video",
+    "goodFor": "Film series and screenings (main calendar page is JS-rendered; use this page)"
    }
   ]
  },
@@ -197,6 +217,7 @@
   "columbusonthecheap.com — not on session network allowlist",
   "columbusonthecheap.com — 403 from session 2026-12-07 (Metro Parks events page used for kids gap days instead)",
   "columbusonthecheap.com — 403 again 2026-12-14 (events/view-all pages)",
-  "columbusonthecheap.com event and article pages: 403 to automated fetches from cloud and home (2026-12-17). Use its RSS feed (/feed/) for leads instead; do not try to get around the block."
+  "columbusonthecheap.com event and article pages: 403 to automated fetches from cloud and home (2026-12-17). Use its RSS feed (/feed/) for leads instead; do not try to get around the block.",
+  "Cringe's listing ends 4 weeks out; for days beyond it use venue pages (Promowest, Wexner, CAPA). Funny Bone, Skully's, Rumba, Ticketmaster, Bandsintown and Songkick return 403/406 to automated fetches (2026-12-17)"
  ]
 }
