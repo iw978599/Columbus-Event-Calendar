@@ -8,6 +8,11 @@
     "goodFor": "Columbus event listings (recommended by Ian)"
    },
    {
+    "name": "Columbus on the Cheap RSS feed",
+    "url": "https://www.columbusonthecheap.com/feed/",
+    "goodFor": "The only part of the site open to automated reads (event and article pages return 403). Latest ~75 posts with title, link and a teaser that often gives the date and time. Use as leads, then confirm details on the venue or organizer page; do not fetch the columbusonthecheap.com article pages."
+   },
+   {
     "name": "NBC4 Columbus weekend events roundup",
     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/central-ohio-october-festivities/",
     "goodFor": "weekly weekend roundup"
@@ -189,8 +194,9 @@
   "columbuslibrary.org events (403; events.columbuslibrary.org loads empty)",
   "worthingtonlibraries.org (403)",
   "columbus.macaronikid.com (403)",
-  "columbusonthecheap.com \u2014 not on session network allowlist",
-  "columbusonthecheap.com \u2014 403 from session 2026-12-07 (Metro Parks events page used for kids gap days instead)",
-  "columbusonthecheap.com \u2014 403 again 2026-12-14 (events/view-all pages)"
+  "columbusonthecheap.com — not on session network allowlist",
+  "columbusonthecheap.com — 403 from session 2026-12-07 (Metro Parks events page used for kids gap days instead)",
+  "columbusonthecheap.com — 403 again 2026-12-14 (events/view-all pages)",
+  "columbusonthecheap.com event and article pages: 403 to automated fetches from cloud and home (2026-12-17). Use its RSS feed (/feed/) for leads instead; do not try to get around the block."
  ]
 }
