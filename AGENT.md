@@ -52,6 +52,7 @@ Rules:
 - **Sports:** use category `sports` for games and watch parties. Follow the teams in `profile.json → likes` and `people.<id>.likes` (Browns, Cavaliers, Reds, Crew) and women's sports for the kids (`family.sportsNote`): add their home and away games in the window (note the drive in `summary` for out-of-town home games, and that away games are TV/watch-party only), plus Columbus watch parties and team events when listed. Set `"team"` on each sports event so it shows in that team's colors: `browns`, `cavs`, `reds`, `crew`, `buckeyes`, `bluejackets`, `clippers` (add new ones to `TEAMS` in `index.html`). For games between two listed teams, use the local (Columbus) team, or the team the household follows.
 - Prefer the venue's own page for `url`.
 - Respect site blocks: if a fetch is refused, use another source; never route around a block, paywall or login.
+- **Identify honestly.** Every fetch (curl, scripts, downloads) sends the User-Agent `EventCalendarBot/1.0 (+https://github.com/iw978599/Columbus-Event-Calendar)`. Never send a browser User-Agent such as plain `Mozilla/5.0`. If a site refuses that User-Agent or its robots.txt disallows the path, skip it. Prefer the iCal feeds listed in `data/sources.json`.
 
 ## 3. Write events
 Each event in `data/events.json` → `events[]`:

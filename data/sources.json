@@ -206,6 +206,46 @@
     "name": "Wexner Center film/video",
     "url": "https://wexarts.org/film-video",
     "goodFor": "Film series and screenings (main calendar page is JS-rendered; use this page)"
+   },
+   {
+    "name": "Columbus Symphony iCal feed",
+    "url": "https://columbussymphony.com/events/?ical=1",
+    "goodFor": "Structured feed (exact dates/times) of every Symphony concert, months ahead: Messiah, Winter Music Festival, youth orchestra, Picnic with the Pops. robots.txt allows it (Crawl-delay 10)."
+   },
+   {
+    "name": "Columbus Jazz Orchestra iCal feed",
+    "url": "https://columbusjazz.org/events/?ical=1",
+    "goodFor": "Structured feed of Jazz Arts Group concerts: CJO at the Southern, 'Up Close at Natalie's' sets, PBJ & Jazz kids shows (tag those family). robots.txt allows it."
+   },
+   {
+    "name": "Franklin Park Conservatory iCal feed",
+    "url": "https://www.fpconservatory.org/events/?ical=1",
+    "goodFor": "Structured feed of ~400 Conservatory programs through Feb+: workshops, classes, Story Time and holiday shows (family), Arch City Big Band, member walks. Skip entries marked CANCELED. robots.txt allows it."
+   },
+   {
+    "name": "Stonewall Columbus iCal feed",
+    "url": "https://www.stonewallcolumbus.org/events/?ical=1",
+    "goodFor": "Structured feed of Stonewall Columbus community events (few per month)."
+   },
+   {
+    "name": "City of Worthington iCal feeds",
+    "url": "https://www.worthington.org/iCalendar.aspx",
+    "goodFor": "Lists per-category iCal feeds for the city calendar (Old Worthington events, parks & rec). Tag worthington."
+   },
+   {
+    "name": "Nationwide Arena events",
+    "url": "https://www.nationwidearena.com/events",
+    "goodFor": "Arena concerts and shows with dates in the page HTML (Blue Jackets games are separate)."
+   },
+   {
+    "name": "Promowest Columbus (all venues)",
+    "url": "https://www.promowestlive.com/columbus",
+    "goodFor": "One page with ~20+ dated shows across Newport, KEMBA Live!, A&R Music Bar and The Bluestone, reaching past Cringe's 4-week window. robots.txt allows everything."
+   },
+   {
+    "name": "North Market events RSS",
+    "url": "https://northmarket.org/events/feed/",
+    "goodFor": "North Market Downtown and Bridge Park workshops, markets and trivia (teasers only; open each post for date and time)."
    }
   ]
  },
@@ -218,6 +258,7 @@
   "columbusonthecheap.com — 403 from session 2026-12-07 (Metro Parks events page used for kids gap days instead)",
   "columbusonthecheap.com — 403 again 2026-12-14 (events/view-all pages)",
   "columbusonthecheap.com event and article pages: 403 to automated fetches from cloud and home (2026-12-17). Use its RSS feed (/feed/) for leads instead; do not try to get around the block.",
+  "robots.txt disallows the iCal feeds of Metro Parks (/events/?ical=1) and Thurber House (?format=ical): read their HTML event pages instead. JS-only (no events in page source): Studio 35, Grandview Theater, Columbus Museum of Art, Woodlands Tavern, Wexner's main /calendar. catco.org has an expired certificate. Unreachable 2026-12-17: events.osu.edu, do614.com, natalieslive.com, bridgeparkohio.com.",
   "Cringe's listing ends 4 weeks out; for days beyond it use venue pages (Promowest, Wexner, CAPA). Funny Bone, Skully's, Rumba, Ticketmaster, Bandsintown and Songkick return 403/406 to automated fetches (2026-12-17)"
  ]
 }
