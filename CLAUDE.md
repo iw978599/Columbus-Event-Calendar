@@ -30,7 +30,10 @@ email) and a Monday mid-week refresh. **`AGENT.md` is their runbook** — read i
 - Sports events set `team` (keys in `TEAMS` in `index.html`).
 - **Keep coverage balanced.** Adult categories (music, film, theater, comedy, talks, museum, food,
   nightlife) need as much research as kids events — aim for at least ~5 adult and ~3 kids events per
-  day over the next two weeks. Check density before finishing (see snippet below).
+  day over the next two weeks, and no day in the next six weeks under 3 adult / 1 kids. Check
+  density before finishing (see snippet below).
+- Routines must open every source in `data/sources.json` each run and list each as used / nothing
+  new / refused in their summary; they run on Opus because Sonnet kept stopping after ~2 minutes.
 - **Any change to rules, sources, tastes or fields the UI depends on must also go into both
   scheduled routine prompts** (Thursday full run and Monday refresh), or the routines drift.
 
