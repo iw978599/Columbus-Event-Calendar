@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-17T12:05:00-05:00",
+ "updated": "2026-12-18T00:00:00-05:00",
  "events": [
-  {
-   "id": "2026-11-02-post-animal-maybe-you-have-to-tour",
-   "area": "home",
-   "title": "Post Animal: Maybe You Have To Tour",
-   "category": "music",
-   "start": "2026-11-02T19:00",
-   "venue": "Skully's Music Diner",
-   "cost": "$20/$25",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 82,
-   "description": "Chicago psych-rock band Post Animal on its Maybe You Have To Tour.",
-   "tags": [
-    "indie-rock",
-    "psych",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
   {
    "id": "2026-11-03-she-s-green-witches-exist-starling",
    "area": "home",
@@ -16973,23 +16954,6 @@
    "source": "Cringe.com"
   },
   {
-   "id": "2026-12-19-candy-rain",
-   "area": "home",
-   "title": "Candy Rain",
-   "category": "nightlife",
-   "start": "2026-12-19T21:00",
-   "venue": "The Oracle",
-   "cost": "See site",
-   "free": null,
-   "url": "https://theoraclebar.com/",
-   "base": 60,
-   "description": "Dance night at The Oracle.",
-   "tags": [
-    "dance-night"
-   ],
-   "source": "Cringe.com"
-  },
-  {
    "id": "2026-12-19-gear",
    "area": "home",
    "title": "Gear",
@@ -18059,6 +18023,732 @@
     "live-music"
    ],
    "source": "Songkick"
+  },
+  {
+   "id": "2027-01-16-mozart-to-matisse-a-modern-stage",
+   "area": "home",
+   "title": "Mozart to Matisse: A Modern Stage",
+   "category": "music",
+   "start": "2027-01-16T14:00",
+   "venue": "Columbus Museum of Art",
+   "cost": "See site",
+   "free": null,
+   "url": "https://columbussymphony.com/event/mozart-to-matisse-a-modern-stage-photography-dance-and-artistic-community/",
+   "base": 60,
+   "description": "Columbus Symphony chamber program inspired by photographs in the museum's Queer Constellations exhibition, exploring photography, dance and artistic community.",
+   "tags": [
+    "classical",
+    "symphony",
+    "museum"
+   ],
+   "source": "Columbus Symphony iCal feed"
+  },
+  {
+   "id": "2027-01-20-youth-orchestra-winter-concert-2027",
+   "area": "home",
+   "title": "Youth Orchestra Winter Concert 2027",
+   "category": "music",
+   "start": "2027-01-20T20:00",
+   "venue": "Davidson Theatre, Riffe Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://columbussymphony.com/event/youth-orchestra-winter-concert-2027/",
+   "base": 45,
+   "description": "Columbus Symphony Youth Orchestras, conducted by Elias Miller, play Coleridge-Taylor's Ballade in A minor and Elgar's Enigma Variations.",
+   "tags": [
+    "classical",
+    "youth"
+   ],
+   "source": "Columbus Symphony iCal feed"
+  },
+  {
+   "id": "2027-01-21-strauss-dvo-k",
+   "area": "home",
+   "title": "Strauss & Dvořák",
+   "category": "music",
+   "start": "2027-01-21T19:30",
+   "venue": "Southern Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://columbussymphony.com/event/strauss-dvorak/",
+   "base": 60,
+   "description": "Columbus Symphony chamber concert led by Elias Miller featuring R. Strauss's Suite in B-flat for Thirteen Wind Instruments and Dvořák.",
+   "tags": [
+    "classical",
+    "symphony"
+   ],
+   "source": "Columbus Symphony iCal feed"
+  },
+  {
+   "id": "2027-01-22-vivaldi-x-vivaldi",
+   "area": "home",
+   "title": "Vivaldi x Vivaldi",
+   "category": "music",
+   "start": "2027-01-22T19:30",
+   "venue": "Ohio Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://columbussymphony.com/event/vivaldi-x-vivaldi/2027-01-22/",
+   "base": 62,
+   "description": "Columbus Symphony with Daniel Rowland, violin and conductor, in Vivaldi's La Follia trio sonata and concertos.",
+   "summary": "Also Saturday, Jan 23 at 7:30pm.",
+   "tags": [
+    "classical",
+    "symphony"
+   ],
+   "source": "Columbus Symphony iCal feed"
+  },
+  {
+   "id": "2027-01-24-youth-orchestra-showcase-concert-2027",
+   "area": "home",
+   "title": "Youth Orchestra Showcase Concert 2027",
+   "category": "music",
+   "start": "2027-01-24T20:00",
+   "venue": "Davidson Theatre, Riffe Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://columbussymphony.com/event/youth-orchestra-showcase-concert-2027/",
+   "base": 42,
+   "description": "Columbus Symphony Youth Orchestras conducted by Elias Miller in a showcase concert.",
+   "tags": [
+    "classical",
+    "youth"
+   ],
+   "source": "Columbus Symphony iCal feed"
+  },
+  {
+   "id": "2027-01-15-up-close-at-natalie-s-columbus-jazz-orchestra",
+   "area": "home",
+   "title": "Up Close at Natalie's: Columbus Jazz Orchestra",
+   "category": "music",
+   "start": "2027-01-15T18:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://columbusjazz.org/event/up-close-at-natalies-2-2/",
+   "base": 68,
+   "description": "The Columbus Jazz Orchestra brings its big-band sound to the intimate stage of Natalie's Grandview.",
+   "summary": "Two shows: 6pm and 9pm.",
+   "tags": [
+    "jazz",
+    "big-band",
+    "grandview"
+   ],
+   "source": "Columbus Jazz Orchestra iCal feed"
+  },
+  {
+   "id": "2026-12-19-breakfast-with-santa",
+   "area": "home",
+   "title": "Breakfast with Santa",
+   "category": "community",
+   "start": "2026-12-19T08:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/breakfast-with-santa-dec-19-20/",
+   "base": 60,
+   "description": "Breakfast with Santa at Franklin Park Conservatory.",
+   "summary": "Also Sunday, Dec 20.",
+   "tags": [
+    "family",
+    "holiday",
+    "santa"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-19-conifer-walk-talk",
+   "area": "home",
+   "title": "Conifer Walk & Talk",
+   "category": "community",
+   "start": "2026-12-19T13:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/conifer-collection-winter-walk/",
+   "base": 45,
+   "description": "A guided winter walk through the Conservatory's conifer collection.",
+   "tags": [
+    "garden",
+    "walk",
+    "nature"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-20-botanical-gift-making",
+   "area": "home",
+   "title": "Botanical Gift Making",
+   "category": "community",
+   "start": "2026-12-20T13:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/botanical-gift-making/",
+   "base": 45,
+   "description": "Hands-on workshop making botanical gifts at Franklin Park Conservatory.",
+   "tags": [
+    "workshop",
+    "craft",
+    "holiday"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-20-grove-city-chamber-singers",
+   "area": "home",
+   "title": "Grove City Chamber Singers",
+   "category": "music",
+   "start": "2026-12-20T18:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/grove-city-chamber-singers/",
+   "base": 50,
+   "description": "The Grove City Chamber Singers perform at Franklin Park Conservatory during the holiday season.",
+   "tags": [
+    "choral",
+    "holiday"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-20-cgmc-illuminati-carol-sing",
+   "area": "home",
+   "title": "CGMC Illuminati: Carol Sing",
+   "category": "music",
+   "start": "2026-12-20T14:00",
+   "venue": "Indianola Presbyterian Church",
+   "cost": "See site",
+   "free": null,
+   "url": "https://stonewallcolumbus.org/event/cgmc-illuminati-carol-sing/",
+   "base": 50,
+   "description": "Sacred music ensemble Illuminati of the Columbus Gay Men's Chorus leads a Christmas carol sing-along.",
+   "tags": [
+    "choral",
+    "holiday",
+    "lgbtq"
+   ],
+   "source": "Stonewall Columbus iCal feed"
+  },
+  {
+   "id": "2026-12-26-african-drummers",
+   "area": "home",
+   "title": "African Drummers",
+   "category": "community",
+   "start": "2026-12-26T11:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/african-drummers-11am/",
+   "base": 55,
+   "description": "Live African drumming performance as part of the Conservatory's winter break programming.",
+   "summary": "Shows at 11am and 2pm.",
+   "tags": [
+    "family",
+    "music",
+    "winter-break"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-27-out-of-hand-entertainment",
+   "area": "home",
+   "title": "Out of Hand Entertainment",
+   "category": "community",
+   "start": "2026-12-27T11:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/out-of-hand-entertainment-11am/",
+   "base": 55,
+   "description": "Family entertainment show at Franklin Park Conservatory during winter break.",
+   "summary": "Shows at 11am and 2pm.",
+   "tags": [
+    "family",
+    "winter-break",
+    "show"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-28-realm-of-the-reptiles",
+   "area": "home",
+   "title": "Realm of the Reptiles",
+   "category": "community",
+   "start": "2026-12-28T11:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/reptiles-11am/",
+   "base": 58,
+   "description": "Live reptile encounter for families at the Conservatory.",
+   "summary": "Shows at 11am and 2pm.",
+   "tags": [
+    "family",
+    "animals",
+    "winter-break"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-30-ohio-falconry-school",
+   "area": "home",
+   "title": "Ohio Falconry School",
+   "category": "community",
+   "start": "2026-12-30T11:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/ohio-falconry-school-11am/",
+   "base": 58,
+   "description": "Birds of prey demonstration by the Ohio Falconry School.",
+   "summary": "Shows at 11am and 2pm.",
+   "tags": [
+    "family",
+    "animals",
+    "winter-break"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-31-arch-city-big-band",
+   "area": "home",
+   "title": "Arch City Big Band",
+   "category": "music",
+   "start": "2026-12-31T18:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/arch-city-big-band/",
+   "base": 60,
+   "description": "Arch City Big Band plays at Franklin Park Conservatory on New Year's Eve.",
+   "tags": [
+    "jazz",
+    "big-band",
+    "nye"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2027-01-09-stained-glass-koi-fish",
+   "area": "home",
+   "title": "Stained Glass Koi Fish",
+   "category": "community",
+   "start": "2027-01-09T10:00",
+   "venue": "Franklin Park Conservatory",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.fpconservatory.org/events/stained-glass-koi-fish/",
+   "base": 38,
+   "description": "Craft class making a stained-glass koi fish.",
+   "tags": [
+    "workshop",
+    "craft"
+   ],
+   "source": "Franklin Park Conservatory iCal feed"
+  },
+  {
+   "id": "2026-12-18-james-gaiters-sextet",
+   "area": "home",
+   "title": "James Gaiters Sextet",
+   "category": "music",
+   "start": "2026-12-18T20:30",
+   "venue": "Natalie's Grandview",
+   "cost": "$20",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Jazz sextet led by James Gaiters in Charlie's at Natalie's.",
+   "tags": [
+    "jazz",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-tony-hagood-quintet-plays-jazz-holiday-standards",
+   "area": "home",
+   "title": "Tony Hagood Quintet Plays Jazz Holiday Standards",
+   "category": "music",
+   "start": "2026-12-19T14:00",
+   "venue": "Columbus Museum of Art",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 62,
+   "description": "The 6th annual holiday jazz afternoon with the Tony Hagood Quintet.",
+   "tags": [
+    "jazz",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-frostbitten-piping-hot-holiday-burlesque",
+   "area": "home",
+   "title": "Frostbitten: Piping Hot Holiday Burlesque",
+   "category": "nightlife",
+   "start": "2026-12-19T16:00",
+   "venue": "Spacebar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "A holiday burlesque show at Spacebar.",
+   "tags": [
+    "burlesque",
+    "holiday"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-unsanctioned-pro-a-killer-no-filler-2026",
+   "area": "home",
+   "title": "Unsanctioned Pro: A Killer No Filler 2026",
+   "category": "nightlife",
+   "start": "2026-12-19T19:15",
+   "venue": "Ace of Cups",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "Wrestling night at Ace of Cups.",
+   "tags": [
+    "wrestling"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-mostly-improv-duos",
+   "area": "home",
+   "title": "(mostly) Improv Duos",
+   "category": "comedy",
+   "start": "2026-12-19T19:30",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Improv duos at The Nest Theatre.",
+   "tags": [
+    "improv",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-19-cagematch-improv-contest",
+   "area": "home",
+   "title": "Cagematch Improv Contest",
+   "category": "comedy",
+   "start": "2026-12-19T21:00",
+   "venue": "The Nest Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Competitive improv contest at The Nest Theatre.",
+   "tags": [
+    "improv",
+    "comedy"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-20-the-kells-celtic-christmas",
+   "area": "home",
+   "title": "The Kells: Celtic Christmas",
+   "category": "music",
+   "start": "2026-12-20T20:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Columbus Celtic band The Kells play a Celtic Christmas show in Charlie's at Natalie's.",
+   "tags": [
+    "celtic",
+    "holiday",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-23-hairspray",
+   "area": "home",
+   "title": "Hairspray",
+   "category": "theater",
+   "start": "2026-12-23T19:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "The musical Hairspray at the Garden Theater.",
+   "tags": [
+    "musical"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-27-hairspray",
+   "area": "home",
+   "title": "Hairspray",
+   "category": "theater",
+   "start": "2026-12-27T14:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "The musical Hairspray at the Garden Theater.",
+   "tags": [
+    "musical"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2026-12-31-radio-city-nye",
+   "area": "home",
+   "title": "Radio City NYE",
+   "category": "music",
+   "start": "2026-12-31T18:00",
+   "venue": "Aladdin Shrine Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "New Year's Eve show by Radio City at the Aladdin Shrine Center.",
+   "tags": [
+    "nye",
+    "cover-band"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-flippo-tribute-to-steely-dan",
+   "area": "home",
+   "title": "FLIPPO: Tribute to Steely Dan",
+   "category": "music",
+   "start": "2027-01-02T18:00",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Steely Dan tribute in the Music Hall at Natalie's.",
+   "summary": "Two shows: 6pm and 9pm.",
+   "tags": [
+    "tribute",
+    "grandview"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-02-the-rocky-horror-picture-show",
+   "area": "home",
+   "title": "The Rocky Horror Picture Show",
+   "category": "film",
+   "start": "2027-01-02T23:30",
+   "venue": "Studio 35",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "Late-night screening of The Rocky Horror Picture Show (1975).",
+   "tags": [
+    "cult",
+    "midnight"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-emili-album-release-party-w-lily-bloom",
+   "area": "home",
+   "title": "EMILI Album Release Party w/ Lily Bloom",
+   "category": "music",
+   "start": "2027-01-08T19:00",
+   "venue": "Woodlands Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Album release party for EMILI with Lily Bloom.",
+   "tags": [
+    "indie",
+    "album-release"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-saya-meads",
+   "area": "home",
+   "title": "Saya Meads",
+   "category": "music",
+   "start": "2027-01-08T21:00",
+   "venue": "The Attic",
+   "cost": "$27.29",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Saya Meads live at The Attic.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-08-miranova-friends-with-elephants",
+   "area": "home",
+   "title": "Miranova & Friends with Elephants",
+   "category": "music",
+   "start": "2027-01-08T18:00",
+   "venue": "Used Kids",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Free all-ages in-store show at Used Kids Records.",
+   "tags": [
+    "indie",
+    "record-store"
+   ],
+   "source": "Cringe.com"
+  },
+  {
+   "id": "2027-01-29-cavs-at-raptors",
+   "area": "home",
+   "title": "Cavs at Raptors",
+   "category": "sports",
+   "start": "2027-01-29T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 40,
+   "description": "Cleveland Cavaliers on the road against the Toronto Raptors. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / ESPN schedule",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-30-cavs-vs-pelicans",
+   "area": "home",
+   "title": "Cavs vs Pelicans",
+   "category": "sports",
+   "start": "2027-01-30T19:30",
+   "venue": "Rocket Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 55,
+   "description": "Cleveland Cavaliers host the New Orleans Pelicans.",
+   "summary": "Home game in Cleveland (about a 2-hr drive); also on TV.",
+   "tags": [
+    "cavs",
+    "nba"
+   ],
+   "source": "NBA.com / ESPN schedule",
+   "team": "cavs"
+  },
+  {
+   "id": "2027-02-01-cavs-at-jazz",
+   "area": "home",
+   "title": "Cavs at Jazz",
+   "category": "sports",
+   "start": "2027-02-01T21:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nba.com/cavaliers/schedule",
+   "base": 38,
+   "description": "Cleveland Cavaliers on the road against the Utah Jazz. Watch on TV.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "NBA.com / ESPN schedule",
+   "team": "cavs",
+   "map": false
+  },
+  {
+   "id": "2027-01-31-ohio-state-women-s-basketball-at-penn-state",
+   "area": "home",
+   "title": "Ohio State women's basketball at Penn State",
+   "category": "sports",
+   "start": "2027-01-31T13:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 64,
+   "description": "Ohio State women's basketball (Big Ten).",
+   "summary": "Away game; tip 1:00 pm ET.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes",
+   "map": false
+  },
+  {
+   "id": "2027-01-29-ohio-state-women-s-hockey-at-minnesota-state",
+   "area": "home",
+   "title": "Ohio State women's hockey at Minnesota State",
+   "category": "sports",
+   "start": "2027-01-29T16:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/",
+   "base": 58,
+   "description": "Ohio State women's hockey (WCHA) on the road at Minnesota State.",
+   "summary": "Away game; check listings for streaming.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes",
+   "map": false
+  },
+  {
+   "id": "2027-01-30-ohio-state-women-s-hockey-at-minnesota-state",
+   "area": "home",
+   "title": "Ohio State women's hockey at Minnesota State",
+   "category": "sports",
+   "start": "2027-01-30T15:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/",
+   "base": 58,
+   "description": "Ohio State women's hockey (WCHA) on the road at Minnesota State.",
+   "summary": "Away game; check listings for streaming.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "hockey",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "ESPN schedule",
+   "team": "buckeyes",
+   "map": false
   }
  ]
 }
