@@ -246,19 +246,99 @@
     "name": "North Market events RSS",
     "url": "https://northmarket.org/events/feed/",
     "goodFor": "North Market Downtown and Bridge Park workshops, markets and trivia (teasers only; open each post for date and time)."
+   },
+   {
+    "name": "Woodlands Productions (Woodlands Tavern)",
+    "url": "https://www.woodlandsproductions.com/",
+    "goodFor": "The real Woodlands Tavern calendar with times and prices (woodlandstavern.com just links here)."
+   },
+   {
+    "name": "Nationwide Arena events feed",
+    "url": "https://www.nationwidearena.com/events/events_ajax/9?category=0&venue=0&team=0&per_page=9&came_from_page=event-list-page",
+    "goodFor": "Full arena list past the first page (change the offset); team page /teams/detail/columbus-fury has the Columbus Fury home schedule. Use curl --compressed."
+   },
+   {
+    "name": "Stonewall Columbus monthly iCal",
+    "url": "https://stonewallcolumbus.org/events/list/?tribe-bar-date=2027-01-01&ical=1",
+    "goodFor": "Swap in the month (YYYY-MM-01); the plain ?ical=1 feed only covers ~10 days."
+   },
+   {
+    "name": "Ace of Cups",
+    "url": "https://aceofcupsbar.com/",
+    "goodFor": "Show listings with door times and prices (/page/2/ and on)."
+   },
+   {
+    "name": "Upper Arlington Public Library events (libnet JSON)",
+    "url": "https://ualibrary.libnet.info/eeventcaldata",
+    "goodFor": "JSON of every dated program incl. storytimes, with changed/cancelled flags; pass event_type=0&req={\"date\":\"YYYY-MM-DD\",\"days\":42}. Tag upper-arlington; kids ones family."
+   },
+   {
+    "name": "Grandview Heights Public Library events (libnet JSON)",
+    "url": "https://ghpl.libnet.info/eeventcaldata",
+    "goodFor": "Same format as the UA library feed. Tag grandview."
+   },
+   {
+    "name": "Worthington Libraries monthly calendar",
+    "url": "https://www.worthingtonlibraries.org/calendar/202701",
+    "goodFor": "Storytimes and kids programs at three branches (swap YYYYMM). Opened fine 2026-12-21 with the bot User-Agent."
+   },
+   {
+    "name": "Columbus Commons events",
+    "url": "https://columbuscommons.org/events/",
+    "goodFor": "Free downtown events (Wanderlights, skating)."
+   },
+   {
+    "name": "Metro Parks winter hikes",
+    "url": "https://www.metroparks.net/winter-hikes/",
+    "goodFor": "Dated Winter Hike Series stops (Jan-Feb weekends) and the closing celebration."
+   },
+   {
+    "name": "COSI After Dark",
+    "url": "https://cosi.org/MOBILEAPP/cosi-after-dark/",
+    "goodFor": "Monthly 21+ science nights (not family)."
+   },
+   {
+    "name": "Experience Columbus events API",
+    "url": "https://www.experiencecolumbus.com/includes/rest_v2/plugins_events_events_by_date/find/",
+    "goodFor": "Structured listings with times, prices and descriptions (token from /plugins/core/get_simple_token/); far richer than the JS-only HTML page. Sometimes returns Access Denied: don't retry hard."
+   },
+   {
+    "name": "CAPA productions JSON",
+    "url": "https://www.capa.com/wp-json/wp/v2/tessi_production?per_page=100&orderby=modified",
+    "goodFor": "Every show at CAPA venues with dates; the /event-calendar/ page is JS-only."
+   },
+   {
+    "name": "Drexel Theatre series pages",
+    "url": "https://drexel.net/eccentric-cinema/",
+    "goodFor": "Dated repertory a month ahead: also /a-case-of-the-mondays/ and /sensory-friendly-series/ (free kids shorts)."
+   },
+   {
+    "name": "Storyline Bookshop events",
+    "url": "https://www.storylinebookshop.com/events/",
+    "goodFor": "Dated book clubs and author events in Upper Arlington."
+   },
+   {
+    "name": "McConnell Arts Center calendar",
+    "url": "https://mcconnellarts.org/calendar/",
+    "goodFor": "Films, art talks and family films in Worthington."
+   },
+   {
+    "name": "Ohio State women's gymnastics schedule",
+    "url": "https://ohiostatebuckeyes.com/sports/womens-gymnastics/schedule/",
+    "goodFor": "Home meets at the Covelli Center (women's sports for the daughter)."
    }
   ]
  },
  "blocked": [
   "columbusunderground.com/events (403)",
   "columbuslibrary.org events (403; events.columbuslibrary.org loads empty)",
-  "worthingtonlibraries.org (403)",
   "columbus.macaronikid.com (403)",
   "columbusonthecheap.com — not on session network allowlist",
   "columbusonthecheap.com — 403 from session 2026-12-07 (Metro Parks events page used for kids gap days instead)",
   "columbusonthecheap.com — 403 again 2026-12-14 (events/view-all pages)",
   "columbusonthecheap.com event and article pages: 403 to automated fetches from cloud and home (2026-12-17). Use its RSS feed (/feed/) for leads instead; do not try to get around the block.",
   "robots.txt disallows the iCal feeds of Metro Parks (/events/?ical=1) and Thurber House (?format=ical): read their HTML event pages instead. JS-only (no events in page source): Studio 35, Grandview Theater, Columbus Museum of Art, Woodlands Tavern, Wexner's main /calendar. catco.org has an expired certificate. Unreachable 2026-12-17: events.osu.edu, do614.com, natalieslive.com, bridgeparkohio.com.",
-  "Cringe's listing ends 4 weeks out; for days beyond it use venue pages (Promowest, Wexner, CAPA). Funny Bone, Skully's, Rumba, Ticketmaster, Bandsintown and Songkick return 403/406 to automated fetches (2026-12-17)"
+  "Cringe's listing ends 4 weeks out; for days beyond it use venue pages (Promowest, Wexner, CAPA). Funny Bone, Skully's, Rumba, Ticketmaster, Bandsintown and Songkick return 403/406 to automated fetches (2026-12-17)",
+  "2026-12-21: Funny Bone 403 again; NBC4 (nbc4i.com) 403; shortnorth.org 403; The Craft Map 429; Columbus Metropolitan Library and Ohio History Center 403; Columbus Museum of Art and Columbus Children's Theatre robots.txt block ClaudeBot by name (skipped); Westerville Public Library events go to bibliocommons, whose robots.txt disallows all; Natalie's, Notes and King of Clubs sites unreachable from the cloud session; Big Room Bar site redirects elsewhere. Rumba Cafe's domain no longer works (use Songkick, which opened 2026-12-21)."
  ]
 }
