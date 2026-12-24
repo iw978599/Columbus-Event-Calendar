@@ -287,7 +287,8 @@ const CATS = {
 // optional event "team" field -> [primary, secondary] colors for sports chips
 const TEAMS = {
   browns:["#FF3C00","#311D00"], cavs:["#860038","#FDBB30"], reds:["#C6011F","#000000"], crew:["#FEDD00","#000000"],
-  buckeyes:["#BB0000","#666666"], bluejackets:["#002654","#CE1126"], clippers:["#0C2340","#C8102E"]
+  buckeyes:["#BB0000","#666666"], bluejackets:["#002654","#CE1126"], clippers:["#0C2340","#C8102E"],
+  fury:["#1D2D5C","#B8B8B8"]
 };
 function teamAttr(e){ const t = TEAMS[e.team]; return t ? ` style="--c:${t[0]};--c2:${t[1]}"` : ""; }
 function teamCls(e){ return TEAMS[e.team] ? " team" : ""; }

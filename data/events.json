@@ -1,168 +1,6 @@
 {
- "updated": "2026-12-21T09:00:00-05:00",
+ "updated": "2026-12-24T12:30:00-05:00",
  "events": [
-  {
-   "id": "2026-11-06-cairo-jag-idioms-sandwich-guy",
-   "area": "home",
-   "title": "Cairo Jag, Idioms, Sandwich Guy",
-   "category": "music",
-   "start": "2026-11-06T20:00",
-   "venue": "Cafe Bourbon Street",
-   "cost": "$10/$12",
-   "free": false,
-   "url": "http://cafebourbonstreet.com/",
-   "base": 70,
-   "description": "Cairo Jag, Idioms and Sandwich Guy.",
-   "tags": [
-    "indie-rock",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-06-board-game-night",
-   "area": "home",
-   "title": "Board Game Night",
-   "category": "community",
-   "start": "2026-11-06T21:00",
-   "venue": "Kafe Kerouac",
-   "cost": "See site",
-   "free": null,
-   "url": "http://kafekerouac.com",
-   "base": 84,
-   "description": "Board game night at Kafe Kerouac.",
-   "tags": [
-    "board-games"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-06-club-slayyy-slayyyter-hyperpop-night",
-   "area": "home",
-   "title": "Club Slayyy: Slayyyter + Hyperpop Night",
-   "category": "nightlife",
-   "start": "2026-11-06T22:00",
-   "venue": "Skully's Music Diner",
-   "cost": "$10",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 72,
-   "description": "Slayyyter and hyperpop dance night at Skully's.",
-   "tags": [
-    "dance-night",
-    "hyperpop"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-07-harvest-market-live-music",
-   "area": "home",
-   "title": "Harvest Market : live music",
-   "category": "food",
-   "start": "2026-11-07T09:00",
-   "venue": "North Market Bridge Park",
-   "cost": "See site",
-   "free": null,
-   "url": "http://northmarket.com/events/",
-   "base": 66,
-   "description": "Harvest market with live music at North Market Bridge Park.",
-   "tags": [
-    "market",
-    "farmers-market"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-07-columbus-cranksgiving",
-   "area": "home",
-   "title": "Columbus Cranksgiving",
-   "category": "community",
-   "start": "2026-11-07T09:00",
-   "venue": "Combustion Brewery & Tap",
-   "cost": "Free",
-   "free": true,
-   "url": "https://cringe.com/shows.php",
-   "base": 50,
-   "description": "Charity bike ride and food drive starting at Combustion Brewery.",
-   "tags": [
-    "cycling",
-    "charity"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-07-chihuly-nights-live-music",
-   "area": "home",
-   "title": "Chihuly Nights live music",
-   "category": "community",
-   "start": "2026-11-07T18:00",
-   "venue": "Franklin Park Conservatory",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com/shows.php",
-   "base": 66,
-   "description": "Live music during Chihuly Nights at the conservatory.",
-   "tags": [
-    "art",
-    "evening"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-07-space-camp-yunit-jox",
-   "area": "home",
-   "title": "Space Camp: YUNIT, JOX",
-   "category": "nightlife",
-   "start": "2026-11-07T20:00",
-   "venue": "Skully's Music Diner",
-   "cost": "$11.99",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 66,
-   "description": "YUNIT and JOX dance night at Skully's.",
-   "tags": [
-    "dance-night",
-    "electronic"
-   ],
-   "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-08-the-jazz-room-a-journey-to-the-heart-of-",
-   "area": "home",
-   "title": "The Jazz Room: A Journey to the Heart of New Orleans",
-   "category": "music",
-   "start": "2026-11-08T16:00",
-   "venue": "Columbus Museum of Art",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.tickpick.com/buy-the-jazz-room-a-journey-to-the-heart-of-new-orleans-tickets-columbus-museum-of-art-11-8-26-4pm/8125077/",
-   "base": 58,
-   "description": "Jazz concert at the Columbus Museum of Art; a second 6 p.m. performance is listed.",
-   "summary": "Also listed at 6 p.m.; confirm with the museum.",
-   "tags": [
-    "jazz",
-    "live-music"
-   ],
-   "source": "TickPick"
-  },
-  {
-   "id": "2026-11-08-the-wldlfe-landon-conrath-adam-paddock",
-   "area": "home",
-   "title": "The Wldlfe, Landon Conrath, Adam Paddock",
-   "category": "music",
-   "start": "2026-11-08T18:30",
-   "venue": "Skully's Music Diner",
-   "cost": "$25/$30",
-   "free": false,
-   "url": "https://skullys.org/",
-   "base": 66,
-   "description": "The Wldlfe, Landon Conrath and Adam Paddock.",
-   "tags": [
-    "indie-rock",
-    "live-music"
-   ],
-   "source": "Cringe.com"
-  },
   {
    "id": "2026-11-09-smush",
    "area": "home",
@@ -574,25 +412,6 @@
    "source": "Songkick"
   },
   {
-   "id": "2026-11-06-fatherland",
-   "area": "home",
-   "title": "Fatherland",
-   "category": "film",
-   "start": "2026-11-06",
-   "allDay": true,
-   "venue": "Gateway Film Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://gatewayfilmcenter.org/our-program/upcoming-films/",
-   "base": 60,
-   "description": "Paweł Pawlikowski's 2026 drama: in 1949, Thomas Mann and his daughter Erika road-trip through a ruined Germany. World Spotlight series.",
-   "tags": [
-    "new-release",
-    "international"
-   ],
-   "source": "Gateway Film Center"
-  },
-  {
    "id": "2026-11-13-victorian-psycho",
    "area": "home",
    "title": "Victorian Psycho",
@@ -762,26 +581,6 @@
     "one-night"
    ],
    "source": "Cringe.com"
-  },
-  {
-   "id": "2026-11-06-pour-decisions-first-friday-dj-night",
-   "area": "home",
-   "title": "Pour Decisions: first-Friday DJ night",
-   "category": "nightlife",
-   "start": "2026-11-06T20:00",
-   "end": "2026-11-07T00:00",
-   "venue": "Slammers",
-   "cost": "See site",
-   "free": null,
-   "url": "https://outxout.com/event/slamm-pourd-c1ae28ec",
-   "base": 70,
-   "description": "A low-key monthly first-Friday party at Slammers with DJ ge0r_g1a.",
-   "tags": [
-    "dj",
-    "queer-women",
-    "dance-party"
-   ],
-   "source": "Out x Out"
   },
   {
    "id": "2026-11-17-lez-dance",
@@ -1241,28 +1040,6 @@
    "source": "Cringe.com"
   },
   {
-   "id": "2026-11-07-short-north-gallery-hop",
-   "area": "home",
-   "title": "Short North Gallery Hop",
-   "category": "museum",
-   "start": "2026-11-07T16:00",
-   "end": "2026-11-07T20:00",
-   "venue": "Short North Arts District",
-   "map": false,
-   "cost": "Free",
-   "free": true,
-   "url": "https://shortnorth.org/?p=51992",
-   "base": 72,
-   "description": "Monthly first-Saturday art walk: galleries, shops and restaurants show Ohio and national artists, with street performers and vendors along High Street.",
-   "summary": "Ohio State home game the same day may make it busier.",
-   "tags": [
-    "art",
-    "gallery",
-    "free"
-   ],
-   "source": "Short North Arts District"
-  },
-  {
    "id": "2026-11-07-worthington-indoor-farmers-market",
    "area": "home",
    "title": "Worthington Indoor Farmers Market",
@@ -1343,170 +1120,6 @@
     "family"
    ],
    "source": "Fairs & Festivals"
-  },
-  {
-   "id": "2026-11-06-yachtopia-live-band-yacht-rock-party",
-   "area": "home",
-   "title": "Yachtopia Live Band Yacht Rock Party",
-   "category": "music",
-   "start": "2026-11-06T21:00",
-   "venue": "Rumba Cafe",
-   "cost": "$15",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 66,
-   "description": "Live band yacht rock dance party at Rumba Cafe; doors at 8pm.",
-   "tags": [
-    "live music",
-    "dance night"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-06-maybe-happy-ending",
-   "area": "home",
-   "title": "Maybe Happy Ending",
-   "category": "theater",
-   "start": "2026-11-06T19:30",
-   "venue": "Ohio Theatre",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com",
-   "base": 55,
-   "description": "Touring Broadway musical at the Ohio Theatre.",
-   "tags": [
-    "theater",
-    "musical"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-06-the-menzingers",
-   "area": "home",
-   "title": "The Menzingers",
-   "category": "music",
-   "start": "2026-11-06",
-   "venue": "Newport Music Hall",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.eventworld.com/columbus-oh/concerts/november",
-   "base": 74,
-   "description": "Punk/indie rock band at Newport Music Hall.",
-   "tags": [
-    "indie rock",
-    "live music"
-   ],
-   "source": "EventWorld",
-   "allDay": true,
-   "summary": "Showtime not confirmed; check the venue."
-  },
-  {
-   "id": "2026-11-07-ramonesathon-xiv",
-   "area": "home",
-   "title": "Ramonesathon XIV",
-   "category": "music",
-   "start": "2026-11-07T20:00",
-   "venue": "Ace of Cups",
-   "cost": "$15.52",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 70,
-   "description": "Annual local-band tribute night playing Ramones songs; 18+.",
-   "tags": [
-    "live music",
-    "punk"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-07-donny-benet-otnes",
-   "area": "home",
-   "title": "Donny Benet & OTNES",
-   "category": "music",
-   "start": "2026-11-07T20:00",
-   "venue": "A&R Music Bar",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com",
-   "base": 70,
-   "description": "Synth-pop/lounge-flavored show at A&R Music Bar; doors at 7pm.",
-   "tags": [
-    "indie",
-    "dance night",
-    "live music"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-07-super-pop-party",
-   "area": "home",
-   "title": "Super Pop Party",
-   "category": "nightlife",
-   "start": "2026-11-07T20:00",
-   "venue": "Rambling House",
-   "cost": "$10",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 60,
-   "description": "Pop dance party at Rambling House, 8–11:30pm.",
-   "tags": [
-    "dance night"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-07-universoul-circus",
-   "area": "home",
-   "title": "UniverSoul Circus",
-   "category": "community",
-   "start": "2026-11-07T12:00",
-   "venue": "Historic Crew Stadium",
-   "cost": "$25–62",
-   "free": false,
-   "url": "https://cringe.com",
-   "base": 58,
-   "description": "Touring one-ring circus with shows at noon, 3:30pm and 7:30pm (also Sunday).",
-   "tags": [
-    "family",
-    "circus"
-   ],
-   "source": "Cringe",
-   "summary": "Also Sun 11/8 at 12, 3 and 6:30pm."
-  },
-  {
-   "id": "2026-11-08-colin-macknight-organ",
-   "area": "home",
-   "title": "Colin MacKnight, organ",
-   "category": "music",
-   "start": "2026-11-08T16:00",
-   "venue": "First Congregational Church",
-   "cost": "Free (freewill offering)",
-   "free": true,
-   "url": "https://cringe.com",
-   "base": 48,
-   "description": "Organ recital, 4–5:30pm.",
-   "tags": [
-    "classical",
-    "free"
-   ],
-   "source": "Cringe"
-  },
-  {
-   "id": "2026-11-06-jordan-klepper",
-   "area": "home",
-   "title": "Jordan Klepper",
-   "category": "comedy",
-   "start": "2026-11-06T19:30",
-   "venue": "Mershon Auditorium",
-   "cost": "See site",
-   "free": null,
-   "url": "https://cringe.com",
-   "base": 52,
-   "description": "Stand-up from the Daily Show correspondent.",
-   "tags": [
-    "comedy"
-   ],
-   "source": "Cringe"
   },
   {
    "id": "2026-11-09-columbus-metropolitan-library-story-times",
@@ -1716,29 +1329,6 @@
    "map": false
   },
   {
-   "id": "2026-11-08-ohio-state-women-s-basketball-vs-mercyhurst",
-   "area": "home",
-   "title": "Ohio State women's basketball vs. Mercyhurst",
-   "category": "sports",
-   "start": "2026-11-08",
-   "allDay": true,
-   "venue": "Schottenstein Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
-   "base": 58,
-   "description": "The Buckeyes women's basketball team hosts Mercyhurst at the Schottenstein Center. A good women's sports outing for the kids.",
-   "tags": [
-    "family",
-    "womens-sports",
-    "basketball",
-    "buckeyes"
-   ],
-   "source": "ABC6 / Ohio State Athletics",
-   "summary": "Tip time not announced yet; check the schedule.",
-   "team": "buckeyes"
-  },
-  {
    "id": "2026-11-15-ohio-state-women-s-basketball-vs-fairleigh-dickinson",
    "area": "home",
    "title": "Ohio State women's basketball vs. Fairleigh Dickinson",
@@ -1898,27 +1488,6 @@
    "team": "buckeyes"
   },
   {
-   "id": "2026-11-08-browns-at-saints-cbs",
-   "area": "home",
-   "title": "Browns at Saints (CBS)",
-   "category": "sports",
-   "start": "2026-11-08T13:00",
-   "venue": "On TV",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.clevelandbrowns.com/news/browns-announce-the-2026-schedule",
-   "base": 45,
-   "description": "Cleveland Browns away at the New Orleans Saints. Watch on CBS or at a Browns Backers bar.",
-   "tags": [
-    "browns",
-    "nfl",
-    "watch"
-   ],
-   "source": "Cleveland Browns",
-   "team": "browns",
-   "map": false
-  },
-  {
    "id": "2026-11-15-browns-vs-houston-texans",
    "area": "home",
    "title": "Browns vs. Houston Texans",
@@ -1997,46 +1566,6 @@
    "source": "Cleveland Browns",
    "summary": "In Cleveland, about 2 hrs 15 min drive. On CBS if you stay home. Kickoff can flex.",
    "team": "browns"
-  },
-  {
-   "id": "2026-11-06-cavs-vs-philadelphia-76ers",
-   "area": "home",
-   "title": "Cavs vs. Philadelphia 76ers",
-   "category": "sports",
-   "start": "2026-11-06T19:30",
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
-   "base": 62,
-   "description": "Cleveland Cavaliers host the Philadelphia 76ers. LeBron James returns to Cleveland with Philadelphia.",
-   "tags": [
-    "cavs",
-    "nba"
-   ],
-   "source": "ESPN",
-   "summary": "In Cleveland, about 2 hrs 15 min drive. On Prime Video.",
-   "team": "cavs"
-  },
-  {
-   "id": "2026-11-07-cavs-vs-new-york-knicks",
-   "area": "home",
-   "title": "Cavs vs. New York Knicks",
-   "category": "sports",
-   "start": "2026-11-07T20:00",
-   "venue": "Rocket Arena",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
-   "base": 55,
-   "description": "Cleveland Cavaliers host the New York Knicks.",
-   "tags": [
-    "cavs",
-    "nba"
-   ],
-   "source": "ESPN",
-   "summary": "In Cleveland, about 2 hrs 15 min drive. On NBA TV.",
-   "team": "cavs"
   },
   {
    "id": "2026-11-09-cavs-at-hornets",
@@ -2283,216 +1812,6 @@
    "source": "ESPN",
    "team": "cavs",
    "map": false
-  },
-  {
-   "id": "2026-11-07-crew-at-chicago-fire-decision-day",
-   "area": "home",
-   "title": "Crew at Chicago Fire: Decision Day",
-   "category": "sports",
-   "start": "2026-11-07",
-   "allDay": true,
-   "venue": "On TV",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.columbuscrew.com/news/columbus-crew-announce-2026-major-league-soccer-schedule",
-   "base": 55,
-   "description": "The Crew close the regular season at Chicago on MLS Decision Day, which sets playoff seeding. They've already clinched a playoff spot.",
-   "tags": [
-    "crew",
-    "mls",
-    "soccer",
-    "watch"
-   ],
-   "source": "Columbus Crew",
-   "summary": "Playoffs: Wild Card Nov 18, Round One Nov 20 to Dec 2. Home playoff dates get added once the bracket is set. On Apple TV.",
-   "team": "crew",
-   "map": false
-  },
-  {
-   "id": "2026-11-06-vortex-the-cure-siouxsie-night",
-   "area": "home",
-   "title": "Vortex: The Cure & Siouxsie night",
-   "category": "nightlife",
-   "start": "2026-11-06T21:00",
-   "venue": "Spacebar",
-   "cost": "$5",
-   "free": false,
-   "url": "https://www.facebook.com/events/1488014439812215/",
-   "base": 72,
-   "description": "DJ Dynamo spins a night of The Cure and Siouxsie and the Banshees at Spacebar. 21+.",
-   "tags": [
-    "goth",
-    "darkwave",
-    "dance-party",
-    "dj",
-    "80s"
-   ],
-   "source": "Dead Souls of Columbus"
-  },
-  {
-   "id": "2026-11-07-cool-britannia-battle-for-manchester",
-   "area": "home",
-   "title": "Cool Britannia: Battle for Manchester",
-   "category": "nightlife",
-   "start": "2026-11-07T21:00",
-   "venue": "The Oracle",
-   "cost": "Free",
-   "free": true,
-   "url": "https://www.facebook.com/events/1778782893337724/",
-   "base": 70,
-   "description": "Club night at The Oracle in Olde Towne East: the 6th annual Battle for Manchester pits New Order against The Smiths, all on vinyl, plus Britpop, Mod, Madchester, ska, punk and new wave.",
-   "tags": [
-    "dance-party",
-    "80s",
-    "new-wave",
-    "dj",
-    "vinyl"
-   ],
-   "source": "Dead Souls of Columbus"
-  },
-  {
-   "id": "2026-11-06-great-geekfest-comic-con",
-   "area": "home",
-   "title": "Great GeekFest comic con",
-   "category": "community",
-   "start": "2026-11-06T16:00",
-   "end": "2026-11-06T21:00",
-   "venue": "Delaware County District Library",
-   "cost": "Free",
-   "free": true,
-   "url": "https://www.columbusonthecheap.com/great-geekfest-comic-con-delaware-library/",
-   "base": 62,
-   "description": "Free all-ages comic con at the Delaware library: cosplay, gaming, trivia and fan activities.",
-   "tags": [
-    "family",
-    "comics",
-    "gaming",
-    "free"
-   ],
-   "source": "Columbus on the Cheap"
-  },
-  {
-   "id": "2026-11-06-family-night-at-worthington-community-center",
-   "area": "home",
-   "title": "Family Night at Worthington Community Center",
-   "category": "community",
-   "start": "2026-11-06T18:00",
-   "end": "2026-11-06T20:00",
-   "venue": "Worthington Community Center",
-   "cost": "Free",
-   "free": true,
-   "url": "https://www.columbusonthecheap.com/family-nights-at-worthington-community-center/",
-   "base": 55,
-   "description": "Free family night at the Worthington Community Center with open play and activities for kids.",
-   "tags": [
-    "family",
-    "worthington",
-    "free"
-   ],
-   "source": "Columbus on the Cheap"
-  },
-  {
-   "id": "2026-11-07-home-depot-free-kids-workshop",
-   "area": "home",
-   "title": "Home Depot free kids workshop",
-   "category": "community",
-   "start": "2026-11-07T09:00",
-   "end": "2026-11-07T12:00",
-   "venue": "Home Depot (local stores)",
-   "cost": "Free",
-   "free": true,
-   "url": "https://www.columbusonthecheap.com/home-depot-free-kids-workshop/",
-   "base": 55,
-   "description": "Free monthly build-it workshop: kids assemble a small wooden project. Registration required.",
-   "tags": [
-    "family",
-    "workshop",
-    "free"
-   ],
-   "source": "Columbus on the Cheap",
-   "map": false
-  },
-  {
-   "id": "2026-11-07-rocky-fork-wetland-exploration-hike",
-   "area": "home",
-   "title": "Rocky Fork wetland exploration hike",
-   "category": "community",
-   "start": "2026-11-07T10:00",
-   "end": "2026-11-07T11:30",
-   "venue": "Rocky Fork Metro Park",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.metroparks.net/event/rocky-fork-wetland-exploration/",
-   "base": 60,
-   "description": "Naturalist-led walk through the Rocky Fork wetlands.",
-   "tags": [
-    "family",
-    "hike",
-    "nature",
-    "metro-parks"
-   ],
-   "source": "Metro Parks"
-  },
-  {
-   "id": "2026-11-08-columbus-stem-arts-expo",
-   "area": "home",
-   "title": "Columbus STEM & Arts Expo",
-   "category": "community",
-   "start": "2026-11-08T12:00",
-   "end": "2026-11-08T17:00",
-   "venue": "Polaris Fashion Place",
-   "cost": "Free",
-   "free": true,
-   "url": "https://www.columbusonthecheap.com/kidslinked-coms-columbus-stem-arts-expo/",
-   "base": 62,
-   "description": "KidsLinked's free expo of hands-on STEM and arts activities, classes and camps for kids.",
-   "tags": [
-    "family",
-    "stem",
-    "art",
-    "free"
-   ],
-   "source": "Columbus on the Cheap"
-  },
-  {
-   "id": "2026-11-08-canopy-walk-pumpkin-drop",
-   "area": "home",
-   "title": "Canopy Walk Pumpkin Drop",
-   "category": "community",
-   "start": "2026-11-08T17:00",
-   "end": "2026-11-08T18:00",
-   "venue": "Blacklick Woods Metro Park",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.metroparks.net/event/canopy-walk-pumpkin-drop/",
-   "base": 62,
-   "description": "Pumpkins get dropped from the Blacklick Woods canopy walk.",
-   "tags": [
-    "family",
-    "metro-parks",
-    "nature"
-   ],
-   "source": "Metro Parks"
-  },
-  {
-   "id": "2026-11-08-second-sundays-at-ohio-wildlife-center",
-   "area": "home",
-   "title": "Second Sundays at Ohio Wildlife Center",
-   "category": "community",
-   "start": "2026-11-08T13:00",
-   "end": "2026-11-08T15:00",
-   "venue": "Ohio Wildlife Center",
-   "cost": "See site",
-   "free": null,
-   "url": "https://www.columbusonthecheap.com/2nd-sundays-at-ohio-wildlife-center/",
-   "base": 55,
-   "description": "Monthly open afternoon at the Ohio Wildlife Center to meet animal ambassadors.",
-   "tags": [
-    "family",
-    "animals",
-    "nature"
-   ],
-   "source": "Columbus on the Cheap"
   },
   {
    "id": "2026-11-11-charitable-play-hours-at-recreations-outlet",
@@ -3828,29 +3147,6 @@
    "source": "Beers and Board Games Club of Columbus"
   },
   {
-   "id": "2026-11-07-24-hour-board-game-marathon",
-   "area": "home",
-   "title": "24 Hour Board Game Marathon for Nationwide Children's",
-   "category": "community",
-   "start": "2026-11-07T11:00",
-   "end": "2026-11-08T11:00",
-   "until": "2026-11-08",
-   "venue": "Olentangy River Brewing Company",
-   "cost": "$20 (to Nationwide Children's Hospital)",
-   "free": false,
-   "url": "https://www.columbusonthecheap.com/beers-and-board-games-fundraiser/",
-   "base": 90,
-   "description": "The Beers and Board Games Club's annual charity marathon: 24 hours of hundreds of new and classic games, a silent auction, a meta game and rotating food trucks, with beer and coffee from the brewery. Drop in for a few hours or stay all night (nap area: bring a pillow).",
-   "summary": "Sat 11 am to Sun 11 am. Cash or Venmo preferred.",
-   "tags": [
-    "board-games",
-    "brewery",
-    "charity",
-    "game-night"
-   ],
-   "source": "Beers and Board Games Club"
-  },
-  {
    "id": "2026-12-13-beers-and-board-games-white-elephant",
    "area": "home",
    "title": "Beers and Board Games: White Elephant gift exchange",
@@ -3870,26 +3166,6 @@
     "game-night"
    ],
    "source": "Beers and Board Games Club of Columbus"
-  },
-  {
-   "id": "2026-11-06-soundclash-ent-international-night",
-   "area": "home",
-   "title": "Soundclash Ent.: International Night",
-   "category": "nightlife",
-   "start": "2026-11-06T21:00",
-   "venue": "The Oracle",
-   "cost": "See site",
-   "free": null,
-   "url": "http://theoraclebar.com/",
-   "base": 62,
-   "description": "Soundclash Ent.: International Night at The Oracle, the small vinyl and DJ cocktail bar in Olde Towne East. Listed on the bar's own calendar.",
-   "summary": "Starts 9 pm and runs past midnight.",
-   "tags": [
-    "dj",
-    "dance-party",
-    "international"
-   ],
-   "source": "The Oracle calendar"
   },
   {
    "id": "2026-11-13-buck-lands",
@@ -15828,22 +15104,23 @@
   {
    "id": "2027-01-14-sonnets-and-cinema",
    "area": "home",
-   "title": "Sonnets and Cinema",
+   "title": "Sonnets and Cinema: Is God Is (2026)",
    "category": "film",
-   "start": "2027-01-14",
+   "start": "2027-01-14T19:00",
    "allDay": true,
    "venue": "Wexner Center for the Arts",
-   "cost": "See site",
-   "free": null,
-   "url": "https://wexarts.org/film-video",
-   "base": 55,
-   "description": "Wexner Center film series, Jan 14-28; dates and times on the site.",
+   "cost": "$12 general, $8 members, free for students",
+   "free": false,
+   "url": "https://wexarts.org/explore/sonnets-and-cinema-2",
+   "base": 58,
+   "description": "Opening night of Scott Woods' Sonnets and Cinema series: Aleshea Harris's Is God Is (2026), introduced with readings by Scott Woods and Barbara Fant.",
    "tags": [
     "film",
+    "poetry",
     "series"
    ],
    "source": "Wexner Center for the Arts",
-   "summary": "Start time not listed; check the venue."
+   "summary": "Series continues Jan 21 (To Sleep with Anger) and Jan 28 (Eve's Bayou)."
   },
   {
    "id": "2027-01-22-double-feature-parasite-and-sorry-to-bother-you",
@@ -15931,15 +15208,15 @@
    "area": "home",
    "title": "Opera Columbus All-Star Masterclass Concert",
    "category": "music",
-   "start": "2027-01-16",
+   "start": "2027-01-16T18:00",
    "allDay": true,
-   "venue": "CAPA venue (see site)",
+   "venue": "Ohio Theatre",
    "map": false,
    "cost": "See site",
    "free": null,
-   "url": "https://www.capa.com/events",
+   "url": "https://www.capa.com/productions/oc-master-class/",
    "base": 45,
-   "description": "Opera Columbus masterclass concert; details on capa.com.",
+   "description": "Opera Columbus masterclass concert with Dr. Everett McCorvey, the company's Principal Guest Conductor: behind-the-scenes vocal technique plus performances. In Room 1 of the Ohio Theatre.",
    "tags": [
     "opera",
     "classical"
@@ -27029,14 +26306,15 @@
     "volleyball"
    ],
    "source": "Nationwide Arena events",
-   "summary": "Tickets via Ticketmaster through Nationwide Arena."
+   "summary": "Match time per the Columbus Fury 2027 home schedule (mlvb.com): 19:00 ET. Every Fury match streams regionally on the 10TV+ app.",
+   "team": "fury"
   },
   {
    "id": "2027-01-09-columbus-fury-vs-dc-flight",
    "area": "home",
    "title": "Columbus Fury vs. DC Flight",
    "category": "sports",
-   "start": "2027-01-09T19:00",
+   "start": "2027-01-09T18:00",
    "venue": "Nationwide Arena",
    "cost": "See site",
    "free": null,
@@ -27049,14 +26327,15 @@
     "volleyball"
    ],
    "source": "Nationwide Arena events",
-   "summary": "Tickets via Ticketmaster through Nationwide Arena."
+   "summary": "Match time per the Columbus Fury 2027 home schedule (mlvb.com): 18:00 ET. Every Fury match streams regionally on the 10TV+ app.",
+   "team": "fury"
   },
   {
    "id": "2027-01-23-columbus-fury-vs-indy-ignite",
    "area": "home",
    "title": "Columbus Fury vs. Indy Ignite",
    "category": "sports",
-   "start": "2027-01-23T19:00",
+   "start": "2027-01-23T18:00",
    "venue": "Nationwide Arena",
    "cost": "See site",
    "free": null,
@@ -27069,14 +26348,15 @@
     "volleyball"
    ],
    "source": "Nationwide Arena events",
-   "summary": "Tickets via Ticketmaster through Nationwide Arena."
+   "summary": "Match time per the Columbus Fury 2027 home schedule (mlvb.com): 18:00 ET. Every Fury match streams regionally on the 10TV+ app.",
+   "team": "fury"
   },
   {
    "id": "2027-01-31-columbus-fury-vs-omaha-supernovas",
    "area": "home",
    "title": "Columbus Fury vs. Omaha Supernovas",
    "category": "sports",
-   "start": "2027-01-31T18:00",
+   "start": "2027-01-31T16:00",
    "venue": "Nationwide Arena",
    "cost": "See site",
    "free": null,
@@ -27089,7 +26369,8 @@
     "volleyball"
    ],
    "source": "Nationwide Arena events",
-   "summary": "Tickets via Ticketmaster through Nationwide Arena."
+   "summary": "Match time per the Columbus Fury 2027 home schedule (mlvb.com): 16:00 ET. Every Fury match streams regionally on the 10TV+ app.",
+   "team": "fury"
   },
   {
    "id": "2027-01-16-world-s-toughest-rodeo",
@@ -27777,6 +27058,2605 @@
    ],
    "source": "ESPN schedule",
    "team": "bluejackets"
+  },
+  {
+   "id": "2027-01-15-look-back-2027",
+   "title": "Look Back (2026)",
+   "category": "film",
+   "start": "2027-01-15",
+   "allDay": true,
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/movies/look-back-2027/",
+   "base": 70,
+   "description": "Hirokazu Kore-eda's live-action Look Back (Venice 2026, Japanese, PG-13, 100 min): a popular schoolgirl cartoonist's rivalry with a reclusive classmate whose artwork sparks her competitive fervor. World Spotlight series.",
+   "summary": "Opens Jan 15; showtimes on the Gateway site.",
+   "tags": [
+    "film",
+    "indie",
+    "international"
+   ],
+   "source": "Gateway Film Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-15-all-of-a-sudden-2026",
+   "title": "All of a Sudden (2026)",
+   "category": "film",
+   "start": "2027-01-15",
+   "allDay": true,
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/movies/all-of-a-sudden-2026/",
+   "base": 68,
+   "description": "Ryusuke Hamaguchi (Drive My Car) follows a French nursing-home director and a terminally ill Japanese theater director who form an unexpected friendship; its leads shared Best Actress at Cannes 2026 (French/Japanese, 197 min).",
+   "summary": "Opens Jan 15; showtimes on the Gateway site.",
+   "tags": [
+    "film",
+    "indie",
+    "international"
+   ],
+   "source": "Gateway Film Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-22-tangles-2027",
+   "title": "Tangles (2026)",
+   "category": "film",
+   "start": "2027-01-22",
+   "allDay": true,
+   "venue": "Gateway Film Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://gatewayfilmcenter.org/movies/tangles-2027/",
+   "base": 64,
+   "description": "Leah Nelson's hand-drawn animated film about Alzheimer's and family, voiced by Julia Louis-Dreyfus, Bryan Cranston, Abbi Jacobson, Beanie Feldstein and Samira Wiley; Caméra d'Or and Queer Palm nominee at Cannes 2026. Rated R.",
+   "summary": "Opens Jan 22; showtimes on the Gateway site.",
+   "tags": [
+    "film",
+    "indie",
+    "animation"
+   ],
+   "source": "Gateway Film Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-02-sammy-baloji-when-extraction-becomes-form-it-speaks-in-borrowed-tongues",
+   "title": "Sammy Baloji: When Extraction Becomes Form It Speaks in Borrowed Tongues",
+   "category": "museum",
+   "start": "2027-01-02",
+   "allDay": true,
+   "until": "2027-02-14",
+   "venue": "Wexner Center for the Arts",
+   "cost": "Free",
+   "free": true,
+   "url": "https://wexarts.org/exhibitions/sammy-baloji-when-extraction-becomes-form-it-speaks-borrowed-tongues",
+   "base": 55,
+   "description": "Congolese artist Sammy Baloji's first US solo exhibition: photographs, films and sculpture tracing the legacies of colonial extraction in architecture and decorative arts, plus two new collaborative commissions including a suspended structure made from construction and mining waste.",
+   "summary": "Galleries reopen after the Dec 21-Jan 1 holiday closure; on view through Feb 14.",
+   "tags": [
+    "museum",
+    "art",
+    "exhibition",
+    "free"
+   ],
+   "source": "Wexner Center for the Arts",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-02-temitayo-ogunbiyi-you-will-have-revelations-along-felled-branches",
+   "title": "Temitayo Ogunbiyi: You will have revelations along felled branches and longer roots/routes",
+   "category": "museum",
+   "start": "2027-01-02",
+   "allDay": true,
+   "until": "2027-02-14",
+   "venue": "Wexner Center for the Arts",
+   "cost": "Free",
+   "free": true,
+   "url": "https://wexarts.org/exhibitions/temitayo-ogunbiyi-you-will-have-revelations-along-felled-branches-and-longer-roots",
+   "base": 55,
+   "description": "Lagos-based artist Temitayo Ogunbiyi's drawings, paintings, sculptures and installations on the histories and uses of plants from Nigeria to the Midwest, including interactive antique desks that reveal and conceal botanical drawings.",
+   "summary": "Galleries reopen after the holiday closure; on view through Feb 14.",
+   "tags": [
+    "museum",
+    "art",
+    "exhibition",
+    "free"
+   ],
+   "source": "Wexner Center for the Arts",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-02-sanaz-sohrabi-scenes-of-extraction-2023-the-box",
+   "title": "Sanaz Sohrabi: Scenes of Extraction (2023) in The Box",
+   "category": "film",
+   "start": "2027-01-02",
+   "allDay": true,
+   "until": "2027-02-28",
+   "venue": "Wexner Center for the Arts",
+   "cost": "Free",
+   "free": true,
+   "url": "https://wexarts.org/film-video/sanaz-sohrabi",
+   "base": 45,
+   "description": "43-minute video installation blending archival footage, CGI mapping and voiceover to examine how British oil companies used reflection seismography and the camera in Iran; second film in Sohrabi's trilogy.",
+   "tags": [
+    "film",
+    "art",
+    "free"
+   ],
+   "source": "Wexner Center for the Arts",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-03-the-shapeshifting-films-of-peggy-ahwesh",
+   "title": "The Shapeshifting Films of Peggy Ahwesh",
+   "category": "film",
+   "start": "2027-02-03T19:00",
+   "venue": "Wexner Center for the Arts",
+   "cost": "$12 general, $8 members, $6 students",
+   "free": false,
+   "url": "https://wexarts.org/film-video/shapeshifting-films-peggy-ahwesh",
+   "base": 60,
+   "description": "A program (approx. 90 min) of films by pioneering media artist Peggy Ahwesh, from punk-feminist early works to The Wayfinders, which explores Lebanon, Syria and Palestine via a 2004 flight-simulator video game.",
+   "summary": "Ahwesh gives a free artist talk at the Wex on Feb 4 at 4 pm.",
+   "tags": [
+    "film",
+    "experimental",
+    "repertory"
+   ],
+   "source": "Wexner Center for the Arts",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-04-artist-talk-peggy-ahwesh",
+   "title": "Artist talk: Peggy Ahwesh",
+   "category": "talk",
+   "start": "2027-02-04T16:00",
+   "end": "2027-02-04T17:00",
+   "venue": "Wexner Center for the Arts",
+   "cost": "Free (tickets required)",
+   "free": true,
+   "url": "https://wexarts.org/talks-more/peggy-ahwesh",
+   "base": 55,
+   "description": "Brooklyn media artist Peggy Ahwesh, who began as a Super 8 filmmaker in Pittsburgh's punk underground, talks about her films, videos and gallery installations, followed by a Q&A. Part of the Wex's First Thursdays (free community studio 5-7 pm).",
+   "tags": [
+    "talk",
+    "art",
+    "film",
+    "free"
+   ],
+   "source": "Wexner Center for the Arts",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-04-jeffrey-zeigler-and-regg-roc-gray-we-were-fridays",
+   "title": "Jeffrey Zeigler and Reggie “Regg Roc” Gray: We Were Fridays",
+   "category": "music",
+   "start": "2027-02-04T19:00",
+   "venue": "Wexner Center for the Arts",
+   "cost": "$45 general, $35 members, $15 students",
+   "free": false,
+   "url": "https://wexarts.org/performing-arts/jeffrey-zeigler-and-reggie-regg-roc-gray",
+   "base": 58,
+   "description": "Wex-commissioned work blending cello, dance and electronics to explore personal and family histories in the Gullah community of the South Carolina Lowcountry, from West African griot tradition through the Great Migration.",
+   "summary": "Also Fri Feb 5 at 7 pm.",
+   "tags": [
+    "music",
+    "dance",
+    "performance"
+   ],
+   "source": "Wexner Center for the Arts",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-30-disney-s-beauty-and-the-beast-broadway-in-columbus",
+   "title": "Disney's Beauty and the Beast (Broadway in Columbus)",
+   "category": "theater",
+   "start": "2027-01-30T14:00",
+   "until": "2027-02-07",
+   "venue": "Ohio Theatre",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/productions/disneys-beauty-and-the-beast/",
+   "base": 72,
+   "description": "Disney's first North American touring production of the musical in over 25 years, with new sets and costumes, the Oscar-winning score ('Be Our Guest', 'Beauty and the Beast') and members of the original Tony-winning creative team.",
+   "summary": "Sat Jan 30 2 & 7:30 pm; Sun Jan 31 1 & 6:30 pm; Tue Feb 2-Fri Feb 5 7:30 pm; runs through Feb 7.",
+   "tags": [
+    "theater",
+    "musical",
+    "broadway",
+    "family"
+   ],
+   "source": "CAPA",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-04-winterlong",
+   "title": "Winterlong",
+   "category": "theater",
+   "start": "2027-02-04T20:00",
+   "until": "2027-02-20",
+   "venue": "Studio Two Theatre, Riffe Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.capa.com/productions/winterlong/",
+   "base": 60,
+   "description": "Chamber folk song cycle from Available Light Theatre artists (born of AVLT's Ghost Quartet ensemble), built around songwriter Drew Eberly: lush harmonies, a three-piece band, poetry and movement about the long nights of winter, stuckness and heartbreak.",
+   "summary": "Thu-Sat 8 pm (Feb 4-6, 12-13, 18-20) and Sun Feb 14 2 pm.",
+   "tags": [
+    "theater",
+    "music",
+    "folk"
+   ],
+   "source": "CAPA",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-04-dear-evan-hansen-short-north-stage",
+   "title": "Dear Evan Hansen (Short North Stage)",
+   "category": "theater",
+   "start": "2027-02-04T19:00",
+   "venue": "Garden Theater",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.shortnorthstage.org/evanhansen",
+   "base": 55,
+   "description": "Short North Stage's production of the Tony-winning musical about a lonely 17-year-old who gets caught in a well-intentioned lie after a tragedy. Rated PG-13.",
+   "summary": "Also Feb 5 7 pm, Feb 6 2 & 7 pm, Feb 7 2 pm; runs through Feb 14.",
+   "tags": [
+    "theater",
+    "musical"
+   ],
+   "source": "Short North Stage",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-04-speak-of-the-devil",
+   "title": "Speak of the Devil",
+   "category": "theater",
+   "start": "2027-02-04T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "See site",
+   "free": null,
+   "url": "https://shadowboxlive.org/event/speak-of-the-devil-2/",
+   "base": 55,
+   "description": "Shadowbox Live's immersive 'metamedia' show built on the music of Ozzy Osbourne and Black Sabbath, with live band, choreography and striking visuals.",
+   "summary": "Thursdays 7 pm and Sundays 2 pm through mid-March.",
+   "tags": [
+    "theater",
+    "live-music",
+    "tribute"
+   ],
+   "source": "Shadowbox Live",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-23-an-evening-of-music-and-dance-dhvani",
+   "title": "An Evening of Music and Dance (Dhvani)",
+   "category": "music",
+   "start": "2027-01-23T17:00",
+   "end": "2027-01-23T21:00",
+   "venue": "McConnell Arts Center",
+   "cost": "$35 ($25 MAC members)",
+   "free": false,
+   "url": "https://mcconnellarts.org/calendar/an-evening-of-music-and-dance-dhvani",
+   "base": 45,
+   "description": "Indian classical evening: young Carnatic musicians (vocals, violin, mridangam) at 5 pm, a tea reception, Bharatanatyam by Taniya and Puneet Panda, and Rasika Kumar's Bharatanatyam piece Unbound at 7:50 pm.",
+   "tags": [
+    "music",
+    "dance",
+    "worthington"
+   ],
+   "source": "McConnell Arts Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-28-mac-winter-exhibitions-opening-reception-fatima-taylor-emily-strange",
+   "title": "Opening reception: Fatima Taylor and Emily Strange exhibitions",
+   "category": "museum",
+   "start": "2027-01-28T18:00",
+   "end": "2027-01-28T20:00",
+   "venue": "McConnell Arts Center",
+   "cost": "See site",
+   "free": null,
+   "url": "https://mcconnellarts.org/calendar/fatima-taylor-resilience-unbound-navigating-the-dynamics-of-power",
+   "base": 50,
+   "description": "Opening reception for Fatima Taylor's Resilience Unbound (large paintings and ink drawings on power, surveillance and resistance) and Emily Strange's Flowers of Destruction (paintings and installation on the opioid epidemic and recovery).",
+   "summary": "Both shows run through Mar 24; gallery open Tue-Sat 10-5.",
+   "tags": [
+    "art",
+    "gallery",
+    "opening",
+    "worthington"
+   ],
+   "source": "McConnell Arts Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-01-thomas-worthington-high-school-jazz-bands",
+   "title": "Thomas Worthington High School Jazz Bands",
+   "category": "music",
+   "start": "2027-02-01T19:00",
+   "venue": "McConnell Arts Center",
+   "cost": "$5",
+   "free": false,
+   "url": "https://mcconnellarts.org/calendar/thomas-worthington-high-school-jazz-bands",
+   "base": 40,
+   "description": "The school's two jazz ensembles, Cardinal Swing and Cardinal Jazz, play swing, bebop, funk and more.",
+   "tags": [
+    "jazz",
+    "family",
+    "worthington"
+   ],
+   "source": "McConnell Arts Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-02-04-artist-guided-gallery-tour-with-fatima-taylor",
+   "title": "Artist-guided gallery tour with Fatima Taylor",
+   "category": "museum",
+   "start": "2027-02-04T19:00",
+   "venue": "McConnell Arts Center",
+   "cost": "Pay what you can ($10 suggested)",
+   "free": false,
+   "url": "https://mcconnellarts.org/calendar/artist-guided-gallery-tour-with-fatima-taylor",
+   "base": 45,
+   "description": "Tashkent-born painter Fatima Taylor leads a tour of her exhibition Resilience Unbound: Navigating the Dynamics of Power and talks with visitors about the work.",
+   "tags": [
+    "art",
+    "talk",
+    "worthington"
+   ],
+   "source": "McConnell Arts Center",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-03-lit-fic-book-club-the-correspondent",
+   "title": "Lit Fic Book Club: The Correspondent",
+   "category": "talk",
+   "start": "2027-01-03T10:00",
+   "end": "2027-01-03T11:00",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/lit-fic-book-club-january-2027",
+   "base": 35,
+   "description": "Discussion of Virginia Evans's bestselling epistolary novel The Correspondent, about a retired lawyer who makes sense of her life through letters.",
+   "tags": [
+    "books",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-06-mahjong-101",
+   "title": "Mahjong 101 with Cap City Mahj",
+   "category": "community",
+   "start": "2027-01-06T18:00",
+   "end": "2027-01-06T20:00",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/storyline-presents-mahjong-101-january-2027",
+   "base": 55,
+   "description": "Beginner mahjong workshop led by Cap City Mahj; ticket includes admission and supplies.",
+   "tags": [
+    "board-games",
+    "class",
+    "books",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-07-reese-s-book-club-irl-in-every-future-it-s-us",
+   "title": "Reese's Book Club IRL: In Every Future, It's Us",
+   "category": "talk",
+   "start": "2027-01-07T18:00",
+   "end": "2027-01-07T19:00",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/reeses-book-club-irl-january-2027",
+   "base": 35,
+   "description": "Discussion of Katie Naymon's romance In Every Future, It's Us, about two best friends and a yearly New Year's Eve prediction game.",
+   "tags": [
+    "books",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-12-a-court-of-forgotten-melody-morning-release-party",
+   "title": "A Court of Forgotten Melody morning release party",
+   "category": "community",
+   "start": "2027-01-12T07:00",
+   "end": "2027-01-12T08:00",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/storyline-event-a-court-of-forgotten-melody-morning-release-party",
+   "base": 30,
+   "description": "Morning release party with coffee, donuts and photo ops for the newest book in the ACOTAR series.",
+   "tags": [
+    "books",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-19-barre-in-the-bookshop",
+   "title": "Barre in the Bookshop",
+   "category": "community",
+   "start": "2027-01-19T18:00",
+   "end": "2027-01-19T18:45",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/storyline-presents-barre-in-the-bookshop",
+   "base": 45,
+   "description": "A 45-minute barre class led by a Barre3 instructor in the bookshop; bring a mat and water, register on the Barre3 app.",
+   "tags": [
+    "fitness",
+    "class",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-20-book-journaling-workshop",
+   "title": "Book Journaling workshop",
+   "category": "community",
+   "start": "2027-01-20T18:00",
+   "end": "2027-01-20T20:00",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/storyline-presents-book-journaling",
+   "base": 45,
+   "description": "Journaling workshop led by Columbus journal club Good on Paper; ticket includes admission and supplies (bring a journal or buy one there).",
+   "tags": [
+    "class",
+    "crafts",
+    "books",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-21-horror-book-club-she-s-a-doll",
+   "title": "Horror Book Club: She's a Doll",
+   "category": "talk",
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T19:00",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/horror-book-club-january-2027",
+   "base": 35,
+   "description": "Discussion of Barbara Truelove's darkly funny horror novel She's a Doll, about a murdered girl who possesses an antique doll to get revenge.",
+   "tags": [
+    "books",
+    "horror",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-27-book-bedazzling",
+   "title": "Book Bedazzling craft night",
+   "category": "community",
+   "start": "2027-01-27T17:30",
+   "end": "2027-01-27T19:30",
+   "venue": "Storyline Bookshop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.storylinebookshop.com/events/storyline-event-book-bedazzling",
+   "base": 40,
+   "description": "Craft night: bring a book and decorate it with the shop's bedazzling supplies.",
+   "tags": [
+    "crafts",
+    "books",
+    "upper-arlington"
+   ],
+   "source": "Storyline Bookshop",
+   "area": "home"
+  },
+  {
+   "id": "2026-12-24-wanderlights",
+   "title": "Wanderlights",
+   "category": "community",
+   "start": "2026-12-24T17:00",
+   "end": "2026-12-24T22:00",
+   "until": "2027-02-14",
+   "venue": "Columbus Commons",
+   "map": false,
+   "cost": "Free",
+   "free": true,
+   "url": "https://downtowncolumbus.com/wanderlights/",
+   "base": 60,
+   "description": "Free downtown light walk with more than half a million lights at Columbus Commons, West Town Street and the Scioto Mile Fountain: a 40-foot tree, 150+ lit trees and a tunnel of glowing archways with a snow-globe photo op.",
+   "summary": "5-10 pm daily through Feb 14.",
+   "tags": [
+    "holiday",
+    "lights",
+    "family",
+    "free"
+   ],
+   "source": "Columbus Commons",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-18-mlk-day-open-house-king-arts-complex",
+   "title": "MLK Day Open House",
+   "category": "community",
+   "start": "2027-01-18T12:00",
+   "end": "2027-01-18T16:00",
+   "venue": "King Arts Complex",
+   "cost": "See site",
+   "free": null,
+   "url": "https://kingartscomplex.com/event/mlk-day-open-house-3/",
+   "base": 60,
+   "description": "The King Arts Complex's annual celebration of Dr. Martin Luther King Jr.'s life and legacy through arts, education, reflection and fellowship, for children, families, educators and artists.",
+   "tags": [
+    "mlk",
+    "community",
+    "family",
+    "history"
+   ],
+   "source": "King Arts Complex",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-04-a-village-folk-artist-exhibition-shelbi-shel10-toone",
+   "title": "A Village Folk Artist: Shelbi “SheL10” Toone exhibition",
+   "category": "museum",
+   "start": "2027-01-04T10:00",
+   "end": "2027-01-04T17:00",
+   "until": "2027-01-18",
+   "venue": "King Arts Complex",
+   "cost": "See site",
+   "free": null,
+   "url": "https://kingartscomplex.com/event/a-village-folk-artist/2027-01-04/",
+   "base": 40,
+   "description": "Retrospective of 40 years of work by artist and cultural historian Shelbi 'SheL10' Toone, rooted in ancestry, resilience and Central Ohio's Black cultural legacy.",
+   "summary": "Weekdays 10 am-5 pm; listed through Jan 18.",
+   "tags": [
+    "art",
+    "exhibition",
+    "history"
+   ],
+   "source": "King Arts Complex",
+   "area": "home"
+  },
+  {
+   "id": "2027-01-10-science-sundays-ocean-viruses-matthew-sullivan",
+   "area": "home",
+   "title": "Science Sundays: How studying ocean viruses may help save the Earth and cure disease",
+   "category": "talk",
+   "start": "2027-01-10T15:00",
+   "end": "2027-01-10T17:00",
+   "venue": "Fawcett Event Center",
+   "cost": "Free",
+   "free": true,
+   "url": "https://artsandsciences.osu.edu/arts-and-research/research-and-creative-inquiry/science-sundays",
+   "base": 50,
+   "description": "Ohio State's free public science lecture series: microbiologist Matthew B. Sullivan on what ocean viruses reveal about the planet and disease. Lecture 3-4 pm, followed by a free informal reception.",
+   "tags": [
+    "talk",
+    "science",
+    "free"
+   ],
+   "source": "Ohio State College of Arts and Sciences"
+  },
+  {
+   "id": "2026-12-26-holiday-hoopla-2026",
+   "area": "home",
+   "title": "Holiday Hoopla 2026",
+   "category": "comedy",
+   "start": "2026-12-26T19:00",
+   "venue": "Shadowbox Live",
+   "cost": "$77.25",
+   "free": false,
+   "url": "https://www.shadowboxlive.org/",
+   "base": 60,
+   "description": "Shadowbox Live's annual holiday show of sketch comedy and live rock music, back for 2026.",
+   "tags": [
+    "comedy",
+    "sketch",
+    "holiday",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-26-swingin-n-shakin-with-whirlybirds",
+   "area": "home",
+   "title": "Swingin' N Shakin' with Whirlybirds",
+   "category": "music",
+   "start": "2026-12-26T17:00",
+   "venue": "Natalie's Grandview",
+   "cost": "Free",
+   "free": true,
+   "url": "https://nataliesgrandview.com",
+   "base": 55,
+   "description": "Free early-evening Saturday swing set by the Whirlybirds in Charlie's, the bar room at Natalie's Grandview.",
+   "tags": [
+    "swing",
+    "jazz",
+    "live-music",
+    "grandview"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-02-swingin-n-shakin-with-whirlybirds",
+   "area": "home",
+   "title": "Swingin' N Shakin' with Whirlybirds",
+   "category": "music",
+   "start": "2027-01-02T17:00",
+   "venue": "Natalie's Grandview",
+   "cost": "Free",
+   "free": true,
+   "url": "https://nataliesgrandview.com",
+   "base": 55,
+   "description": "Free early-evening Saturday swing set by the Whirlybirds in Charlie's, the bar room at Natalie's Grandview.",
+   "tags": [
+    "swing",
+    "jazz",
+    "live-music",
+    "grandview"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-09-swingin-n-shakin-with-whirlybirds",
+   "area": "home",
+   "title": "Swingin' N Shakin' with Whirlybirds",
+   "category": "music",
+   "start": "2027-01-09T17:00",
+   "venue": "Natalie's Grandview",
+   "cost": "Free",
+   "free": true,
+   "url": "https://nataliesgrandview.com",
+   "base": 55,
+   "description": "Free early-evening Saturday swing set by the Whirlybirds in Charlie's, the bar room at Natalie's Grandview.",
+   "tags": [
+    "swing",
+    "jazz",
+    "live-music",
+    "grandview"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-27-hoodoo-soul-band",
+   "area": "home",
+   "title": "Hoodoo Soul Band",
+   "category": "music",
+   "start": "2026-12-27T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "$12",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Hoodoo Soul Band's weekly Sunday-night show at Rumba Cafe (ages 21+).",
+   "tags": [
+    "soul",
+    "live-music",
+    "21plus"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-27-soundclash-is-that-jazz",
+   "area": "home",
+   "title": "Soundclash: Is that Jazz?",
+   "category": "music",
+   "start": "2026-12-27T18:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://theoraclebar.com",
+   "base": 50,
+   "description": "Sunday-evening 'Is that Jazz?' session from Soundclash at The Oracle, 6-9pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-03-hoodoo-soul-band",
+   "area": "home",
+   "title": "Hoodoo Soul Band",
+   "category": "music",
+   "start": "2027-01-03T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "$12",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Hoodoo Soul Band's weekly Sunday-night show at Rumba Cafe (ages 21+).",
+   "tags": [
+    "soul",
+    "live-music",
+    "21plus"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-03-soundclash-is-that-jazz",
+   "area": "home",
+   "title": "Soundclash: Is that Jazz?",
+   "category": "music",
+   "start": "2027-01-03T18:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://theoraclebar.com",
+   "base": 50,
+   "description": "Sunday-evening 'Is that Jazz?' session from Soundclash at The Oracle, 6-9pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-10-hoodoo-soul-band",
+   "area": "home",
+   "title": "Hoodoo Soul Band",
+   "category": "music",
+   "start": "2027-01-10T21:00",
+   "venue": "Rumba Cafe",
+   "cost": "$12",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 50,
+   "description": "Hoodoo Soul Band's weekly Sunday-night show at Rumba Cafe (ages 21+).",
+   "tags": [
+    "soul",
+    "live-music",
+    "21plus"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-10-soundclash-is-that-jazz",
+   "area": "home",
+   "title": "Soundclash: Is that Jazz?",
+   "category": "music",
+   "start": "2027-01-10T18:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://theoraclebar.com",
+   "base": 50,
+   "description": "Sunday-evening 'Is that Jazz?' session from Soundclash at The Oracle, 6-9pm.",
+   "tags": [
+    "jazz"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-28-derek-dicenzo-at-dick-s-den",
+   "area": "home",
+   "title": "Derek DiCenzo at Dick's Den",
+   "category": "music",
+   "start": "2026-12-28T22:00",
+   "venue": "Dick's Den",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 48,
+   "description": "Free late-night Monday set by Derek DiCenzo, part of his weekly residency at Dick's Den (10pm-2am).",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-28-live-irish-music-with-columbus-comhaltas",
+   "area": "home",
+   "title": "Live Irish Music with Columbus Comhaltas",
+   "category": "music",
+   "start": "2026-12-28T19:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://indiaoakbar.com",
+   "base": 42,
+   "description": "Monday-night live traditional Irish music session with Columbus Comhaltas, the local branch of the Irish traditional music society Comhaltas Ceoltóirí Éireann.",
+   "tags": [
+    "irish",
+    "folk",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-28-ric-boals-blues-jam",
+   "area": "home",
+   "title": "Ric Boals Blues Jam",
+   "category": "music",
+   "start": "2026-12-28T19:00",
+   "venue": "Dolphin Lounge",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 36,
+   "description": "The Ric Boals Blues Jam hosted by Brandon Crawford, a Monday-night blues jam at the Dolphin Lounge.",
+   "tags": [
+    "blues",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-04-live-irish-music-with-columbus-comhaltas",
+   "area": "home",
+   "title": "Live Irish Music with Columbus Comhaltas",
+   "category": "music",
+   "start": "2027-01-04T19:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://indiaoakbar.com",
+   "base": 42,
+   "description": "Monday-night live traditional Irish music session with Columbus Comhaltas, the local branch of the Irish traditional music society Comhaltas Ceoltóirí Éireann.",
+   "tags": [
+    "irish",
+    "folk",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-04-ric-boals-blues-jam",
+   "area": "home",
+   "title": "Ric Boals Blues Jam",
+   "category": "music",
+   "start": "2027-01-04T19:00",
+   "venue": "Dolphin Lounge",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 36,
+   "description": "The Ric Boals Blues Jam hosted by Brandon Crawford, a Monday-night blues jam at the Dolphin Lounge.",
+   "tags": [
+    "blues",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-11-live-irish-music-with-columbus-comhaltas",
+   "area": "home",
+   "title": "Live Irish Music with Columbus Comhaltas",
+   "category": "music",
+   "start": "2027-01-11T19:00",
+   "venue": "India Oak Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://indiaoakbar.com",
+   "base": 42,
+   "description": "Monday-night live traditional Irish music session with Columbus Comhaltas, the local branch of the Irish traditional music society Comhaltas Ceoltóirí Éireann.",
+   "tags": [
+    "irish",
+    "folk",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-11-ric-boals-blues-jam",
+   "area": "home",
+   "title": "Ric Boals Blues Jam",
+   "category": "music",
+   "start": "2027-01-11T19:00",
+   "venue": "Dolphin Lounge",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 36,
+   "description": "The Ric Boals Blues Jam hosted by Brandon Crawford, a Monday-night blues jam at the Dolphin Lounge.",
+   "tags": [
+    "blues",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-29-beers-and-board-games-at-little-grand-market",
+   "area": "home",
+   "title": "Beers and Board Games at Little Grand Market",
+   "category": "community",
+   "start": "2026-12-29T17:30",
+   "end": "2026-12-29T21:00",
+   "venue": "Little Grand Market",
+   "cost": "See site",
+   "free": null,
+   "url": "https://beersandboardgames.com/meetups",
+   "base": 70,
+   "description": "Weekly Tuesday Beers and Board Games meetup at Little Grand Market: bring a game or join a table, 5:30-9pm.",
+   "tags": [
+    "board-games"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-05-beers-and-board-games-at-little-grand-market",
+   "area": "home",
+   "title": "Beers and Board Games at Little Grand Market",
+   "category": "community",
+   "start": "2027-01-05T17:30",
+   "end": "2027-01-05T21:00",
+   "venue": "Little Grand Market",
+   "cost": "See site",
+   "free": null,
+   "url": "https://beersandboardgames.com/meetups",
+   "base": 70,
+   "description": "Weekly Tuesday Beers and Board Games meetup at Little Grand Market: bring a game or join a table, 5:30-9pm.",
+   "tags": [
+    "board-games"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-12-beers-and-board-games-at-little-grand-market",
+   "area": "home",
+   "title": "Beers and Board Games at Little Grand Market",
+   "category": "community",
+   "start": "2027-01-12T17:30",
+   "end": "2027-01-12T21:00",
+   "venue": "Little Grand Market",
+   "cost": "See site",
+   "free": null,
+   "url": "https://beersandboardgames.com/meetups",
+   "base": 70,
+   "description": "Weekly Tuesday Beers and Board Games meetup at Little Grand Market: bring a game or join a table, 5:30-9pm.",
+   "tags": [
+    "board-games"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-29-jazz-jam-session-at-park-street-tavern",
+   "area": "home",
+   "title": "Jazz Jam Session at Park Street Tavern",
+   "category": "music",
+   "start": "2026-12-29T20:00",
+   "end": "2026-12-29T23:00",
+   "venue": "Park Street Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "http://www.parkstreettavern.com",
+   "base": 45,
+   "description": "Tuesday-night jazz jam session at Park Street Tavern, 8-11pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-05-jazz-jam-session-at-park-street-tavern",
+   "area": "home",
+   "title": "Jazz Jam Session at Park Street Tavern",
+   "category": "music",
+   "start": "2027-01-05T20:00",
+   "end": "2027-01-05T23:00",
+   "venue": "Park Street Tavern",
+   "cost": "See site",
+   "free": null,
+   "url": "http://www.parkstreettavern.com",
+   "base": 45,
+   "description": "Tuesday-night jazz jam session at Park Street Tavern, 8-11pm.",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-30-colin-lazarski-organ-trio",
+   "area": "home",
+   "title": "Colin Lazarski Organ Trio",
+   "category": "music",
+   "start": "2026-12-30",
+   "allDay": true,
+   "venue": "Dick's Den",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Free Wednesday-night set by the Colin Lazarski Organ Trio, a weekly fixture at Dick's Den, Columbus's long-running jazz bar.",
+   "tags": [
+    "jazz",
+    "organ-trio",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-30-live-jazz-swing-dancing-at-the-olde-oak",
+   "area": "home",
+   "title": "Live Jazz & Swing Dancing at The Olde Oak",
+   "category": "music",
+   "start": "2026-12-30T20:30",
+   "venue": "The Olde Oak",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.instagram.com/theoldeoak",
+   "base": 52,
+   "description": "Wednesday-night live jazz with swing dancing at The Olde Oak.",
+   "tags": [
+    "jazz",
+    "swing",
+    "dancing"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-30-lindy-hop-basics",
+   "area": "home",
+   "title": "Lindy Hop Basics",
+   "category": "community",
+   "start": "2026-12-30T18:15",
+   "venue": "Tap Shop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Wednesday beginner Lindy Hop class at the Tap Shop, followed by a Beyond the Basics class at 7:30pm.",
+   "tags": [
+    "dance-class",
+    "swing",
+    "beginner"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-06-colin-lazarski-organ-trio",
+   "area": "home",
+   "title": "Colin Lazarski Organ Trio",
+   "category": "music",
+   "start": "2027-01-06",
+   "allDay": true,
+   "venue": "Dick's Den",
+   "cost": "Free",
+   "free": true,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 55,
+   "description": "Free Wednesday-night set by the Colin Lazarski Organ Trio, a weekly fixture at Dick's Den, Columbus's long-running jazz bar.",
+   "tags": [
+    "jazz",
+    "organ-trio",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-06-live-jazz-swing-dancing-at-the-olde-oak",
+   "area": "home",
+   "title": "Live Jazz & Swing Dancing at The Olde Oak",
+   "category": "music",
+   "start": "2027-01-06T20:30",
+   "venue": "The Olde Oak",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.instagram.com/theoldeoak",
+   "base": 52,
+   "description": "Wednesday-night live jazz with swing dancing at The Olde Oak.",
+   "tags": [
+    "jazz",
+    "swing",
+    "dancing"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-06-lindy-hop-basics",
+   "area": "home",
+   "title": "Lindy Hop Basics",
+   "category": "community",
+   "start": "2027-01-06T18:15",
+   "venue": "Tap Shop",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Wednesday beginner Lindy Hop class at the Tap Shop, followed by a Beyond the Basics class at 7:30pm.",
+   "tags": [
+    "dance-class",
+    "swing",
+    "beginner"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-06-live-jazz-at-blu-on-town",
+   "area": "home",
+   "title": "Live Jazz at Blu on Town",
+   "category": "music",
+   "start": "2027-01-06T19:30",
+   "end": "2027-01-06T21:30",
+   "venue": "Blu on Town",
+   "cost": "$5",
+   "free": false,
+   "url": "https://www.experiencetheblu.com",
+   "base": 48,
+   "description": "Wednesday live jazz at Blu on Town, 7:30-9:30pm (doors 6pm).",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-07-live-jazz-at-blu-on-town",
+   "area": "home",
+   "title": "Live Jazz at Blu on Town",
+   "category": "music",
+   "start": "2027-01-07T19:00",
+   "end": "2027-01-07T22:00",
+   "venue": "Blu on Town",
+   "cost": "$10",
+   "free": false,
+   "url": "https://www.experiencetheblu.com",
+   "base": 48,
+   "description": "Thursday live jazz at Blu on Town, 7-10pm (doors 6pm).",
+   "tags": [
+    "jazz",
+    "live-music"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-07-jazz-night-at-zaftig",
+   "area": "home",
+   "title": "Jazz Night at Zaftig",
+   "category": "music",
+   "start": "2027-01-07T18:30",
+   "venue": "Zaftig Brewing and Taproom (Worthington)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.drinkzaftig.com",
+   "base": 50,
+   "description": "Weekly Thursday jazz night at Zaftig's Worthington taproom.",
+   "tags": [
+    "jazz",
+    "brewery",
+    "worthington"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-01-international-night",
+   "area": "home",
+   "title": "International Night",
+   "category": "nightlife",
+   "start": "2027-01-01T21:00",
+   "venue": "The Oracle",
+   "cost": "See site",
+   "free": null,
+   "url": "https://theoraclebar.com",
+   "base": 50,
+   "description": "New Year's Day International Night dance party at The Oracle.",
+   "tags": [
+    "dance-night",
+    "dj"
+   ],
+   "source": "Cringe",
+   "summary": "Nights here run past midnight."
+  },
+  {
+   "id": "2026-12-31-dante-nye-emo-edm",
+   "area": "home",
+   "title": "Dante NYE Emo EDM",
+   "category": "nightlife",
+   "start": "2026-12-31T18:00",
+   "venue": "Dirty Dungarees",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 40,
+   "description": "New Year's Eve emo and EDM night at Dirty Dungarees, the laundromat bar and show space.",
+   "tags": [
+    "emo",
+    "edm",
+    "new-years-eve",
+    "dance-night"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-02-saddle-club-jazz-stage-lucas-holmes",
+   "area": "home",
+   "title": "Saddle Club Jazz Stage: Lucas Holmes",
+   "category": "music",
+   "start": "2027-01-02T19:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.bristolrepublic.com",
+   "base": 45,
+   "description": "Lucas Holmes on the Saddle Club Jazz Stage at Bristol Republic in Bridge Park, Dublin.",
+   "tags": [
+    "jazz",
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-08-saddle-club-jazz-stage-ethan-galbraith",
+   "area": "home",
+   "title": "Saddle Club Jazz Stage: Ethan Galbraith",
+   "category": "music",
+   "start": "2027-01-08T19:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.bristolrepublic.com",
+   "base": 45,
+   "description": "Ethan Galbraith on the Saddle Club Jazz Stage at Bristol Republic in Bridge Park, Dublin.",
+   "tags": [
+    "jazz",
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-15-saddle-club-jazz-stage-kevin-o-neill-duo",
+   "area": "home",
+   "title": "Saddle Club Jazz Stage: Kevin O'Neill Duo",
+   "category": "music",
+   "start": "2027-01-15T19:00",
+   "venue": "Bristol Republic (Bridge Park)",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.bristolrepublic.com",
+   "base": 45,
+   "description": "Kevin O'Neill Duo on the Saddle Club Jazz Stage at Bristol Republic in Bridge Park, Dublin.",
+   "tags": [
+    "jazz",
+    "live-music",
+    "dublin"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-09-schism-one-year-anniversary",
+   "area": "home",
+   "title": "SCHISM: One Year Anniversary",
+   "category": "nightlife",
+   "start": "2027-01-09T22:00",
+   "venue": "Ace of Cups",
+   "cost": "Free",
+   "free": true,
+   "url": "https://aceofcupsbar.com/",
+   "base": 60,
+   "description": "The SCHISM club night celebrates its first anniversary at Ace of Cups with a free late-night party, 10pm-2am (ages 21+).",
+   "tags": [
+    "dance-night",
+    "dj",
+    "21plus"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-09-synthethesia-a-world-of-electronic-sound",
+   "area": "home",
+   "title": "Synthethesia - A World Of Electronic Sound",
+   "category": "music",
+   "start": "2027-01-09",
+   "allDay": true,
+   "venue": "Spacebar",
+   "cost": "$10",
+   "free": false,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 60,
+   "description": "An evening of electronic music at Spacebar with Gloamwalker, Rebirth, Brandon Reisig, Collector Of Dust and Fatal Gaze.",
+   "tags": [
+    "electronic",
+    "synth",
+    "live-music"
+   ],
+   "source": "Cringe",
+   "summary": "Same day as the free CV Freqs modular-synth workshop (2-6pm); start time not listed."
+  },
+  {
+   "id": "2027-01-07-dodge-band-rock-paper-scissors-the-new-machine",
+   "area": "home",
+   "title": "Dodge Band, Rock Paper Scissors, The New Machine",
+   "category": "music",
+   "start": "2027-01-07T19:00",
+   "venue": "Black Swan Bar & Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 42,
+   "description": "Local band bill at the Black Swan: Dodge Band; Rock, Paper, Scissors; and The New Machine.",
+   "tags": [
+    "rock",
+    "live-music",
+    "local-bands"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-14-the-backsliders-the-stranger-said-royal-forest",
+   "area": "home",
+   "title": "The Backsliders, The Stranger Said, Royal Forest",
+   "category": "music",
+   "start": "2027-01-14T19:00",
+   "venue": "Black Swan Bar & Grill",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Local band bill at the Black Swan with The Backsliders, The Stranger Said and Royal Forest.",
+   "tags": [
+    "rock",
+    "indie-rock",
+    "live-music",
+    "local-bands"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-15-drunk-powerpoint",
+   "area": "home",
+   "title": "Drunk PowerPoint",
+   "category": "comedy",
+   "start": "2027-01-15T20:30",
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "http://kafekerouac.com",
+   "base": 55,
+   "description": "Drunk PowerPoint night at Kafe Kerouac, the campus-area coffeehouse and bar: people present slideshows on whatever they like, for laughs.",
+   "tags": [
+    "comedy",
+    "bar",
+    "campus"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2026-12-27-the-husbands",
+   "area": "home",
+   "title": "The Husbands",
+   "category": "music",
+   "start": "2026-12-27",
+   "allDay": true,
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "http://kafekerouac.com",
+   "base": 38,
+   "description": "The Husbands play Kafe Kerouac, the campus-area coffeehouse and bar.",
+   "tags": [
+    "live-music",
+    "local-bands"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-02-bliss",
+   "area": "home",
+   "title": "Bliss",
+   "category": "music",
+   "start": "2027-01-02",
+   "allDay": true,
+   "venue": "Kafe Kerouac",
+   "cost": "See site",
+   "free": null,
+   "url": "http://kafekerouac.com",
+   "base": 38,
+   "description": "Bliss plays Kafe Kerouac, the campus-area coffeehouse and bar.",
+   "tags": [
+    "live-music",
+    "local-bands"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-11-game-night-presented-by-oracles-oddities",
+   "area": "home",
+   "title": "Game Night presented by Oracles & Oddities",
+   "category": "community",
+   "start": "2027-01-11",
+   "allDay": true,
+   "venue": "Pierogi Mountain",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 62,
+   "description": "Monday game night at Pierogi Mountain presented by Oracles & Oddities.",
+   "tags": [
+    "board-games",
+    "game-night"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-08-rick-brunetto-big-band",
+   "area": "home",
+   "title": "Rick Brunetto Big Band",
+   "category": "music",
+   "start": "2027-01-08T19:30",
+   "end": "2027-01-08T22:00",
+   "venue": "Valley Dale Ballroom",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Friday-night big-band dancing at the historic Valley Dale Ballroom with the Rick Brunetto Big Band, 7:30-10pm.",
+   "tags": [
+    "big-band",
+    "swing",
+    "dancing"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-15-rick-brunetto-big-band",
+   "area": "home",
+   "title": "Rick Brunetto Big Band",
+   "category": "music",
+   "start": "2027-01-15T19:30",
+   "end": "2027-01-15T22:00",
+   "venue": "Valley Dale Ballroom",
+   "cost": "See site",
+   "free": null,
+   "url": "https://cringe.com/all4weeks.php",
+   "base": 45,
+   "description": "Friday-night big-band dancing at the historic Valley Dale Ballroom with the Rick Brunetto Big Band, 7:30-10pm.",
+   "tags": [
+    "big-band",
+    "swing",
+    "dancing"
+   ],
+   "source": "Cringe"
+  },
+  {
+   "id": "2027-01-09-saints-and-skeins-loveboldly-craft-group",
+   "area": "home",
+   "title": "Saints and Skeins: LOVEboldly Craft Group",
+   "category": "community",
+   "start": "2027-01-09T11:00",
+   "venue": "Barrel and Bloom",
+   "cost": "Free",
+   "free": true,
+   "url": "https://stonewallcolumbus.org/event/saints-and-skeins-202612/2027-01-09/",
+   "base": 48,
+   "description": "Monthly drop-in craft circle for knitting, crochet, embroidery or any handmade project, held at Barrel & Bloom at Endeavor Brewing & Spirits' Linworth location, with coffee and drinks available. Free, no RSVP; all crafters welcome.",
+   "tags": [
+    "lgbtq",
+    "crafts",
+    "brewery"
+   ],
+   "source": "Stonewall Columbus",
+   "end": "2027-01-09T14:00"
+  },
+  {
+   "id": "2027-01-09-interconnected-by-joan-clare-brown",
+   "area": "home",
+   "title": "Interconnected by Joan Clare Brown",
+   "category": "museum",
+   "start": "2027-01-09",
+   "venue": "Franklin Park Conservatory",
+   "cost": "Included with admission",
+   "free": false,
+   "url": "https://www.fpconservatory.org/exhibitions/interconnected-by-joan-clare-brown/",
+   "base": 55,
+   "description": "Porcelain sculptures by artist Joan Clare Brown in the Cardinal Health Gallery exploring the relationships between people, plants and environments, using the ecosystem as a metaphor for human connection.",
+   "tags": [
+    "art",
+    "exhibition",
+    "gardens"
+   ],
+   "source": "Franklin Park Conservatory",
+   "allDay": true,
+   "until": "2027-05-02"
+  },
+  {
+   "id": "2027-01-21-the-deltaz",
+   "area": "home",
+   "title": "The Deltaz",
+   "category": "music",
+   "start": "2027-01-21T19:30",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/concerts/43542769-deltaz-at-natalies",
+   "base": 48,
+   "description": "The Deltaz play Natalie's Music Hall & Kitchen in Grandview.",
+   "tags": [
+    "live-music",
+    "grandview"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-23-orchids-at-franklin-park-conservatory",
+   "area": "home",
+   "title": "Orchids at Franklin Park Conservatory",
+   "category": "community",
+   "start": "2027-01-23",
+   "venue": "Franklin Park Conservatory",
+   "cost": "Included with admission",
+   "free": false,
+   "url": "https://www.fpconservatory.org/exhibitions/orchids/",
+   "base": 72,
+   "description": "The annual Orchids exhibition takes over the North Conservatory with more than 2,400 orchids among bromeliads, cyclamen and foliage, plus suspended spheres, cascading arrangements and a spiraling column of blooms through the Rainforest, Himalayan and Desert biomes. All ages.",
+   "tags": [
+    "gardens",
+    "exhibition",
+    "family"
+   ],
+   "source": "Franklin Park Conservatory",
+   "allDay": true,
+   "until": "2027-03-07"
+  },
+  {
+   "id": "2027-01-23-jonathan-hape",
+   "area": "home",
+   "title": "Jonathan Hape",
+   "category": "music",
+   "start": "2027-01-23T17:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/concerts/43560450-jonathan-hape-at-rambling-house",
+   "base": 42,
+   "description": "Early-evening set by Jonathan Hape at Rambling House on East Hudson Street.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-01-29-the-heartland",
+   "area": "home",
+   "title": "The Heartland",
+   "category": "music",
+   "start": "2027-01-29T19:00",
+   "venue": "Ace of Cups",
+   "cost": "$19.79",
+   "free": false,
+   "url": "https://aceofcupsbar.com/tm-event/the-heartland-at-ace-of-cups/",
+   "base": 48,
+   "description": "The Heartland headline Ace of Cups; doors at 7pm, all ages.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Ace of Cups"
+  },
+  {
+   "id": "2027-01-30-still-standing",
+   "area": "home",
+   "title": "Still Standing",
+   "category": "music",
+   "start": "2027-01-30T17:00",
+   "venue": "Rambling House Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/concerts/43568758-still-standing-at-rambling-house",
+   "base": 40,
+   "description": "Early-evening set by Still Standing at Rambling House.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-02-02-the-back-alley-back-at-home-tour",
+   "area": "home",
+   "title": "The Back Alley: Back At Home Tour",
+   "category": "music",
+   "start": "2027-02-02T19:00",
+   "venue": "A&R Music Bar",
+   "cost": "See site",
+   "free": null,
+   "url": "https://promowestlive.com/columbus/a-and-r-music-bar/2027/02/the-back-alley-back-at-home-tour-2027",
+   "base": 52,
+   "description": "The Back Alley bring their Back At Home Tour 2027 to A&R Music Bar with Moravian opening; doors 7pm, all ages.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "PromoWest"
+  },
+  {
+   "id": "2027-02-03-yonder-mountain-string-band",
+   "area": "home",
+   "title": "Yonder Mountain String Band",
+   "category": "music",
+   "start": "2027-02-03T19:00",
+   "venue": "Woodlands Tavern",
+   "cost": "$49.31",
+   "free": false,
+   "url": "https://www.woodlandsproductions.com/tm-event/yonder-mountain-string-band-at-woodlands-tavern/",
+   "base": 62,
+   "description": "Veteran progressive bluegrass/jam band Yonder Mountain String Band, touring their 11th studio album Nowhere Next, a mix of bluegrass, rock and country. All ages.",
+   "tags": [
+    "bluegrass",
+    "jam-band",
+    "live-music"
+   ],
+   "source": "Woodlands Productions"
+  },
+  {
+   "id": "2027-02-03-parker-millsap",
+   "area": "home",
+   "title": "Parker Millsap",
+   "category": "music",
+   "start": "2027-02-03T19:30",
+   "venue": "Natalie's Grandview",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/concerts/43525865-parker-millsap-at-natalies-grandview",
+   "base": 62,
+   "description": "Oklahoma Americana and roots-rock singer-songwriter Parker Millsap plays Natalie's in Grandview.",
+   "tags": [
+    "americana",
+    "singer-songwriter",
+    "grandview"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-02-03-stonewall-trailblazers-happy-hour",
+   "area": "home",
+   "title": "Stonewall Trailblazers Happy Hour",
+   "category": "community",
+   "start": "2027-02-03T16:30",
+   "venue": "Slammers Bar & Pizza Kitchen",
+   "cost": "See site",
+   "free": null,
+   "url": "https://stonewallcolumbus.org/event/stonewall-trailblazers-happy-hour-5/2027-02-03/",
+   "base": 35,
+   "description": "Monthly first-Wednesday happy hour for Stonewall Columbus's Trailblazers (55+) group: a casual LGBTQ+ social at Slammer's downtown. No registration required.",
+   "tags": [
+    "lgbtq",
+    "happy-hour"
+   ],
+   "source": "Stonewall Columbus",
+   "end": "2027-02-03T18:30"
+  },
+  {
+   "id": "2027-02-04-onslaught",
+   "area": "home",
+   "title": "Onslaught",
+   "category": "music",
+   "start": "2027-02-04T19:00",
+   "venue": "Ace of Cups",
+   "cost": "$36.74",
+   "free": false,
+   "url": "https://aceofcupsbar.com/tm-event/onslaught-at-ace-of-cups/",
+   "base": 42,
+   "description": "British thrash metal veterans Onslaught headline Ace of Cups; doors 7pm, all ages.",
+   "tags": [
+    "metal",
+    "live-music"
+   ],
+   "source": "Ace of Cups"
+  },
+  {
+   "id": "2027-02-04-audio-goblin-maxfield",
+   "area": "home",
+   "title": "Audio Goblin with Maxfield",
+   "category": "music",
+   "start": "2027-02-04T20:00",
+   "venue": "The Summit Music Hall",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/concerts/43557615-audio-goblin-at-summit-music-hall",
+   "base": 40,
+   "description": "Audio Goblin and Maxfield play The Summit on Summit Street.",
+   "tags": [
+    "live-music"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-02-04-trey-magnifique-chaki-the-funk-wizard",
+   "area": "home",
+   "title": "Trey Magnifique with Chaki The Funk Wizard",
+   "category": "music",
+   "start": "2027-02-04T20:00",
+   "venue": "Rumba Cafe",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.songkick.com/concerts/43510890-trey-magnifique-at-rumba-cafe",
+   "base": 45,
+   "description": "Trey Magnifique and Chaki The Funk Wizard share a Thursday bill at Rumba Cafe.",
+   "tags": [
+    "live-music",
+    "funk"
+   ],
+   "source": "Songkick"
+  },
+  {
+   "id": "2027-02-04-disney-on-ice-magic-in-the-stars",
+   "area": "home",
+   "title": "Disney On Ice: Magic in the Stars",
+   "category": "theater",
+   "start": "2027-02-04T18:30",
+   "venue": "Nationwide Arena",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.nationwidearena.com/events/detail/disney-on-ice-4",
+   "base": 70,
+   "description": "Disney On Ice brings its Magic in the Stars ice show to Nationwide Arena for nine performances over four days.",
+   "tags": [
+    "family",
+    "ice-show",
+    "disney"
+   ],
+   "source": "Nationwide Arena",
+   "until": "2027-02-07",
+   "summary": "Shows Thu Feb 4 6:30pm; Fri Feb 5 10:30am & 6:30pm; Sat Feb 6 10:30am, 2:30pm & 6:30pm; Sun Feb 7 10:30am, 2:30pm & 6:30pm."
+  },
+  {
+   "id": "2027-02-02-pok-mon-club",
+   "area": "home",
+   "title": "Pokémon Club",
+   "category": "community",
+   "start": "2027-02-02T15:30",
+   "end": "2027-02-02T16:30",
+   "venue": "Upper Arlington Public Library (Tremont)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ualibrary.libnet.info/event/17573932",
+   "base": 62,
+   "description": "Kids learn to play the Pokémon card game, talk about their favorites and more. Ages 6+.",
+   "tags": [
+    "family",
+    "library",
+    "games",
+    "upper-arlington"
+   ],
+   "source": "Upper Arlington Public Library calendar"
+  },
+  {
+   "id": "2027-02-02-diy-class-valentine-s-day-cards",
+   "area": "home",
+   "title": "DIY Class Valentine's Day Cards",
+   "category": "community",
+   "start": "2027-02-02T16:30",
+   "end": "2027-02-02T17:30",
+   "venue": "Worthington Park Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270202/diy-class-valentines-day-cards",
+   "base": 60,
+   "description": "Kids make personalized valentines to share with classmates; materials provided while supplies last. For ages 8 and under.",
+   "tags": [
+    "family",
+    "library",
+    "crafts",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-02-preschool-storytime",
+   "area": "home",
+   "title": "Preschool Storytime",
+   "category": "community",
+   "start": "2027-02-02T11:00",
+   "end": "2027-02-02T11:30",
+   "venue": "Old Worthington Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270202/preschool-storytime",
+   "base": 45,
+   "description": "Preschoolers (with a favorite adult) build early literacy skills through picture books, rhymes and play.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-02-story-time-tales-for-toddlers",
+   "area": "home",
+   "title": "Story Time: Tales for Toddlers",
+   "category": "community",
+   "start": "2027-02-02T10:00",
+   "end": "2027-02-02T10:30",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/17316083",
+   "base": 35,
+   "description": "Weekly story time for toddlers ages 18-36 months with parents/caregivers. No registration required.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar"
+  },
+  {
+   "id": "2027-02-02-love-birds",
+   "area": "home",
+   "title": "Love Birds: Bird Migration in Central Ohio",
+   "category": "talk",
+   "start": "2027-02-02T18:00",
+   "end": "2027-02-02T19:00",
+   "venue": "Upper Arlington Public Library (Tremont)",
+   "cost": "Free (registration)",
+   "free": true,
+   "url": "https://ualibrary.libnet.info/event/17548882",
+   "base": 55,
+   "description": "The team from the Audubon Center talks about bird migration in Central Ohio, local species and more.",
+   "tags": [
+    "talk",
+    "library",
+    "birds",
+    "nature",
+    "upper-arlington"
+   ],
+   "source": "Upper Arlington Public Library calendar"
+  },
+  {
+   "id": "2027-02-03-family-storytime",
+   "area": "home",
+   "title": "Family Storytime",
+   "category": "community",
+   "start": "2027-02-03T17:30",
+   "end": "2027-02-03T18:00",
+   "venue": "Upper Arlington Public Library (Tremont)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ualibrary.libnet.info/event/17521361",
+   "base": 50,
+   "description": "Enjoy books, rhymes, music, and more in a storytime designed for the whole family. Babies, toddlers, preschoolers, and their caregivers will have fun while building important early literacy skills.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "upper-arlington"
+   ],
+   "source": "Upper Arlington Public Library calendar"
+  },
+  {
+   "id": "2027-02-03-story-time-music-movement",
+   "area": "home",
+   "title": "Story Time: Music & Movement",
+   "category": "community",
+   "start": "2027-02-03T10:00",
+   "end": "2027-02-03T10:30",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/17318092",
+   "base": 45,
+   "description": "A special story time for ages 2-5 focused on age-appropriate play and learning, with activities to try at home.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar"
+  },
+  {
+   "id": "2027-02-03-family-story-time-evening-edition",
+   "area": "home",
+   "title": "Family Story Time - Evening Edition",
+   "category": "community",
+   "start": "2027-02-03T18:30",
+   "end": "2027-02-03T19:00",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/17316114",
+   "base": 50,
+   "description": "Weekly evening story time for ages 2-5 with parents/caregivers. No registration required.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar"
+  },
+  {
+   "id": "2027-02-03-pajama-party",
+   "area": "home",
+   "title": "Pajama Party",
+   "category": "community",
+   "start": "2027-02-03T18:30",
+   "end": "2027-02-03T19:15",
+   "venue": "Northwest Library (Worthington Libraries)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270203/pajama-party",
+   "base": 50,
+   "description": "Kids work out the wiggles in their jammies during a special pajama party. For ages 5 and under.",
+   "tags": [
+    "family",
+    "library",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-03-rhythm-and-rhyme-family-storytime",
+   "area": "home",
+   "title": "Rhythm and Rhyme Family Storytime",
+   "category": "community",
+   "start": "2027-02-03T10:00",
+   "end": "2027-02-03T11:00",
+   "venue": "Old Worthington Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270203/rhythm-and-rhyme-family-storytime",
+   "base": 45,
+   "description": "Children 5 and under and their favorite adult sing, dance and move to the beat, with playtime afterward.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-03-explore-more",
+   "area": "home",
+   "title": "Explore More",
+   "category": "community",
+   "start": "2027-02-03T10:30",
+   "end": "2027-02-03T11:30",
+   "venue": "Worthington Park Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270203/explore-more",
+   "base": 40,
+   "description": "An hour-long preschool program: songs, rhymes and books followed by center-based activities that build ready-for-kindergarten skills.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-03-family-storytime-northwest-library",
+   "area": "home",
+   "title": "Family Storytime (Northwest Library)",
+   "category": "community",
+   "start": "2027-02-03T10:00",
+   "end": "2027-02-03T10:30",
+   "venue": "Northwest Library (Worthington Libraries)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270203/family-storytime",
+   "base": 45,
+   "description": "Children 5 and under, with family or a favorite adult, enjoy stories, rhymes, music and movement.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-04-bugman",
+   "area": "home",
+   "title": "BugMan",
+   "category": "talk",
+   "start": "2027-02-04T18:00",
+   "end": "2027-02-04T19:00",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free (registration)",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/17319408",
+   "base": 80,
+   "description": "BugMan (Mark Berman) presents an entertaining, informative program about the world of bugs, with fascinating specimens to observe. For kids of all ages; children under 10 must be with an adult.",
+   "tags": [
+    "family",
+    "library",
+    "nature",
+    "science",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar",
+   "summary": "Space is limited; registration opens January 21."
+  },
+  {
+   "id": "2027-02-04-family-story-time",
+   "area": "home",
+   "title": "Family Story Time",
+   "category": "community",
+   "start": "2027-02-04T10:00",
+   "end": "2027-02-04T10:30",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/17316128",
+   "base": 45,
+   "description": "Weekly family story time for ages 2-5 with parents/caregivers. No registration required.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar"
+  },
+  {
+   "id": "2027-02-04-pajama-storytime",
+   "area": "home",
+   "title": "Pajama Storytime",
+   "category": "community",
+   "start": "2027-02-04T19:00",
+   "end": "2027-02-04T19:30",
+   "venue": "Worthington Park Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270204/pajama-storytime",
+   "base": 50,
+   "description": "Children and their favorite adults wind down with bedtime stories, rhymes, music and movement, all in their coziest pajamas.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-04-family-storytime-northwest-library",
+   "area": "home",
+   "title": "Family Storytime (Northwest Library)",
+   "category": "community",
+   "start": "2027-02-04T11:00",
+   "end": "2027-02-04T11:30",
+   "venue": "Northwest Library (Worthington Libraries)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270204/family-storytime",
+   "base": 45,
+   "description": "Children 5 and under, with family or a favorite adult, enjoy stories, rhymes, music and movement.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-04-storytime-stay-and-play",
+   "area": "home",
+   "title": "Storytime Stay and Play",
+   "category": "community",
+   "start": "2027-02-04T10:30",
+   "end": "2027-02-04T11:00",
+   "venue": "Northwest Library (Worthington Libraries)",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270204/storytime-stay-and-play",
+   "base": 40,
+   "description": "Play time after storytime for ages 5 and under.",
+   "tags": [
+    "family",
+    "library",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-04-explore-more",
+   "area": "home",
+   "title": "Explore More",
+   "category": "community",
+   "start": "2027-02-04T10:30",
+   "end": "2027-02-04T11:30",
+   "venue": "Worthington Park Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://www.worthingtonlibraries.org/calendar/20270204/explore-more",
+   "base": 40,
+   "description": "An hour-long preschool program: songs, rhymes and books followed by center-based activities that build ready-for-kindergarten skills.",
+   "tags": [
+    "family",
+    "library",
+    "storytime",
+    "worthington"
+   ],
+   "source": "Worthington Libraries calendar"
+  },
+  {
+   "id": "2027-02-04-craft-night",
+   "area": "home",
+   "title": "Craft Night: Vintage-Inspired Valentines",
+   "category": "community",
+   "start": "2027-02-04T18:00",
+   "end": "2027-02-04T19:30",
+   "venue": "Upper Arlington Public Library (Lane Road)",
+   "cost": "Free (registration)",
+   "free": true,
+   "url": "https://ualibrary.libnet.info/event/17554982",
+   "base": 55,
+   "description": "Create vintage-inspired valentines for the special humans in your life. Open to teens and adults.",
+   "tags": [
+    "crafts",
+    "library",
+    "valentines",
+    "upper-arlington"
+   ],
+   "source": "Upper Arlington Public Library calendar"
+  },
+  {
+   "id": "2027-01-16-paddington-sandbox-series",
+   "area": "home",
+   "title": "Paddington (CCT Sandbox Series)",
+   "category": "theater",
+   "start": "2027-01-16T09:00",
+   "venue": "Columbus Children's Theatre",
+   "cost": "See site",
+   "free": false,
+   "url": "https://www.columbuschildrenstheatre.org/sandbox-series",
+   "base": 58,
+   "description": "A 30-minute immersive theatre experience for ages 0-5 and caregivers inspired by Michael Bond's Paddington stories, with storytelling, movement, music and games, plus pre-show activity stations (suitcase decorating, bear crafts).",
+   "tags": [
+    "family",
+    "theater",
+    "kids-theater"
+   ],
+   "source": "Columbus Children's Theatre",
+   "summary": "Performances at 9, 10, 11 AM, 1 and 2 PM on Jan 16, 17 and 24. Every child 1+ needs a ticket, with at least one adult ticket."
+  },
+  {
+   "id": "2027-01-24-paddington-sandbox-series",
+   "area": "home",
+   "title": "Paddington (CCT Sandbox Series)",
+   "category": "theater",
+   "start": "2027-01-24T09:00",
+   "venue": "Columbus Children's Theatre",
+   "cost": "See site",
+   "free": false,
+   "url": "https://www.columbuschildrenstheatre.org/sandbox-series",
+   "base": 55,
+   "description": "A 30-minute immersive theatre experience for ages 0-5 and caregivers inspired by Michael Bond's Paddington stories, with storytelling, movement, music and games, plus pre-show activity stations (suitcase decorating, bear crafts).",
+   "tags": [
+    "family",
+    "theater",
+    "kids-theater"
+   ],
+   "source": "Columbus Children's Theatre",
+   "summary": "Last day of the run; performances at 9, 10, 11 AM, 1 and 2 PM."
+  },
+  {
+   "id": "2027-01-02-youth-scavenger-hunt",
+   "area": "home",
+   "title": "Youth Scavenger Hunt: Grandview Through the Decades",
+   "category": "community",
+   "start": "2027-01-02",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/18010960",
+   "base": 52,
+   "description": "A new monthly scavenger hunt in Youth Services; January's theme is Grandview Through the Decades, made with the GH/MC Historical Society.",
+   "tags": [
+    "family",
+    "library",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar",
+   "until": "2027-01-31",
+   "allDay": true
+  },
+  {
+   "id": "2027-02-01-youth-scavenger-hunt",
+   "area": "home",
+   "title": "Youth Scavenger Hunt: Birds of Ohio",
+   "category": "community",
+   "start": "2027-02-01",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/18010961",
+   "base": 52,
+   "description": "A new monthly scavenger hunt in Youth Services; February's theme is Birds of Ohio.",
+   "tags": [
+    "family",
+    "library",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar",
+   "until": "2027-02-28",
+   "allDay": true
+  },
+  {
+   "id": "2027-01-25-weekly-craft-for-youth",
+   "area": "home",
+   "title": "Weekly Craft for Youth",
+   "category": "community",
+   "start": "2027-01-25",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/18013790",
+   "base": 38,
+   "description": "A weekly take-home craft for kids, available while supplies last in Youth Services and at the Drive-Thru.",
+   "tags": [
+    "family",
+    "library",
+    "crafts",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar",
+   "allDay": true
+  },
+  {
+   "id": "2027-01-02-ghpl-art-exhibit-found-art-display",
+   "area": "home",
+   "title": "Library Art Exhibit: Found Art Display",
+   "category": "museum",
+   "start": "2027-01-02",
+   "venue": "Grandview Heights Public Library",
+   "cost": "Free",
+   "free": true,
+   "url": "https://ghpl.libnet.info/event/17949086",
+   "base": 35,
+   "description": "Monthly art exhibit on the library's second level, presented with the Grandview Heights/Marble Cliff Arts Council; January features a Found Art Display.",
+   "tags": [
+    "art",
+    "library",
+    "grandview"
+   ],
+   "source": "Grandview Heights Public Library calendar",
+   "until": "2027-01-31",
+   "allDay": true
+  },
+  {
+   "id": "2027-02-03-cavs-at-suns",
+   "area": "home",
+   "title": "Cavs at Suns",
+   "category": "sports",
+   "start": "2027-02-03T21:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
+   "base": 58,
+   "description": "Cleveland Cavaliers NBA game at the Phoenix Suns (Mortgage Matchup Center).",
+   "summary": "Away game, TV only: DAZN CLE. Tip 9:00 pm ET.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "ESPN schedule / SportsBrackets",
+   "team": "cavs"
+  },
+  {
+   "id": "2027-02-04-cavs-at-trail-blazers",
+   "area": "home",
+   "title": "Cavs at Trail Blazers",
+   "category": "sports",
+   "start": "2027-02-04T22:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://www.espn.com/nba/team/schedule/_/name/cle",
+   "base": 52,
+   "description": "Cleveland Cavaliers NBA game at the Portland Trail Blazers (Moda Center).",
+   "summary": "Away game, TV only: DAZN CLE. Late tip, 10:00 pm ET.",
+   "tags": [
+    "cavs",
+    "nba",
+    "watch"
+   ],
+   "source": "ESPN schedule / SportsBrackets",
+   "team": "cavs"
+  },
+  {
+   "id": "2027-02-03-ohio-state-women-s-basketball-at-indiana",
+   "area": "home",
+   "title": "Ohio State women's basketball at Indiana",
+   "category": "sports",
+   "start": "2027-02-03T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-basketball/schedule/",
+   "base": 55,
+   "description": "Ohio State women's basketball visits Indiana in a Big Ten game in Bloomington.",
+   "summary": "Away game, TV/stream only: B1G+. Tip 7:00 pm ET.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "basketball",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "Ohio State Athletics / ESPN schedule",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-08-ohio-state-women-s-gymnastics-at-kentucky",
+   "area": "home",
+   "title": "Ohio State women's gymnastics at Kentucky",
+   "category": "sports",
+   "start": "2027-01-08T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-gymnastics/schedule/",
+   "base": 48,
+   "description": "Ohio State women's gymnastics opens its 2027 dual-meet season at Kentucky in Lexington.",
+   "summary": "Away meet, TV/stream only: SEC Network+. 7:00 pm ET.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "gymnastics",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "Ohio State Athletics",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-22-ohio-state-women-s-gymnastics-at-washington",
+   "area": "home",
+   "title": "Ohio State women's gymnastics at Washington",
+   "category": "sports",
+   "start": "2027-01-22T22:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-gymnastics/schedule/",
+   "base": 42,
+   "description": "Ohio State women's gymnastics competes at Washington in a Big Ten meet in Seattle.",
+   "summary": "Away meet, TV only: BTN. Starts 10:00 pm ET (7 pm PT).",
+   "tags": [
+    "family",
+    "womens-sports",
+    "gymnastics",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "Ohio State Athletics",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2027-01-29-ohio-state-women-s-gymnastics-at-michigan",
+   "area": "home",
+   "title": "Ohio State women's gymnastics at Michigan",
+   "category": "sports",
+   "start": "2027-01-29T19:00",
+   "venue": "On TV",
+   "cost": "See site",
+   "free": null,
+   "url": "https://ohiostatebuckeyes.com/sports/womens-gymnastics/schedule/",
+   "base": 50,
+   "description": "Ohio State women's gymnastics visits rival Michigan in a Big Ten meet in Ann Arbor.",
+   "summary": "Away meet, stream only: B1G+. 7:00 pm ET.",
+   "tags": [
+    "family",
+    "womens-sports",
+    "gymnastics",
+    "buckeyes",
+    "watch"
+   ],
+   "source": "Ohio State Athletics",
+   "team": "buckeyes"
+  },
+  {
+   "id": "2026-12-31-enchanted-realms-nye-fantasy-masquerade-ball",
+   "area": "home",
+   "title": "Enchanted Realms NYE Fantasy Masquerade Ball",
+   "category": "nightlife",
+   "start": "2026-12-31T19:00",
+   "end": "2027-01-01T01:00",
+   "venue": "The Forge Tavern",
+   "cost": "$80 advance, $85 door",
+   "free": false,
+   "url": "https://theforgetavern.com/events/enchanted-realms-nye-fantasy-masquerade-ball/",
+   "base": 62,
+   "description": "New Year's Eve fantasy masquerade at the board game tavern, inspired by Labyrinth, ACOTAR and other fantasy settings, with board games, dancing, a themed meal and a midnight toast. Ballroom attire encouraged.",
+   "summary": "Ticketed only; doors 7 pm. Ticket includes themed dinner (vegan/GF options) and midnight toast. Likely to sell out.",
+   "tags": [
+    "board-games",
+    "costume",
+    "new-years-eve",
+    "dance-night"
+   ],
+   "source": "The Forge Tavern events (iCal)"
+  },
+  {
+   "id": "2027-01-08-winter-adventure-party-winter-drink-release",
+   "area": "home",
+   "title": "Winter Adventure Party: Winter Drink Release",
+   "category": "nightlife",
+   "start": "2027-01-08T19:00",
+   "end": "2027-01-08T22:00",
+   "venue": "The Forge Tavern",
+   "cost": "$10",
+   "free": false,
+   "url": "https://theforgetavern.com/events/winter-adventure-party-winter-drink-release/",
+   "base": 66,
+   "description": "The Forge Tavern launches its winter cocktail menu with an adventure game created for the night, hosted by its trivia host; form a party with friends or join one.",
+   "summary": "$10 admission gets a spot in the adventure; drinks extra.",
+   "tags": [
+    "board-games",
+    "games",
+    "drink-release",
+    "cocktails"
+   ],
+   "source": "The Forge Tavern events (iCal)"
+  },
+  {
+   "id": "2027-01-29-a-mead-experience-featuring-brothers-drake-meadery",
+   "area": "home",
+   "title": "A Mead Experience featuring Brothers Drake Meadery",
+   "category": "food",
+   "start": "2027-01-29T19:00",
+   "end": "2027-01-29T21:00",
+   "venue": "The Forge Tavern",
+   "cost": "$10",
+   "free": false,
+   "url": "https://theforgetavern.com/events/a-mead-experience-featuring-brothers-drake-meadery/",
+   "base": 55,
+   "description": "An evening celebrating mead with Columbus's Brothers Drake Meadery at the board game tavern, with a mead-inspired menu; admission includes the mead experience and a petite hummus and flatbread plate.",
+   "summary": "21+. Mead flights and mead cocktails sold separately.",
+   "tags": [
+    "mead",
+    "tasting",
+    "board-games"
+   ],
+   "source": "The Forge Tavern events (iCal)"
+  },
+  {
+   "id": "2027-01-01-pour-decisions",
+   "area": "home",
+   "title": "Pour Decisions",
+   "category": "nightlife",
+   "start": "2027-01-01T20:00",
+   "end": "2027-01-02T00:00",
+   "venue": "Slammers Bar & Pizza Kitchen",
+   "cost": "See site",
+   "free": null,
+   "url": "https://outxout.com/event/slamm-pourd-6281dd25",
+   "base": 60,
+   "description": "First-Friday monthly DJ night at Slammers, Columbus's downtown lesbian bar, with DJ ge0r_g1a spinning laid-back vibes.",
+   "summary": "Monthly on first Fridays (next: Feb 5). Slammers' own site refuses automated reads; listed via Out x Out.",
+   "tags": [
+    "lgbtq",
+    "queer-women",
+    "dj",
+    "dance-night"
+   ],
+   "source": "Out x Out"
+  },
+  {
+   "id": "2026-12-27-tabletop-together-pride-gamers-of-columbus",
+   "area": "home",
+   "title": "Tabletop Together (Pride Gamers of Columbus)",
+   "category": "community",
+   "start": "2026-12-27",
+   "allDay": true,
+   "venue": "Tabletop Game Cafe",
+   "cost": "$3 cover with purchase",
+   "free": false,
+   "url": "https://www.tabletopgamecafe.com/events",
+   "base": 52,
+   "description": "Monthly fourth-Sunday game meetup by Pride Gamers of Columbus, which runs welcoming events for LGBTQ+ gamers, at the Clintonville board game cafe with a 600+ game library.",
+   "summary": "Time not posted on the cafe page; check facebook.com/PrideGamersofColumbus.",
+   "tags": [
+    "board-games",
+    "lgbtq",
+    "clintonville"
+   ],
+   "source": "Tabletop Game Cafe events"
+  },
+  {
+   "id": "2027-01-24-tabletop-together-pride-gamers-of-columbus",
+   "area": "home",
+   "title": "Tabletop Together (Pride Gamers of Columbus)",
+   "category": "community",
+   "start": "2027-01-24",
+   "allDay": true,
+   "venue": "Tabletop Game Cafe",
+   "cost": "$3 cover with purchase",
+   "free": false,
+   "url": "https://www.tabletopgamecafe.com/events",
+   "base": 52,
+   "description": "Monthly fourth-Sunday game meetup by Pride Gamers of Columbus, which runs welcoming events for LGBTQ+ gamers, at the Clintonville board game cafe with a 600+ game library.",
+   "summary": "Time not posted on the cafe page; check facebook.com/PrideGamersofColumbus.",
+   "tags": [
+    "board-games",
+    "lgbtq",
+    "clintonville"
+   ],
+   "source": "Tabletop Game Cafe events"
+  },
+  {
+   "id": "2026-12-31-a-very-north-high-new-year-s-eve",
+   "area": "home",
+   "title": "A Very North High New Year's Eve",
+   "category": "nightlife",
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T01:00",
+   "venue": "North High Brewing Dublin",
+   "cost": "Free (RSVP)",
+   "free": true,
+   "url": "https://northhighbrewing.com/event/a-very-north-high-new-years-eve/",
+   "base": 58,
+   "description": "North High Brewing's Dublin taproom counts down to 2027 with free admission, late-night happy hour after 9 pm and drinks until 1 am.",
+   "summary": "Free; RSVP requested. Kitchen closes 10 pm (dinner reservations on OpenTable).",
+   "tags": [
+    "brewery",
+    "new-years-eve",
+    "dublin"
+   ],
+   "source": "North High Brewing events"
+  },
+  {
+   "id": "2027-01-02-hey-moms-ya-made-it",
+   "area": "home",
+   "title": "Hey Moms! Ya Made It!",
+   "category": "food",
+   "start": "2027-01-02T13:00",
+   "end": "2027-01-02T18:00",
+   "venue": "Columbus Brewing Company",
+   "cost": "Free",
+   "free": true,
+   "url": "https://columbusbrewing.com/event/hey-moms-ya-made-it/",
+   "base": 45,
+   "description": "Free post-holiday afternoon for moms at Columbus Brewing Company's taproom, with a tattoo pop-up, permanent jewelry and CBC beers.",
+   "summary": "Free entry; tattoos and jewelry paid separately.",
+   "tags": [
+    "brewery",
+    "pop-up"
+   ],
+   "source": "Columbus Brewing Company events"
+  },
+  {
+   "id": "2027-02-02-friends-of-the-library-book-sale",
+   "area": "home",
+   "title": "Friends of the Library Book Sale",
+   "category": "community",
+   "start": "2027-02-02T10:00",
+   "end": "2027-02-02T19:45",
+   "venue": "Upper Arlington Public Library (Tremont)",
+   "cost": "Books from 50¢",
+   "free": true,
+   "url": "https://ualibrary.libnet.info/event/17822819",
+   "base": 50,
+   "description": "Friends of the Upper Arlington Library used-book sale: bargain books from as little as 50 cents, with proceeds supporting the library.",
+   "tags": [
+    "books",
+    "library",
+    "upper-arlington"
+   ],
+   "source": "Upper Arlington Public Library"
   }
  ]
 }

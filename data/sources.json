@@ -114,8 +114,8 @@
    },
    {
     "name": "Columbus Fury (pro volleyball)",
-    "url": "https://provolleyball.com/",
-    "goodFor": "women's pro volleyball at Nationwide Arena, season Jan-Apr"
+    "url": "https://mlvb.com/teams/columbus-fury",
+    "goodFor": "Fury home match times (provolleyball.com redirects here); set team \"fury\"."
    },
    {
     "name": "Cleveland Browns schedule",
@@ -164,13 +164,13 @@
    },
    {
     "name": "City of Grandview Heights events",
-    "url": "https://www.grandviewheights.net/new-events",
-    "goodFor": "Grandview community events (Holiday in the Heights)"
+    "url": "https://grandviewheights.gov/",
+    "goodFor": "The real city site (grandviewheights.net is an unrelated neighborhood page). Its robots.txt disallows /calendar.aspx for AI agents (2026-12-24): don't scrape the calendar; use the Grandview library feed and other listings."
    },
    {
     "name": "City of Upper Arlington calendar",
     "url": "https://www.upperarlingtonoh.gov/calendar.aspx",
-    "goodFor": "UA events (Winter Festival at Mallway Park, early Dec)"
+    "goodFor": "UA events (Winter Festival at Mallway Park, early Dec) robots.txt disallows /calendar.aspx for AI agents (2026-12-24): skip and use the UA library feed."
    },
    {
     "name": "Worthington (Columbus on the Cheap guide)",
@@ -305,7 +305,7 @@
    {
     "name": "CAPA productions JSON",
     "url": "https://www.capa.com/wp-json/wp/v2/tessi_production?per_page=100&orderby=modified",
-    "goodFor": "Every show at CAPA venues with dates; the /event-calendar/ page is JS-only."
+    "goodFor": "Every show at CAPA venues with dates; the /event-calendar/ page is JS-only. Add &page=2..6: page 1 alone misses most later shows."
    },
    {
     "name": "Drexel Theatre series pages",
@@ -326,6 +326,76 @@
     "name": "Ohio State women's gymnastics schedule",
     "url": "https://ohiostatebuckeyes.com/sports/womens-gymnastics/schedule/",
     "goodFor": "Home meets at the Covelli Center (women's sports for the daughter)."
+   },
+   {
+    "name": "King Arts Complex events API",
+    "url": "https://kingartscomplex.com/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-01",
+    "goodFor": "Near East Side arts: MLK Day open house, Kwanzaa, exhibitions (swap start_date)."
+   },
+   {
+    "name": "Columbus Commons iCal",
+    "url": "https://columbuscommons.org/events/?ical=1",
+    "goodFor": "Downtown park events (Wanderlights, skating)."
+   },
+   {
+    "name": "Shadowbox Live calendar",
+    "url": "https://shadowboxlive.org/calendar/",
+    "goodFor": "Every performance date and time (ISO timestamps in the HTML); shows Thu-Sun only."
+   },
+   {
+    "name": "OSU Arts events",
+    "url": "https://arts.osu.edu/events",
+    "goodFor": "Wex, campus galleries and performances (?page=N); Wex First Thursdays."
+   },
+   {
+    "name": "OSU Science Sundays",
+    "url": "https://artsandsciences.osu.edu/arts-and-research/research-and-creative-inquiry/science-sundays",
+    "goodFor": "Free monthly Sunday science lectures at the Fawcett Center."
+   },
+   {
+    "name": "Franklin Park Conservatory exhibitions",
+    "url": "https://www.fpconservatory.org/discover/exhibitions/",
+    "goodFor": "Multi-week exhibitions with exact date ranges (not in the iCal feed)."
+   },
+   {
+    "name": "Promowest Columbus page 2",
+    "url": "https://promowestlive.com/columbus?page=2",
+    "goodFor": "Promowest shows beyond the first page (reaches further out)."
+   },
+   {
+    "name": "Columbus Children's Theatre Sandbox Series",
+    "url": "https://www.columbuschildrenstheatre.org/sandbox-series",
+    "goodFor": "Monthly 30-minute shows for ages 0-5; robots.txt no longer blocks ClaudeBot (2026-12-24)."
+   },
+   {
+    "name": "The Forge Tavern iCal",
+    "url": "https://theforgetavern.com/events/ics/",
+    "goodFor": "Board-game tavern: themed parties, drink releases, tastings."
+   },
+   {
+    "name": "North High Brewing events API",
+    "url": "https://northhighbrewing.com/wp-json/tribe/events/v1/events",
+    "goodFor": "Dublin/Westerville taproom special events (skip weekly deals)."
+   },
+   {
+    "name": "Columbus Brewing Co events iCal",
+    "url": "https://columbusbrewing.com/events/?ical=1",
+    "goodFor": "Taproom events."
+   },
+   {
+    "name": "Out x Out Columbus by date",
+    "url": "https://outxout.com/events/columbus-oh?date=2027-01-01",
+    "goodFor": "Queer nightlife by date incl. Slammers' queer-women monthly nights (swap date)."
+   },
+   {
+    "name": "Tabletop Game Cafe events",
+    "url": "https://www.tabletopgamecafe.com/events",
+    "goodFor": "Recurring game meetups (Pride Gamers)."
+   },
+   {
+    "name": "Songkick concert pages",
+    "url": "https://www.songkick.com/metro-areas/9480-us-columbus?filters%5BminDate%5D=02%2F02%2F2027&filters%5BmaxDate%5D=02%2F02%2F2027",
+    "goodFor": "Date-filtered metro listing; concert pages carry JSON-LD with start time and venue address. robots.txt allows."
    }
   ]
  },
@@ -339,6 +409,7 @@
   "columbusonthecheap.com event and article pages: 403 to automated fetches from cloud and home (2026-12-17). Use its RSS feed (/feed/) for leads instead; do not try to get around the block.",
   "robots.txt disallows the iCal feeds of Metro Parks (/events/?ical=1) and Thurber House (?format=ical): read their HTML event pages instead. JS-only (no events in page source): Studio 35, Grandview Theater, Columbus Museum of Art, Woodlands Tavern, Wexner's main /calendar. catco.org has an expired certificate. Unreachable 2026-12-17: events.osu.edu, do614.com, natalieslive.com, bridgeparkohio.com.",
   "Cringe's listing ends 4 weeks out; for days beyond it use venue pages (Promowest, Wexner, CAPA). Funny Bone, Skully's, Rumba, Ticketmaster, Bandsintown and Songkick return 403/406 to automated fetches (2026-12-17)",
-  "2026-12-21: Funny Bone 403 again; NBC4 (nbc4i.com) 403; shortnorth.org 403; The Craft Map 429; Columbus Metropolitan Library and Ohio History Center 403; Columbus Museum of Art and Columbus Children's Theatre robots.txt block ClaudeBot by name (skipped); Westerville Public Library events go to bibliocommons, whose robots.txt disallows all; Natalie's, Notes and King of Clubs sites unreachable from the cloud session; Big Room Bar site redirects elsewhere. Rumba Cafe's domain no longer works (use Songkick, which opened 2026-12-21)."
+  "2026-12-21: Funny Bone 403 again; NBC4 (nbc4i.com) 403; shortnorth.org 403; The Craft Map 429; Columbus Metropolitan Library and Ohio History Center 403; Columbus Museum of Art and Columbus Children's Theatre robots.txt block ClaudeBot by name (skipped); Westerville Public Library events go to bibliocommons, whose robots.txt disallows all; Natalie's, Notes and King of Clubs sites unreachable from the cloud session; Big Room Bar site redirects elsewhere. Rumba Cafe's domain no longer works (use Songkick, which opened 2026-12-21).",
+  "2026-12-24: Columbus Funny Bone 403; Experience Columbus rest API 403 (Akamai); NBC4 403; shortnorth.org 403; The Craft Map 429; slammersbar.com 403; Ohio History Connection 403; Metro Parks Program Search (Cloudflare); columbuslibrary.org 403; Grandview Heights and Upper Arlington city calendars and Ohio Wildlife Center disallow AI agents in robots.txt."
  ]
 }
